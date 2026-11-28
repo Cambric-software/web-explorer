@@ -1,27 +1,27 @@
 {
- "total": 433,
- "dead": 3,
+ "total": 461,
+ "dead": 4,
  "flagged": 5,
- "runs": 89,
- "last_run": "2026-11-28T10:26:25Z",
- "found_last_run": 1,
+ "runs": 90,
+ "last_run": "2026-11-28T18:57:17Z",
+ "found_last_run": 28,
  "beta": false,
  "categories": {
-  "Games": 30,
+  "Games": 32,
   "Creative": 8,
-  "Tools": 21,
-  "Art": 31,
+  "Tools": 23,
+  "Art": 32,
   "Retro": 20,
   "Curiosities": 11,
   "Technology": 6,
-  "Communities": 18,
-  "Developer": 38,
+  "Communities": 25,
+  "Developer": 52,
   "Education": 202,
   "Random": 5,
   "Personal": 6,
   "Science": 17,
-  "Business": 11,
-  "News": 9
+  "Business": 12,
+  "News": 10
  },
  "bot_version": 4,
  "history": [
@@ -469,9 +469,43 @@
    "date": "2026-11-28",
    "added": 1,
    "total": 433
+  },
+  {
+   "date": "2026-11-28",
+   "added": 28,
+   "total": 461
   }
  ],
  "runs_log": [
+  {
+   "started": "2026-11-28T18:57:17Z",
+   "rejected": {
+    "duplicate": 7,
+    "unreachable": 23,
+    "empty javascript shell": 12,
+    "unsure category": 21,
+    "lazy title": 24,
+    "weak description": 11,
+    "flipped": 1,
+    "parked": 1,
+    "big platform": 1,
+    "too few words": 5,
+    "bot challenge": 3,
+    "slow": 2,
+    "unsafe": 1
+   },
+   "duplicates_removed": 0,
+   "sources": {},
+   "candidates": 140,
+   "deep_links": 317,
+   "added": 28,
+   "rechecked": 200,
+   "stale_rechecked": 0,
+   "newly_dead": 1,
+   "flagged": 1,
+   "malware_list": 0,
+   "archive_years": 20
+  },
   {
    "started": "2026-11-28T10:26:25Z",
    "rejected": {
@@ -1348,42 +1382,10 @@
    "flagged": 1,
    "malware_list": 0,
    "archive_years": 12
-  },
-  {
-   "started": "2026-11-18T11:41:33Z",
-   "rejected": {
-    "duplicate": 10,
-    "too few words": 12,
-    "weak description": 9,
-    "login gate": 2,
-    "bot challenge": 7,
-    "unreachable": 25,
-    "lazy title": 15,
-    "parked": 2,
-    "http 202": 1,
-    "ai slop": 1,
-    "empty javascript shell": 30,
-    "unsure category": 8,
-    "cookie wall": 2,
-    "big platform": 2,
-    "flipped": 1,
-    "unsafe": 3
-   },
-   "duplicates_removed": 0,
-   "sources": {},
-   "candidates": 140,
-   "deep_links": 232,
-   "added": 10,
-   "rechecked": 200,
-   "stale_rechecked": 0,
-   "newly_dead": 0,
-   "flagged": 0,
-   "malware_list": 0,
-   "archive_years": 10
   }
  ],
  "reset": "2026-10-26",
- "candidates_checked": 109,
+ "candidates_checked": 140,
  "total_sites": 89,
  "last_audit": "2026-11-07"
 }

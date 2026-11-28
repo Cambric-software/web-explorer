@@ -11,7 +11,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 43,
+   "fails": 44,
    "https": true,
    "words": 150,
    "embed": true,
@@ -64,7 +64,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 43,
+   "fails": 44,
    "https": true,
    "words": 150,
    "embed": true,
@@ -117,7 +117,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 43,
+   "fails": 44,
    "https": true,
    "words": 150,
    "embed": true,
@@ -170,7 +170,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 43,
+   "fails": 44,
    "https": true,
    "words": 150,
    "embed": true,
@@ -223,7 +223,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 43,
+   "fails": 44,
    "https": true,
    "words": 150,
    "embed": true,
@@ -316,7 +316,7 @@
    ],
    "first_seen": 2013,
    "lang": "?",
-   "load_time": 0.2,
+   "load_time": 0.19,
    "safety_checked": "2026-11-28"
   },
   {
@@ -329,7 +329,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 43,
+   "fails": 44,
    "https": true,
    "words": 150,
    "embed": true,
@@ -382,7 +382,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 43,
+   "fails": 44,
    "https": true,
    "words": 150,
    "embed": true,
@@ -435,7 +435,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 43,
+   "fails": 44,
    "https": true,
    "words": 150,
    "embed": true,
@@ -488,7 +488,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 43,
+   "fails": 44,
    "https": true,
    "words": 150,
    "embed": true,
@@ -581,7 +581,7 @@
    ],
    "first_seen": 2016,
    "lang": "ar",
-   "load_time": 0.13,
+   "load_time": 0.14,
    "safety_checked": "2026-11-28"
   },
   {
@@ -594,7 +594,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 43,
+   "fails": 44,
    "https": true,
    "words": 150,
    "embed": true,
@@ -647,7 +647,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 43,
+   "fails": 44,
    "https": true,
    "words": 150,
    "embed": true,
@@ -741,7 +741,7 @@
    "first_seen": 2011,
    "robot_note": "slow (2026-11-23)",
    "lang": "?",
-   "load_time": 1.2,
+   "load_time": 0.92,
    "safety_checked": "2026-11-28"
   },
   {
@@ -754,7 +754,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 43,
+   "fails": 44,
    "https": true,
    "words": 150,
    "embed": true,
@@ -847,7 +847,7 @@
    ],
    "first_seen": 2008,
    "lang": "en",
-   "load_time": 1.14,
+   "load_time": 0.8,
    "safety_checked": "2026-11-28"
   },
   {
@@ -860,7 +860,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 43,
+   "fails": 44,
    "https": true,
    "words": 150,
    "embed": true,
@@ -954,7 +954,7 @@
    "first_seen": 2015,
    "robot_note": "unreachable (2026-11-14)",
    "lang": "en",
-   "load_time": 1.03,
+   "load_time": 0.87,
    "safety_checked": "2026-11-28"
   },
   {
@@ -969,7 +969,7 @@
    "checked": "2026-11-28",
    "fails": 0,
    "https": true,
-   "words": 703,
+   "words": 722,
    "embed": false,
    "locked": true,
    "brick": true,
@@ -995,7 +995,7 @@
     0.3,
     0.1,
     0.4,
-    0.734,
+    0.741,
     0.5,
     0.05,
     0.3,
@@ -1007,7 +1007,7 @@
    ],
    "first_seen": 2000,
    "lang": "en",
-   "load_time": 0.64,
+   "load_time": 0.53,
    "safety_checked": "2026-11-28"
   },
   {
@@ -1020,7 +1020,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 43,
+   "fails": 44,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1073,7 +1073,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 43,
+   "fails": 44,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1126,7 +1126,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 43,
+   "fails": 44,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1219,7 +1219,7 @@
    ],
    "first_seen": 2015,
    "lang": "en",
-   "load_time": 0.49,
+   "load_time": 0.6,
    "safety_checked": "2026-11-28"
   },
   {
@@ -1274,7 +1274,7 @@
    "feed_url": "https://eieio.games/feed.xml",
    "last_tended": "2026-11-01",
    "lang": "en",
-   "load_time": 0.37,
+   "load_time": 0.15,
    "safety_checked": "2026-11-28"
   },
   {
@@ -1287,7 +1287,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 43,
+   "fails": 44,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1382,7 +1382,7 @@
    ],
    "first_seen": 2021,
    "lang": "ko",
-   "load_time": 0.18,
+   "load_time": 0.1,
    "safety_checked": "2026-11-28"
   },
   {
@@ -1435,7 +1435,7 @@
    ],
    "first_seen": 2023,
    "lang": "?",
-   "load_time": 0.91,
+   "load_time": 1.05,
    "safety_checked": "2026-11-28"
   },
   {
@@ -1448,7 +1448,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 42,
+   "fails": 43,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1501,7 +1501,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 42,
+   "fails": 43,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1594,7 +1594,7 @@
    ],
    "first_seen": 2016,
    "lang": "en",
-   "load_time": 0.21,
+   "load_time": 0.17,
    "safety_checked": "2026-11-28"
   },
   {
@@ -1648,7 +1648,7 @@
    ],
    "first_seen": 2014,
    "lang": "?",
-   "load_time": 0.16,
+   "load_time": 0.09,
    "safety_checked": "2026-11-28"
   },
   {
@@ -1702,7 +1702,7 @@
    ],
    "first_seen": 2015,
    "lang": "?",
-   "load_time": 0.2,
+   "load_time": 0.24,
    "safety_checked": "2026-11-28"
   },
   {
@@ -1756,7 +1756,7 @@
    ],
    "first_seen": 2012,
    "lang": "?",
-   "load_time": 0.22,
+   "load_time": 0.33,
    "safety_checked": "2026-11-28"
   },
   {
@@ -1810,7 +1810,7 @@
    ],
    "first_seen": 2013,
    "lang": "?",
-   "load_time": 0.39,
+   "load_time": 0.31,
    "safety_checked": "2026-11-28"
   },
   {
@@ -1823,7 +1823,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 42,
+   "fails": 43,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1919,7 +1919,7 @@
    "feed_url": "https://mynoise.net/rss.xml",
    "last_tended": "2026-11-11",
    "lang": "en",
-   "load_time": 0.96,
+   "load_time": 0.9,
    "safety_checked": "2026-11-28",
    "robot_note": "unreachable (2026-11-26)"
   },
@@ -1933,7 +1933,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 42,
+   "fails": 43,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2026,7 +2026,7 @@
    ],
    "first_seen": 2013,
    "lang": "?",
-   "load_time": 1.31,
+   "load_time": 1.17,
    "safety_checked": "2026-11-28"
   },
   {
@@ -2039,7 +2039,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 41,
+   "fails": 42,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2092,7 +2092,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 41,
+   "fails": 42,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2185,7 +2185,7 @@
    ],
    "first_seen": 2008,
    "lang": "en",
-   "load_time": 0.6,
+   "load_time": 0.53,
    "safety_checked": "2026-11-28"
   },
   {
@@ -2198,7 +2198,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 40,
+   "fails": 41,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2253,7 +2253,7 @@
    "checked": "2026-11-28",
    "fails": 0,
    "https": true,
-   "words": 192,
+   "words": 221,
    "embed": false,
    "locked": true,
    "brick": true,
@@ -2279,7 +2279,7 @@
     0.1,
     0.1,
     0.1,
-    0.264,
+    0.274,
     0.2,
     0.05,
     0.15,
@@ -2291,7 +2291,7 @@
    ],
    "first_seen": 2016,
    "lang": "?",
-   "load_time": 0.99,
+   "load_time": 0.58,
    "safety_checked": "2026-11-28"
   },
   {
@@ -2304,7 +2304,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 40,
+   "fails": 41,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2397,7 +2397,7 @@
    ],
    "first_seen": 2004,
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.44,
    "safety_checked": "2026-11-28"
   },
   {
@@ -2410,7 +2410,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 40,
+   "fails": 41,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2465,7 +2465,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 40,
+   "fails": 41,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2518,7 +2518,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 40,
+   "fails": 41,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2613,7 +2613,7 @@
    "feed_url": "https://inconvergent.net/atom.xml",
    "last_tended": "2025-07-18",
    "lang": "en",
-   "load_time": 0.24,
+   "load_time": 0.26,
    "safety_checked": "2026-11-28"
   },
   {
@@ -2626,7 +2626,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 40,
+   "fails": 41,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2679,7 +2679,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 40,
+   "fails": 41,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2773,7 +2773,7 @@
    ],
    "first_seen": 2014,
    "lang": "?",
-   "load_time": 0.16,
+   "load_time": 0.11,
    "safety_checked": "2026-11-28"
   },
   {
@@ -2826,7 +2826,7 @@
    ],
    "first_seen": 2023,
    "lang": "en",
-   "load_time": 0.2,
+   "load_time": 0.16,
    "safety_checked": "2026-11-28"
   },
   {
@@ -2839,7 +2839,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 40,
+   "fails": 41,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2892,7 +2892,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 40,
+   "fails": 41,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2987,7 +2987,7 @@
    "feed_url": "https://pcjs.org/feed",
    "last_tended": "2026-11-11",
    "lang": "en",
-   "load_time": 0.48,
+   "load_time": 0.49,
    "safety_checked": "2026-11-28"
   },
   {
@@ -3000,7 +3000,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 39,
+   "fails": 40,
    "https": true,
    "words": 150,
    "embed": true,
@@ -3096,7 +3096,7 @@
    "feed_url": "https://webdesignmuseum.org/feed",
    "last_tended": "2026-11-13",
    "lang": "en",
-   "load_time": 0.3,
+   "load_time": 0.22,
    "safety_checked": "2026-11-28"
   },
   {
@@ -3109,7 +3109,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 39,
+   "fails": 40,
    "https": true,
    "words": 150,
    "embed": true,
@@ -3162,7 +3162,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 39,
+   "fails": 40,
    "https": true,
    "words": 150,
    "embed": true,
@@ -3255,7 +3255,7 @@
    ],
    "first_seen": 1994,
    "lang": "?",
-   "load_time": 0.16,
+   "load_time": 0.23,
    "safety_checked": "2026-11-28"
   },
   {
@@ -3268,7 +3268,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 39,
+   "fails": 40,
    "https": true,
    "words": 150,
    "embed": true,
@@ -3363,7 +3363,7 @@
    "feed_url": "https://virtuallyfun.com/feed/",
    "last_tended": "2026-11-13",
    "lang": "en",
-   "load_time": 0.89,
+   "load_time": 0.85,
    "safety_checked": "2026-11-28",
    "robot_note": "parked (2026-11-18)"
   },
@@ -3418,7 +3418,7 @@
    ],
    "first_seen": 2021,
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.09,
    "safety_checked": "2026-11-28"
   },
   {
@@ -3528,7 +3528,7 @@
    ],
    "first_seen": 2022,
    "lang": "?",
-   "load_time": 0.14,
+   "load_time": 0.1,
    "safety_checked": "2026-11-28"
   },
   {
@@ -3583,7 +3583,7 @@
    ],
    "first_seen": 2021,
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.08,
    "safety_checked": "2026-11-28"
   },
   {
@@ -3637,7 +3637,7 @@
    ],
    "first_seen": 2022,
    "lang": "en",
-   "load_time": 0.21,
+   "load_time": 0.12,
    "safety_checked": "2026-11-28"
   },
   {
@@ -3691,7 +3691,7 @@
    ],
    "first_seen": 2016,
    "lang": "en",
-   "load_time": 0.33,
+   "load_time": 0.2,
    "safety_checked": "2026-11-28"
   },
   {
@@ -3744,7 +3744,7 @@
    ],
    "first_seen": 2013,
    "lang": "?",
-   "load_time": 0.77,
+   "load_time": 0.56,
    "safety_checked": "2026-11-28"
   },
   {
@@ -3757,7 +3757,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 39,
+   "fails": 40,
    "https": true,
    "words": 150,
    "embed": true,
@@ -3810,7 +3810,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 39,
+   "fails": 40,
    "https": true,
    "words": 150,
    "embed": true,
@@ -3903,7 +3903,7 @@
    ],
    "first_seen": 2020,
    "lang": "en",
-   "load_time": 0.14,
+   "load_time": 0.11,
    "safety_checked": "2026-11-28"
   },
   {
@@ -3916,7 +3916,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 39,
+   "fails": 40,
    "https": true,
    "words": 150,
    "embed": true,
@@ -4009,7 +4009,7 @@
    ],
    "first_seen": 2021,
    "lang": "en",
-   "load_time": 0.17,
+   "load_time": 0.07,
    "safety_checked": "2026-11-28"
   },
   {
@@ -4062,7 +4062,7 @@
    ],
    "first_seen": 2022,
    "lang": "en",
-   "load_time": 0.49,
+   "load_time": 0.53,
    "safety_checked": "2026-11-28"
   },
   {
@@ -4116,7 +4116,7 @@
    ],
    "first_seen": 2021,
    "lang": "?",
-   "load_time": 0.13,
+   "load_time": 0.1,
    "safety_checked": "2026-11-28"
   },
   {
@@ -4129,7 +4129,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 38,
+   "fails": 39,
    "https": true,
    "words": 150,
    "embed": true,
@@ -4226,7 +4226,7 @@
    "feed_url": "https://spencer.place/rss.xml",
    "last_tended": "2026-10-10",
    "lang": "en",
-   "load_time": 0.43,
+   "load_time": 0.5,
    "safety_checked": "2026-11-28"
   },
   {
@@ -4239,7 +4239,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 38,
+   "fails": 39,
    "https": true,
    "words": 150,
    "embed": true,
@@ -4334,7 +4334,7 @@
    "feed_url": "https://ciechanow.ski/atom.xml",
    "last_tended": "2024-12-17",
    "lang": "en",
-   "load_time": 0.37,
+   "load_time": 0.45,
    "safety_checked": "2026-11-28"
   },
   {
@@ -4387,7 +4387,7 @@
    ],
    "first_seen": 2013,
    "lang": "en",
-   "load_time": 0.17,
+   "load_time": 0.14,
    "safety_checked": "2026-11-28"
   },
   {
@@ -4400,7 +4400,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 38,
+   "fails": 39,
    "https": true,
    "words": 150,
    "embed": true,
@@ -4494,7 +4494,7 @@
    ],
    "first_seen": 2012,
    "lang": "en",
-   "load_time": 2.13,
+   "load_time": 2.37,
    "safety_checked": "2026-11-28"
   },
   {
@@ -4547,7 +4547,7 @@
    ],
    "first_seen": 2018,
    "lang": "?",
-   "load_time": 0.4,
+   "load_time": 0.38,
    "safety_checked": "2026-11-28"
   },
   {
@@ -4560,7 +4560,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 38,
+   "fails": 39,
    "https": true,
    "words": 150,
    "embed": true,
@@ -4613,7 +4613,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 38,
+   "fails": 39,
    "https": true,
    "words": 150,
    "embed": true,
@@ -4666,7 +4666,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 38,
+   "fails": 39,
    "https": true,
    "words": 150,
    "embed": true,
@@ -4719,7 +4719,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 38,
+   "fails": 39,
    "https": true,
    "words": 150,
    "embed": true,
@@ -4812,7 +4812,7 @@
    ],
    "first_seen": 2012,
    "lang": "?",
-   "load_time": 0.46,
+   "load_time": 0.48,
    "safety_checked": "2026-11-28"
   },
   {
@@ -4825,7 +4825,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 38,
+   "fails": 39,
    "https": true,
    "words": 150,
    "embed": true,
@@ -4919,7 +4919,7 @@
    ],
    "first_seen": 2021,
    "lang": "en",
-   "load_time": 0.43,
+   "load_time": 0.4,
    "safety_checked": "2026-11-28"
   },
   {
@@ -4932,7 +4932,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 37,
+   "fails": 38,
    "https": true,
    "words": 150,
    "embed": true,
@@ -4985,7 +4985,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-11-28",
-   "fails": 37,
+   "fails": 38,
    "https": true,
    "words": 150,
    "embed": true,
@@ -5081,7 +5081,7 @@
    "feed_url": "https://tilde.green/index.xml",
    "last_tended": "2025-03-07",
    "lang": "en",
-   "load_time": 0.71,
+   "load_time": 0.62,
    "safety_checked": "2026-11-28",
    "robot_note": "unreachable (2026-11-19)"
   },
@@ -5135,7 +5135,7 @@
    ],
    "first_seen": 1999,
    "lang": "?",
-   "load_time": 0.43,
+   "load_time": 0.61,
    "safety_checked": "2026-11-28"
   },
   {
@@ -5190,7 +5190,7 @@
    "feed_url": "https://jvns.ca/atom.xml",
    "last_tended": "2026-09-27",
    "lang": "en",
-   "load_time": 0.45,
+   "load_time": 0.31,
    "safety_checked": "2026-11-28"
   },
   {
@@ -5245,7 +5245,7 @@
    "feed_url": "https://danluu.com/atom.xml",
    "last_tended": "2026-11-02",
    "lang": "?",
-   "load_time": 0.14,
+   "load_time": 0.07,
    "safety_checked": "2026-11-28"
   },
   {
@@ -5260,7 +5260,7 @@
     "groups.io"
    ],
    "lang": "en",
-   "load_time": 0.33,
+   "load_time": 0.4,
    "https": true,
    "words": 1187,
    "embed": false,
@@ -5302,11 +5302,11 @@
   {
    "url": "https://store.steampowered.com",
    "source": "link from orteil.dashnet.org",
-   "status": "warn",
+   "status": "dead",
    "review": "flagged",
    "added": "2026-11-14",
    "checked": "2026-11-28",
-   "fails": 2,
+   "fails": 3,
    "aliases": [
     "store.steampowered.com"
    ],
@@ -5365,7 +5365,7 @@
     "utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.25,
+   "load_time": 0.33,
    "https": true,
    "words": 305,
    "embed": true,
@@ -5416,7 +5416,7 @@
     "wiki.melonland.net"
    ],
    "lang": "en",
-   "load_time": 0.56,
+   "load_time": 0.51,
    "https": true,
    "words": 599,
    "embed": true,
@@ -5467,9 +5467,9 @@
     "artlab.hyundai.com"
    ],
    "lang": "en",
-   "load_time": 0.49,
+   "load_time": 0.39,
    "https": true,
-   "words": 478,
+   "words": 472,
    "embed": true,
    "safety_checked": "2026-11-28",
    "tech": [
@@ -5484,7 +5484,7 @@
     0.1,
     0.1,
     0.1,
-    0.359,
+    0.357,
     0.5,
     0.05,
     0.3,
@@ -5519,7 +5519,7 @@
     "recurse.com"
    ],
    "lang": "en",
-   "load_time": 0.55,
+   "load_time": 0.4,
    "https": true,
    "words": 559,
    "embed": false,
@@ -5576,7 +5576,7 @@
     "ncm.org.au"
    ],
    "lang": "en",
-   "load_time": 0.72,
+   "load_time": 0.37,
    "https": true,
    "words": 308,
    "embed": true,
@@ -5626,9 +5626,9 @@
     "sslc.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.46,
+   "load_time": 0.5,
    "https": true,
-   "words": 487,
+   "words": 286,
    "embed": false,
    "safety_checked": "2026-11-28",
    "tech": [
@@ -5642,8 +5642,8 @@
     0.7,
     0.1,
     0.1,
-    0.362,
-    0.5,
+    0.295,
+    0.2,
     0.05,
     0.15,
     0.85,
@@ -5655,14 +5655,15 @@
    "title": "Stark Science Learning Center",
    "description": "Art. Video. Sound. Interactivity. That's how we make science matter to your visually, digitally oriented audience.",
    "category": "Education",
-   "confidence": 0.56,
+   "confidence": 0.58,
    "tags": [
     "Science"
    ],
    "fingerprint": "starksciencelearningcenterartvideosoundinteractivitythatshowwemakesciencemattertoyourvisu",
    "vibes": [
     "artsy",
-    "nerdy"
+    "nerdy",
+    "minimal"
    ],
    "archive_checked": "2026-11-14",
    "first_seen": 2026,
@@ -5682,7 +5683,7 @@
     "studioqs45.com"
    ],
    "lang": "en",
-   "load_time": 0.8,
+   "load_time": 0.73,
    "https": true,
    "words": 148,
    "embed": true,
@@ -5739,7 +5740,7 @@
     "news.spencer.place"
    ],
    "lang": "en",
-   "load_time": 0.29,
+   "load_time": 0.46,
    "https": true,
    "words": 49,
    "embed": false,
@@ -5792,9 +5793,9 @@
     "forum.frutigeraeroarchive.org"
    ],
    "lang": "en",
-   "load_time": 0.74,
+   "load_time": 0.68,
    "https": true,
-   "words": 813,
+   "words": 799,
    "embed": false,
    "safety_checked": "2026-11-28",
    "tech": [
@@ -5809,7 +5810,7 @@
     0.4,
     0.1,
     0.1,
-    0.471,
+    0.466,
     0.5,
     0.05,
     0.15,
@@ -5820,11 +5821,11 @@
     0.7
    ],
    "title": "Frutiger Aero Archive Forums",
-   "description": "In total there are 4 users online :: 2 registered and 2 hidden (based on users active over the past 5 minutes)Most users ever online was 19 on Mon Sep 14, 2026 7:41 pm",
+   "description": "In total there are 9 users online :: 5 registered and 4 hidden (based on users active over the past 5 minutes)Most users ever online was 19 on Mon Sep 14, 2026 7:41 pm",
    "category": "Communities",
    "confidence": 1.0,
    "tags": [],
-   "fingerprint": "frutigeraeroarchiveforumsintotalthereare4usersonline2registeredand2hiddenbasedonusersa",
+   "fingerprint": "frutigeraeroarchiveforumsintotalthereare9usersonline5registeredand4hiddenbasedonusersa",
    "vibes": [
     "handmade"
    ],
@@ -5844,7 +5845,7 @@
     "lite.ip2location.com"
    ],
    "lang": "en",
-   "load_time": 0.19,
+   "load_time": 0.2,
    "https": true,
    "words": 491,
    "embed": false,
@@ -5897,7 +5898,7 @@
     "tonejs.github.io"
    ],
    "lang": "?",
-   "load_time": 0.22,
+   "load_time": 0.11,
    "https": true,
    "words": 954,
    "embed": true,
@@ -5953,7 +5954,7 @@
     "link.springer.com"
    ],
    "lang": "en",
-   "load_time": 2.02,
+   "load_time": 1.54,
    "https": true,
    "words": 477,
    "embed": false,
@@ -6007,7 +6008,7 @@
     "lpi.usra.edu"
    ],
    "lang": "en",
-   "load_time": 0.37,
+   "load_time": 0.56,
    "https": true,
    "words": 447,
    "embed": false,
@@ -6119,7 +6120,7 @@
     "admissions.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.26,
+   "load_time": 0.11,
    "https": true,
    "words": 265,
    "embed": true,
@@ -6171,7 +6172,7 @@
     "advising.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.14,
+   "load_time": 0.2,
    "https": true,
    "words": 432,
    "embed": true,
@@ -6222,7 +6223,7 @@
     "leadership.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.2,
+   "load_time": 0.13,
    "https": true,
    "words": 550,
    "embed": true,
@@ -6272,7 +6273,7 @@
     "healthcare.utah.edu"
    ],
    "lang": "en",
-   "load_time": 2.2,
+   "load_time": 2.0,
    "https": true,
    "words": 694,
    "embed": true,
@@ -6324,7 +6325,7 @@
     "housing.utah.edu"
    ],
    "lang": "en",
-   "load_time": 1.68,
+   "load_time": 1.36,
    "https": true,
    "words": 372,
    "embed": true,
@@ -6376,7 +6377,7 @@
     "us.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.14,
+   "load_time": 0.21,
    "https": true,
    "words": 612,
    "embed": true,
@@ -6428,7 +6429,7 @@
     "financialaid.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.19,
    "https": true,
    "words": 1862,
    "embed": true,
@@ -6479,7 +6480,7 @@
     "uofuhealth.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.55,
+   "load_time": 0.99,
    "https": true,
    "words": 720,
    "embed": false,
@@ -6532,7 +6533,7 @@
     "uredzone.com"
    ],
    "lang": "en",
-   "load_time": 0.35,
+   "load_time": 0.58,
    "https": true,
    "words": 2509,
    "embed": false,
@@ -6585,7 +6586,7 @@
     "dance.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.35,
+   "load_time": 0.29,
    "https": true,
    "words": 292,
    "embed": false,
@@ -6637,7 +6638,7 @@
     "registrar.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.11,
+   "load_time": 0.2,
    "https": true,
    "words": 742,
    "embed": true,
@@ -6684,7 +6685,7 @@
    "review": "unreviewed",
    "added": "2026-11-14",
    "checked": "2026-11-28",
-   "fails": 1,
+   "fails": 2,
    "aliases": [
     "film.utah.edu"
    ],
@@ -6742,9 +6743,9 @@
     "gradschool.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.44,
+   "load_time": 0.39,
    "https": true,
-   "words": 431,
+   "words": 440,
    "embed": true,
    "safety_checked": "2026-11-28",
    "tech": [
@@ -6758,7 +6759,7 @@
     0.6,
     0.1,
     0.1,
-    0.344,
+    0.347,
     0.5,
     0.05,
     0.3,
@@ -6794,7 +6795,7 @@
     "finearts.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.27,
+   "load_time": 0.35,
    "https": true,
    "words": 851,
    "embed": false,
@@ -6850,7 +6851,7 @@
     "research.utah.edu"
    ],
    "lang": "en",
-   "load_time": 1.77,
+   "load_time": 1.5,
    "https": true,
    "words": 559,
    "embed": true,
@@ -6905,7 +6906,7 @@
     "music.utah.edu"
    ],
    "lang": "en",
-   "load_time": 1.11,
+   "load_time": 0.98,
    "https": true,
    "words": 290,
    "embed": true,
@@ -6961,7 +6962,7 @@
     "authorservices.springernature.com"
    ],
    "lang": "en",
-   "load_time": 0.21,
+   "load_time": 0.14,
    "https": true,
    "words": 1765,
    "embed": false,
@@ -7017,7 +7018,7 @@
     "doi.org"
    ],
    "lang": "en",
-   "load_time": 0.27,
+   "load_time": 0.13,
    "https": true,
    "words": 427,
    "embed": true,
@@ -7071,7 +7072,7 @@
     "exchange.art"
    ],
    "lang": "en",
-   "load_time": 0.33,
+   "load_time": 0.36,
    "https": true,
    "words": 187,
    "embed": true,
@@ -7124,7 +7125,7 @@
     "physicians.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.5,
+   "load_time": 0.64,
    "https": true,
    "words": 267,
    "embed": false,
@@ -7177,7 +7178,7 @@
     "about.codecov.io"
    ],
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.17,
    "https": true,
    "words": 434,
    "embed": false,
@@ -7227,7 +7228,7 @@
     "msp.ucsd.edu"
    ],
    "lang": "en",
-   "load_time": 0.28,
+   "load_time": 0.36,
    "https": true,
    "words": 176,
    "embed": true,
@@ -7280,7 +7281,7 @@
     "about.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.25,
+   "load_time": 0.11,
    "https": true,
    "words": 2399,
    "embed": true,
@@ -7332,7 +7333,7 @@
     "regulations.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.17,
+   "load_time": 0.18,
    "https": true,
    "words": 271,
    "embed": true,
@@ -7384,7 +7385,7 @@
     "health.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.24,
+   "load_time": 0.31,
    "https": true,
    "words": 750,
    "embed": false,
@@ -7438,7 +7439,7 @@
     "mochajs.org"
    ],
    "lang": "en",
-   "load_time": 0.2,
+   "load_time": 0.33,
    "https": true,
    "words": 151,
    "embed": true,
@@ -7491,7 +7492,7 @@
     "uhealthplan.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.24,
+   "load_time": 0.28,
    "https": true,
    "words": 507,
    "embed": false,
@@ -7543,7 +7544,7 @@
     "ala.org"
    ],
    "lang": "?",
-   "load_time": 0.39,
+   "load_time": 0.25,
    "https": true,
    "words": 1454,
    "embed": false,
@@ -7597,7 +7598,7 @@
     "pharmacy.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.78,
+   "load_time": 0.32,
    "https": true,
    "words": 357,
    "embed": false,
@@ -7650,7 +7651,7 @@
     "dentistry.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.59,
+   "load_time": 0.57,
    "https": true,
    "words": 343,
    "embed": false,
@@ -7703,7 +7704,7 @@
     "medicine.utah.edu"
    ],
    "lang": "en",
-   "load_time": 5.55,
+   "load_time": 0.47,
    "https": true,
    "words": 697,
    "embed": false,
@@ -7756,7 +7757,7 @@
     "chaijs.com"
    ],
    "lang": "en",
-   "load_time": 0.46,
+   "load_time": 0.36,
    "https": true,
    "words": 197,
    "embed": true,
@@ -7864,9 +7865,9 @@
     "it.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.73,
+   "load_time": 1.23,
    "https": true,
-   "words": 546,
+   "words": 550,
    "embed": true,
    "safety_checked": "2026-11-28",
    "tech": [
@@ -7880,7 +7881,7 @@
     0.7,
     0.1,
     0.1,
-    0.382,
+    0.383,
     0.5,
     0.05,
     0.15,
@@ -7916,7 +7917,7 @@
     "news.vcu.edu"
    ],
    "lang": "en",
-   "load_time": 0.39,
+   "load_time": 0.26,
    "https": true,
    "words": 359,
    "embed": false,
@@ -7973,7 +7974,7 @@
     "experiments.withgoogle.com"
    ],
    "lang": "?",
-   "load_time": 0.27,
+   "load_time": 0.45,
    "https": true,
    "words": 621,
    "embed": false,
@@ -8027,7 +8028,7 @@
     "explore.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.15,
+   "load_time": 0.18,
    "https": true,
    "words": 162,
    "embed": true,
@@ -8079,7 +8080,7 @@
     "catalog.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.79,
+   "load_time": 0.5,
    "https": true,
    "words": 203,
    "embed": true,
@@ -8132,7 +8133,7 @@
     "curriculum.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.11,
+   "load_time": 0.14,
    "https": true,
    "words": 471,
    "embed": true,
@@ -8183,9 +8184,9 @@
     "cte.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.25,
+   "load_time": 0.36,
    "https": true,
-   "words": 257,
+   "words": 256,
    "embed": true,
    "safety_checked": "2026-11-28",
    "tech": [
@@ -8199,7 +8200,7 @@
     0.6,
     0.1,
     0.1,
-    0.286,
+    0.285,
     0.2,
     0.05,
     0.15,
@@ -8231,7 +8232,7 @@
    "review": "unreviewed",
    "added": "2026-11-14",
    "checked": "2026-11-28",
-   "fails": 1,
+   "fails": 2,
    "aliases": [
     "ucsd.edu"
    ],
@@ -8278,7 +8279,7 @@
    "archive_checked": "2026-11-14",
    "first_seen": 1998,
    "screenshot_file": "8aab04fb5a54582e8952.jpg",
-   "robot_note": "slow (2026-11-28)"
+   "robot_note": "unreachable (2026-11-28)"
   },
   {
    "url": "https://firstgen.utah.edu",
@@ -8292,9 +8293,9 @@
     "firstgen.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.31,
+   "load_time": 0.37,
    "https": true,
-   "words": 273,
+   "words": 275,
    "embed": true,
    "safety_checked": "2026-11-28",
    "tech": [
@@ -8308,7 +8309,7 @@
     0.6,
     0.1,
     0.1,
-    0.291,
+    0.292,
     0.2,
     0.05,
     0.15,
@@ -8344,9 +8345,9 @@
     "sustainability.utah.edu"
    ],
    "lang": "en",
-   "load_time": 1.77,
+   "load_time": 1.15,
    "https": true,
-   "words": 201,
+   "words": 209,
    "embed": true,
    "safety_checked": "2026-11-28",
    "tech": [
@@ -8361,7 +8362,7 @@
     0.7,
     0.1,
     0.1,
-    0.267,
+    0.27,
     0.2,
     0.05,
     0.15,
@@ -8396,7 +8397,7 @@
     "e3.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.1,
+   "load_time": 0.16,
    "https": true,
    "words": 942,
    "embed": true,
@@ -8447,7 +8448,7 @@
     "contest.ip2location.com"
    ],
    "lang": "en",
-   "load_time": 0.23,
+   "load_time": 0.16,
    "https": true,
    "words": 320,
    "embed": false,
@@ -8500,7 +8501,7 @@
     "quest.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.12,
+   "load_time": 0.18,
    "https": true,
    "words": 175,
    "embed": true,
@@ -8552,7 +8553,7 @@
     "evilhat.com"
    ],
    "lang": "en",
-   "load_time": 0.28,
+   "load_time": 0.31,
    "https": true,
    "words": 540,
    "embed": true,
@@ -8606,7 +8607,7 @@
     "cel.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.12,
+   "load_time": 0.29,
    "https": true,
    "words": 340,
    "embed": true,
@@ -21201,17 +21202,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-26",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "careerservices.smumn.edu"
    ],
    "lang": "en",
-   "load_time": 0.76,
+   "load_time": 0.63,
    "https": true,
-   "words": 1176,
+   "words": 1173,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress",
     "React",
@@ -21225,7 +21226,7 @@
     0.8,
     0.1,
     0.1,
-    0.592,
+    0.591,
     0.5,
     0.05,
     0.15,
@@ -21254,17 +21255,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-26",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "support.lenovo.com"
    ],
    "lang": "en",
-   "load_time": 1.14,
+   "load_time": 0.86,
    "https": true,
    "words": 65,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "Hand-coded"
    ],
@@ -21413,17 +21414,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "stride.ucsd.edu"
    ],
    "lang": "en",
-   "load_time": 0.52,
+   "load_time": 0.27,
    "https": true,
    "words": 511,
    "embed": true,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -21466,17 +21467,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "bbpress.org"
    ],
    "lang": "?",
-   "load_time": 0.39,
+   "load_time": 0.33,
    "https": true,
-   "words": 219,
+   "words": 220,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress",
     "jQuery"
@@ -21485,28 +21486,29 @@
     0.1,
     0.05,
     0.0,
-    0.7,
+    0.05,
     0.1,
     0.1,
     0.1,
     0.273,
     0.2,
     0.05,
-    0.3,
+    0.15,
     0.85,
     0.0,
     0.4,
     0.0,
-    0.85
+    0.7
    ],
    "title": "Meet bbPress",
    "description": "Forums, made the WordPress way",
-   "category": "Art",
-   "confidence": 0.6,
+   "category": "Communities",
+   "confidence": 1.0,
    "tags": [],
    "fingerprint": "meetbbpressforumsmadethewordpressway",
    "vibes": [
-    "minimal"
+    "minimal",
+    "retro"
    ],
    "archive_checked": "2026-11-27",
    "first_seen": 2005,
@@ -21518,17 +21520,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "buddypress.org"
    ],
    "lang": "?",
-   "load_time": 0.5,
+   "load_time": 0.29,
    "https": true,
    "words": 303,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress",
     "jQuery"
@@ -21572,17 +21574,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "developer.wordpress.org"
    ],
    "lang": "en",
-   "load_time": 0.69,
+   "load_time": 0.45,
    "https": true,
    "words": 185,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress",
     "jQuery"
@@ -21624,17 +21626,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "hi.wordpress.org"
    ],
    "lang": "hi",
-   "load_time": 0.75,
+   "load_time": 0.45,
    "https": true,
    "words": 379,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -21675,17 +21677,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "da.wordpress.org"
    ],
    "lang": "da",
-   "load_time": 0.95,
+   "load_time": 0.47,
    "https": true,
    "words": 364,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -21726,17 +21728,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "cs.wordpress.org"
    ],
    "lang": "cs",
-   "load_time": 1.0,
+   "load_time": 0.58,
    "https": true,
    "words": 327,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -21775,17 +21777,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "oci.wordpress.org"
    ],
    "lang": "oc",
-   "load_time": 0.84,
+   "load_time": 0.44,
    "https": true,
    "words": 380,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -21828,17 +21830,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "ceb.wordpress.org"
    ],
    "lang": "ce",
-   "load_time": 0.69,
+   "load_time": 0.43,
    "https": true,
    "words": 380,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -21881,17 +21883,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "te.wordpress.org"
    ],
    "lang": "te",
-   "load_time": 0.68,
+   "load_time": 0.49,
    "https": true,
    "words": 378,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -21934,17 +21936,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "zh-hk.wordpress.org"
    ],
    "lang": "zh",
-   "load_time": 0.86,
+   "load_time": 0.58,
    "https": true,
    "words": 390,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -21987,17 +21989,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "ca-valencia.wordpress.org"
    ],
    "lang": "ca",
-   "load_time": 0.68,
+   "load_time": 0.46,
    "https": true,
    "words": 384,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -22040,17 +22042,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "jv.wordpress.org"
    ],
    "lang": "jv",
-   "load_time": 0.71,
+   "load_time": 0.43,
    "https": true,
    "words": 396,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -22093,17 +22095,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "si.wordpress.org"
    ],
    "lang": "si",
-   "load_time": 0.76,
+   "load_time": 0.4,
    "https": true,
    "words": 387,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -22146,17 +22148,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "tl.wordpress.org"
    ],
    "lang": "tl",
-   "load_time": 0.82,
+   "load_time": 0.43,
    "https": true,
    "words": 372,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -22199,17 +22201,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "uz.wordpress.org"
    ],
    "lang": "uz",
-   "load_time": 0.8,
+   "load_time": 0.53,
    "https": true,
    "words": 391,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -22252,17 +22254,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "lt.wordpress.org"
    ],
    "lang": "lt",
-   "load_time": 0.98,
+   "load_time": 0.59,
    "https": true,
    "words": 399,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -22305,17 +22307,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "is.wordpress.org"
    ],
    "lang": "is",
-   "load_time": 0.88,
+   "load_time": 0.46,
    "https": true,
    "words": 392,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -22358,17 +22360,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "es-gt.wordpress.org"
    ],
    "lang": "es",
-   "load_time": 0.84,
+   "load_time": 0.46,
    "https": true,
    "words": 397,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -22411,17 +22413,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "af.wordpress.org"
    ],
    "lang": "af",
-   "load_time": 1.02,
+   "load_time": 0.56,
    "https": true,
    "words": 401,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -22464,17 +22466,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "ga.wordpress.org"
    ],
    "lang": "ga",
-   "load_time": 0.73,
+   "load_time": 0.44,
    "https": true,
    "words": 352,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -22517,17 +22519,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "ms.wordpress.org"
    ],
    "lang": "ms",
-   "load_time": 0.74,
+   "load_time": 0.5,
    "https": true,
    "words": 380,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
@@ -22569,17 +22571,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "business.vcu.edu"
    ],
    "lang": "en",
-   "load_time": 0.79,
+   "load_time": 0.4,
    "https": true,
    "words": 600,
    "embed": true,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress",
     "jQuery"
@@ -22620,42 +22622,42 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "lin.wordpress.org"
    ],
    "lang": "li",
-   "load_time": 0.66,
+   "load_time": 0.41,
    "https": true,
    "words": 351,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
    "vector": [
-    0.22,
+    0.72,
     0.05,
     0.0,
-    0.7,
-    0.1,
+    0.15,
+    0.6,
     0.2,
     0.1,
     0.317,
     0.5,
     0.05,
-    0.3,
+    0.15,
     0.85,
     0.0,
     0.4,
     0.0,
-    0.85
+    0.7
    ],
    "title": "WordPress na lingala ya Congo",
    "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
-   "category": "Art",
-   "confidence": 0.6,
+   "category": "Developer",
+   "confidence": 0.67,
    "tags": [
     "Communities"
    ],
@@ -22672,32 +22674,32 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "bn.wordpress.org"
    ],
    "lang": "bn",
-   "load_time": 0.87,
+   "load_time": 0.54,
    "https": true,
    "words": 324,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
    "vector": [
-    0.22,
+    0.72,
     0.05,
     0.0,
-    0.8,
+    0.25,
     0.1,
     0.1,
-    0.1,
+    0.3,
     0.308,
     0.5,
     0.05,
-    0.3,
+    0.15,
     0.85,
     0.0,
     0.4,
@@ -22706,8 +22708,8 @@
    ],
    "title": "WordPress.org বাংলা",
    "description": "Create any website with flexible design tools and the power of blocks. Start with a blank canvas or choose a theme. Customize every detail—no code needed.",
-   "category": "Art",
-   "confidence": 0.6,
+   "category": "Tools",
+   "confidence": 0.61,
    "tags": [
     "Art",
     "Developer"
@@ -22725,42 +22727,42 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "tir.wordpress.org"
    ],
    "lang": "ti",
-   "load_time": 0.69,
+   "load_time": 0.4,
    "https": true,
    "words": 351,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
    "vector": [
-    0.22,
+    0.72,
     0.05,
     0.0,
-    0.7,
-    0.1,
+    0.15,
+    0.6,
     0.2,
     0.1,
     0.317,
     0.5,
     0.05,
-    0.3,
+    0.15,
     0.85,
     0.0,
     0.4,
     0.0,
-    0.85
+    0.7
    ],
    "title": "WordPress.org Tigrigna",
    "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
-   "category": "Art",
-   "confidence": 0.6,
+   "category": "Developer",
+   "confidence": 0.67,
    "tags": [
     "Communities"
    ],
@@ -22777,42 +22779,42 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "ltz.wordpress.org"
    ],
    "lang": "lb",
-   "load_time": 0.74,
+   "load_time": 0.47,
    "https": true,
    "words": 352,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
    "vector": [
-    0.22,
+    0.72,
     0.05,
     0.0,
-    0.7,
-    0.1,
+    0.15,
+    0.6,
     0.2,
     0.1,
     0.317,
     0.5,
     0.05,
-    0.3,
+    0.15,
     0.85,
     0.0,
     0.4,
     0.0,
-    0.85
+    0.7
    ],
    "title": "WordPress.org Lëtzebuergesch",
    "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
-   "category": "Art",
-   "confidence": 0.6,
+   "category": "Developer",
+   "confidence": 0.67,
    "tags": [
     "Communities"
    ],
@@ -22829,42 +22831,42 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "ssw.wordpress.org"
    ],
    "lang": "ss",
-   "load_time": 0.7,
+   "load_time": 0.43,
    "https": true,
    "words": 351,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
    "vector": [
-    0.22,
+    0.72,
     0.05,
     0.0,
-    0.7,
-    0.1,
+    0.15,
+    0.6,
     0.2,
     0.1,
     0.317,
     0.5,
     0.05,
-    0.3,
+    0.15,
     0.85,
     0.0,
     0.4,
     0.0,
-    0.85
+    0.7
    ],
    "title": "WordPress.org SiSwati",
    "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
-   "category": "Art",
-   "confidence": 0.6,
+   "category": "Developer",
+   "confidence": 0.67,
    "tags": [
     "Communities"
    ],
@@ -22881,42 +22883,42 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "sl.wordpress.org"
    ],
    "lang": "sl",
-   "load_time": 0.85,
+   "load_time": 0.56,
    "https": true,
    "words": 362,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
    "vector": [
-    0.22,
+    0.72,
     0.05,
     0.0,
-    0.7,
-    0.1,
+    0.15,
+    0.6,
     0.2,
     0.1,
     0.321,
     0.5,
     0.05,
-    0.3,
+    0.15,
     0.85,
     0.0,
     0.4,
     0.0,
-    0.85
+    0.7
    ],
    "title": "WordPress.org Slovenija",
    "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
-   "category": "Art",
-   "confidence": 0.6,
+   "category": "Developer",
+   "confidence": 0.67,
    "tags": [
     "Communities"
    ],
@@ -22933,42 +22935,42 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "sq-xk.wordpress.org"
    ],
    "lang": "sq",
-   "load_time": 0.75,
+   "load_time": 0.45,
    "https": true,
    "words": 351,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
    "vector": [
-    0.22,
+    0.72,
     0.05,
     0.0,
-    0.7,
-    0.1,
+    0.15,
+    0.6,
     0.2,
     0.1,
     0.317,
     0.5,
     0.05,
-    0.3,
+    0.15,
     0.85,
     0.0,
     0.4,
     0.0,
-    0.85
+    0.7
    ],
    "title": "WordPress.org Shqip (Kosovo)",
    "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
-   "category": "Art",
-   "confidence": 0.6,
+   "category": "Developer",
+   "confidence": 0.67,
    "tags": [
     "Communities"
    ],
@@ -22985,42 +22987,42 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "so.wordpress.org"
    ],
    "lang": "so",
-   "load_time": 0.67,
+   "load_time": 0.44,
    "https": true,
    "words": 354,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
    "vector": [
-    0.22,
+    0.72,
     0.05,
     0.0,
-    0.7,
-    0.1,
+    0.15,
+    0.6,
     0.2,
     0.1,
     0.318,
     0.5,
     0.05,
-    0.3,
+    0.15,
     0.85,
     0.0,
     0.4,
     0.0,
-    0.85
+    0.7
    ],
    "title": "WordPress.org Soomaali",
    "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
-   "category": "Art",
-   "confidence": 0.6,
+   "category": "Developer",
+   "confidence": 0.67,
    "tags": [
     "Communities"
    ],
@@ -23037,32 +23039,32 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "tw.wordpress.org"
    ],
    "lang": "zh",
-   "load_time": 0.72,
+   "load_time": 0.62,
    "https": true,
    "words": 214,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
    "vector": [
-    0.22,
+    0.84,
     0.05,
     0.0,
-    0.7,
+    0.15,
     0.1,
     0.1,
-    0.1,
+    0.3,
     0.271,
     0.2,
     0.05,
-    0.3,
+    0.15,
     0.85,
     0.0,
     0.4,
@@ -23071,8 +23073,8 @@
    ],
    "title": "WordPress.org Taiwan 正體中文",
    "description": "WordPress 是一個可以讓任何人輕鬆建置美觀網站、部落格或 App 的開放原始碼軟體。",
-   "category": "Art",
-   "confidence": 0.6,
+   "category": "Tools",
+   "confidence": 0.72,
    "tags": [],
    "fingerprint": "wordpressorgtaiwanwordpressapp",
    "vibes": [
@@ -23088,42 +23090,42 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "bre.wordpress.org"
    ],
    "lang": "br",
-   "load_time": 0.66,
+   "load_time": 0.37,
    "https": true,
    "words": 351,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
    "vector": [
-    0.22,
+    0.72,
     0.05,
     0.0,
-    0.7,
-    0.1,
+    0.15,
+    0.6,
     0.2,
     0.1,
     0.317,
     0.5,
     0.05,
-    0.3,
+    0.15,
     0.85,
     0.0,
     0.4,
     0.0,
-    0.85
+    0.7
    ],
    "title": "WordPress.org Brezhoneg",
    "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
-   "category": "Art",
-   "confidence": 0.6,
+   "category": "Developer",
+   "confidence": 0.67,
    "tags": [
     "Communities"
    ],
@@ -23140,42 +23142,42 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "fr.wordpress.org"
    ],
    "lang": "fr",
-   "load_time": 1.03,
+   "load_time": 0.53,
    "https": true,
    "words": 401,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
    "vector": [
-    0.22,
+    0.72,
     0.05,
     0.0,
-    0.7,
-    0.1,
+    0.15,
+    0.6,
     0.2,
     0.1,
     0.334,
     0.5,
     0.05,
-    0.3,
+    0.15,
     0.85,
     0.0,
     0.4,
     0.0,
-    0.85
+    0.7
    ],
    "title": "WordPress.org Français",
    "description": "Logiciel open source permettant de créer facilement un beau site web, blog ou application.",
-   "category": "Art",
-   "confidence": 0.6,
+   "category": "Developer",
+   "confidence": 0.64,
    "tags": [
     "Personal",
     "Technology"
@@ -23193,42 +23195,42 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "pt.wordpress.org"
    ],
    "lang": "pt",
-   "load_time": 0.84,
+   "load_time": 0.67,
    "https": true,
    "words": 370,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
    "vector": [
-    0.22,
+    0.72,
     0.05,
     0.0,
-    0.7,
-    0.1,
+    0.15,
+    0.6,
     0.2,
     0.1,
     0.323,
     0.5,
     0.05,
-    0.3,
+    0.15,
     0.85,
     0.0,
     0.4,
     0.0,
-    0.85
+    0.7
    ],
    "title": "WordPress.org Portugal",
    "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
-   "category": "Art",
-   "confidence": 0.6,
+   "category": "Developer",
+   "confidence": 0.59,
    "tags": [
     "Personal",
     "Tools"
@@ -23246,42 +23248,42 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "fails": 0,
    "aliases": [
     "roh.wordpress.org"
    ],
    "lang": "rm",
-   "load_time": 0.71,
+   "load_time": 0.42,
    "https": true,
    "words": 351,
    "embed": false,
-   "safety_checked": "2026-11-27",
+   "safety_checked": "2026-11-28",
    "tech": [
     "WordPress"
    ],
    "vector": [
-    0.22,
+    0.72,
     0.05,
     0.0,
-    0.7,
-    0.1,
+    0.15,
+    0.6,
     0.2,
     0.1,
     0.317,
     0.5,
     0.05,
-    0.3,
+    0.15,
     0.85,
     0.0,
     0.4,
     0.0,
-    0.85
+    0.7
    ],
    "title": "WordPress.org Rumantsch",
    "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
-   "category": "Art",
-   "confidence": 0.6,
+   "category": "Developer",
+   "confidence": 0.67,
    "tags": [
     "Communities"
    ],
@@ -23396,6 +23398,1451 @@
    "archive_checked": "2026-11-28",
    "first_seen": 2023,
    "screenshot_file": "8958423930c8ec94fdc0.jpg"
+  },
+  {
+   "url": "https://weareaptn.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "weareaptn.org"
+   ],
+   "lang": "en",
+   "load_time": 0.74,
+   "https": true,
+   "words": 744,
+   "embed": true,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress",
+    "jQuery"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.05,
+    0.3,
+    0.1,
+    0.1,
+    0.448,
+    0.5,
+    0.05,
+    0.3,
+    0.85,
+    1.0,
+    0.4,
+    0.0,
+    0.7
+   ],
+   "title": "Asia Pacific Transgender Network",
+   "description": "Our Work Across Asia and the Pacific, trans and gender diverse people are denied fundamental human rights, from legal recognition to employment, housing and health services.",
+   "category": "Communities",
+   "confidence": 1.0,
+   "tags": [],
+   "fingerprint": "asiapacifictransgendernetworkourworkacrossasiaandthepacifictransandgenderdiversepeoplearedenied",
+   "vibes": [],
+   "archive_checked": "2026-11-28",
+   "first_seen": 2015,
+   "screenshot_file": "75f8fec7a678deaed207.jpg"
+  },
+  {
+   "url": "https://lalgbtcenter.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "lalgbtcenter.org"
+   ],
+   "lang": "en",
+   "load_time": 0.18,
+   "https": true,
+   "words": 505,
+   "embed": true,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress",
+    "jQuery",
+    "Bootstrap",
+    "Tailwind"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.05,
+    0.1,
+    0.1,
+    0.1,
+    0.368,
+    0.5,
+    0.05,
+    0.15,
+    0.85,
+    1.0,
+    0.4,
+    0.0,
+    0.7
+   ],
+   "title": "Los Angeles LGBT Center",
+   "description": "The Los Angeles LGBT Center is a safe and welcoming place where the LGBTQ+ community finds help, hope, and support when it is needed the most.",
+   "category": "Communities",
+   "confidence": 1.0,
+   "tags": [],
+   "fingerprint": "losangeleslgbtcenterthelosangeleslgbtcenterisasafeandwelcomingplacewherethelgbtqcommu",
+   "vibes": [],
+   "archive_checked": "2026-11-28",
+   "first_seen": 2014,
+   "screenshot_file": "4889b7fb51171e5bf608.jpg"
+  },
+  {
+   "url": "https://trans.health",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "trans.health"
+   ],
+   "lang": "en",
+   "load_time": 0.23,
+   "https": true,
+   "words": 459,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress",
+    "jQuery"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.05,
+    0.1,
+    0.1,
+    0.1,
+    0.353,
+    0.5,
+    0.05,
+    0.15,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.7
+   ],
+   "title": "Transgender Health and Wellness Center",
+   "description": "Donate to TH&WC. Your support will directly affect lives in a way that will forever impact them. Each generous donation helps expand our vital services to those in need.",
+   "category": "Communities",
+   "confidence": 1.0,
+   "tags": [],
+   "fingerprint": "transgenderhealthandwellnesscenterdonatetothwcyoursupportwilldirectlyaffectlivesinawaythatwillfore",
+   "vibes": [],
+   "archive_checked": "2026-11-28",
+   "first_seen": 2019,
+   "screenshot_file": "8672f403d9f98c06243f.jpg"
+  },
+  {
+   "url": "https://stonewallfoundation.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "stonewallfoundation.org"
+   ],
+   "lang": "en",
+   "load_time": 0.59,
+   "https": true,
+   "words": 101,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "Squarespace"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.05,
+    0.1,
+    0.1,
+    0.1,
+    0.234,
+    0.2,
+    0.05,
+    0.15,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.7
+   ],
+   "title": "Stonewall Community Foundation",
+   "description": "Stonewall is a community foundation for lesbian, gay, bisexual, transgender, queer, and ally donors, volunteers, and grant and scholarship seekers.",
+   "category": "Communities",
+   "confidence": 0.94,
+   "tags": [],
+   "fingerprint": "stonewallcommunityfoundationstonewallisacommunityfoundationforlesbiangaybisexualtransgenderque",
+   "vibes": [
+    "minimal"
+   ],
+   "archive_checked": "2026-11-28",
+   "first_seen": 2001,
+   "screenshot_file": "a273a14b168f79101099.jpg"
+  },
+  {
+   "url": "https://folxhealth.com",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "folxhealth.com"
+   ],
+   "lang": "en",
+   "load_time": 0.41,
+   "https": true,
+   "words": 919,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "Next.js",
+    "Tailwind"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.05,
+    0.3,
+    0.1,
+    0.1,
+    0.506,
+    0.5,
+    0.05,
+    0.15,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.7
+   ],
+   "title": "Folx",
+   "description": "FOLX is a nationwide healthcare provider for the LGBTQIA+ community. We deliver affirming and joyful care that celebrates your identity and honors your choices.",
+   "category": "Communities",
+   "confidence": 1.0,
+   "tags": [],
+   "fingerprint": "folxfolxisanationwidehealthcareproviderforthelgbtqiacommunitywedeliver",
+   "vibes": [],
+   "archive_checked": "2026-11-28",
+   "first_seen": 2020,
+   "screenshot_file": "1b62b3e1fa87d2389e83.jpg"
+  },
+  {
+   "url": "https://isna.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "isna.org"
+   ],
+   "lang": "en",
+   "load_time": 0.15,
+   "https": true,
+   "words": 1172,
+   "embed": true,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "Hand-coded"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.05,
+    0.3,
+    0.1,
+    0.1,
+    0.591,
+    0.5,
+    0.05,
+    0.15,
+    0.85,
+    1.0,
+    0.5,
+    0.0,
+    0.7
+   ],
+   "title": "Intersex Society of North America",
+   "description": "The Intersex Society of North America (ISNA) is devoted to systemic change to end shame, secrecy, and unwanted genital surgeries for people born with an anatomy that someone decided is not standard…",
+   "category": "Communities",
+   "confidence": 0.76,
+   "tags": [],
+   "fingerprint": "intersexsocietyofnorthamericatheintersexsocietyofnorthamericaisnaisdevotedtosystemicchangetoen",
+   "vibes": [
+    "handmade"
+   ],
+   "archive_checked": "2026-11-28",
+   "first_seen": 1998,
+   "screenshot_file": "7a55dd82a90e45ea7758.jpg"
+  },
+  {
+   "url": "https://queersoccersd.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "queersoccersd.org"
+   ],
+   "lang": "en",
+   "load_time": 0.68,
+   "https": true,
+   "words": 102,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "Hand-coded"
+   ],
+   "vector": [
+    0.1,
+    0.89,
+    0.0,
+    0.05,
+    0.1,
+    0.1,
+    0.4,
+    0.534,
+    0.2,
+    0.05,
+    0.3,
+    0.85,
+    0.0,
+    0.5,
+    0.0,
+    0.85
+   ],
+   "title": "Queer Soccer San Diego",
+   "description": "Queer Soccer San Diego organizes free pickup soccer events for queer adults of all skill levels.",
+   "category": "Games",
+   "confidence": 0.76,
+   "tags": [],
+   "fingerprint": "queersoccersandiegoqueersoccersandiegoorganizesfreepickupsoccereventsforqueeradultsofa",
+   "vibes": [
+    "playful",
+    "handmade",
+    "minimal"
+   ],
+   "archive_checked": "2026-11-28",
+   "first_seen": 2023,
+   "screenshot_file": "eab4fbd372c704f8ef11.jpg"
+  },
+  {
+   "url": "https://yourtact.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "yourtact.org"
+   ],
+   "lang": "en",
+   "load_time": 0.25,
+   "https": true,
+   "words": 362,
+   "embed": true,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.05,
+    0.1,
+    0.1,
+    0.1,
+    0.321,
+    0.5,
+    0.05,
+    0.3,
+    0.85,
+    1.0,
+    0.4,
+    0.0,
+    0.7
+   ],
+   "title": "Trans Advocacy and Care Team",
+   "description": "Trans Advocacy and Care Team Oakland, CA Trans Advocacy & Care Team is a fiscally sponsored project of Social Good Fund, a California no",
+   "category": "Business",
+   "confidence": 0.74,
+   "tags": [],
+   "fingerprint": "transadvocacyandcareteamtransadvocacyandcareteamoaklandcatransadvocacycareteamisafiscall",
+   "vibes": [],
+   "archive_checked": "2026-11-28",
+   "first_seen": 2011,
+   "screenshot_file": "cd533a3aa5aa5e0bfde7.jpg"
+  },
+  {
+   "url": "https://ilga.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "ilga.org"
+   ],
+   "lang": "en",
+   "load_time": 2.47,
+   "https": true,
+   "words": 560,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress",
+    "jQuery"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.05,
+    0.6,
+    0.1,
+    0.1,
+    0.387,
+    0.5,
+    0.05,
+    0.15,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.45
+   ],
+   "title": "ILGA World",
+   "description": "The International Lesbian, Gay, Bisexual, Trans, & Intersex Association – unites organisations protecting LGBTQ+ people's rights",
+   "category": "News",
+   "confidence": 0.68,
+   "tags": [],
+   "fingerprint": "ilgaworldtheinternationallesbiangaybisexualtransintersexassociationunites",
+   "vibes": [],
+   "archive_checked": "2026-11-28",
+   "first_seen": 1998,
+   "screenshot_file": "acfa9465913f37d1efbc.jpg"
+  },
+  {
+   "url": "https://fhcsd.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "fhcsd.org"
+   ],
+   "lang": "en",
+   "load_time": 0.59,
+   "https": true,
+   "words": 398,
+   "embed": true,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress",
+    "jQuery"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.7,
+    0.1,
+    0.1,
+    0.1,
+    0.333,
+    0.5,
+    0.05,
+    0.3,
+    0.85,
+    1.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "Family Health Centers of San Diego",
+   "description": "As one of the top clinics in Southern California, Family Health Centers of San Diego offers low-cost health services to the uninsured.",
+   "category": "Art",
+   "confidence": 0.6,
+   "tags": [],
+   "fingerprint": "familyhealthcentersofsandiegoasoneofthetopclinicsinsoutherncaliforniafamilyhealthcentersofsand",
+   "vibes": [],
+   "archive_checked": "2026-11-28",
+   "first_seen": 2001,
+   "screenshot_file": "efd41dfc331ce68d2e1c.jpg"
+  },
+  {
+   "url": "https://glaad.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "glaad.org"
+   ],
+   "lang": "en",
+   "load_time": 1.4,
+   "https": true,
+   "words": 1670,
+   "embed": true,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress",
+    "jQuery"
+   ],
+   "vector": [
+    0.1,
+    0.77,
+    0.0,
+    0.05,
+    0.3,
+    0.1,
+    0.3,
+    1.0,
+    0.2,
+    0.05,
+    0.3,
+    0.85,
+    1.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "GLAAD | GLAAD rewrites the script for LGBTQ acceptance.",
+   "description": "GLAAD is a non-profit LGBTQ advocacy organization focused on cultural change to ensure fair, accurate, and inclusive representation to advance LGBTQ acceptance.",
+   "category": "Games",
+   "confidence": 0.6,
+   "tags": [],
+   "fingerprint": "glaadglaadrewritesthescriptforlgbtqacceptanceglaadisanonprofitlgbtqadvocacyorganizationfocusedonculturalchangeto",
+   "vibes": [],
+   "archive_checked": "2026-11-28",
+   "first_seen": 1996,
+   "screenshot_file": "9915b635a5a00d452d50.jpg"
+  },
+  {
+   "url": "https://teachingprofessor.com",
+   "source": "link from lxdcards.utah.edu",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "teachingprofessor.com"
+   ],
+   "lang": "en",
+   "load_time": 1.57,
+   "https": true,
+   "words": 675,
+   "embed": true,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress",
+    "jQuery"
+   ],
+   "vector": [
+    0.22,
+    0.05,
+    0.0,
+    0.7,
+    0.4,
+    0.1,
+    0.1,
+    0.425,
+    0.5,
+    0.05,
+    0.3,
+    0.85,
+    1.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "The Teaching Professor",
+   "description": "A trusted resource for evidence-based ideas, strategies that work, and pragmatic approaches to enhance learning in the college classroom.",
+   "category": "Art",
+   "confidence": 0.6,
+   "tags": [],
+   "fingerprint": "theteachingprofessoratrustedresourceforevidencebasedideasstrategiesthatworkandpragmatic",
+   "vibes": [],
+   "archive_checked": "2026-11-28",
+   "first_seen": 2003,
+   "screenshot_file": "25c988fa69e7c2c6b027.jpg"
+  },
+  {
+   "url": "https://nl.wordpress.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "nl.wordpress.org"
+   ],
+   "lang": "nl",
+   "load_time": 2.87,
+   "https": true,
+   "words": 401,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress"
+   ],
+   "vector": [
+    0.72,
+    0.05,
+    0.0,
+    0.05,
+    0.6,
+    0.2,
+    0.1,
+    0.334,
+    0.5,
+    0.05,
+    0.15,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.7
+   ],
+   "title": "WordPress.org Nederlands",
+   "description": "Open source software waar je een eenvoudig prachtige sites, blogs of apps mee kunt maken.",
+   "category": "Developer",
+   "confidence": 0.68,
+   "tags": [],
+   "fingerprint": "wordpressorgnederlandsopensourcesoftwarewaarjeeeneenvoudigprachtigesitesblogsofappsmeeku",
+   "vibes": [],
+   "archive_checked": "2026-11-28",
+   "first_seen": 2008,
+   "screenshot_file": "d511fa8479c07cd5d19c.jpg"
+  },
+  {
+   "url": "https://gd.wordpress.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "gd.wordpress.org"
+   ],
+   "lang": "gd",
+   "load_time": 0.62,
+   "https": true,
+   "words": 395,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress"
+   ],
+   "vector": [
+    0.72,
+    0.05,
+    0.0,
+    0.15,
+    0.6,
+    0.2,
+    0.1,
+    0.332,
+    0.5,
+    0.05,
+    0.15,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.7
+   ],
+   "title": "WordPress.org Gàidhlig",
+   "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
+   "category": "Developer",
+   "confidence": 0.67,
+   "tags": [
+    "Communities"
+   ],
+   "fingerprint": "wordpressorggidhligopensourcesoftwarewhichyoucanusetoeasilycreateabeautifulwebsiteblo",
+   "vibes": [
+    "artsy"
+   ],
+   "archive_checked": "2026-11-28",
+   "first_seen": 2012,
+   "screenshot_file": "52a1394872acbf5031ec.jpg"
+  },
+  {
+   "url": "https://az.wordpress.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "az.wordpress.org"
+   ],
+   "lang": "az",
+   "load_time": 0.56,
+   "https": true,
+   "words": 396,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress"
+   ],
+   "vector": [
+    0.72,
+    0.05,
+    0.0,
+    0.15,
+    0.6,
+    0.2,
+    0.1,
+    0.332,
+    0.5,
+    0.05,
+    0.15,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.7
+   ],
+   "title": "WordPress.org Azərbaycan dili",
+   "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
+   "category": "Developer",
+   "confidence": 0.67,
+   "tags": [
+    "Communities"
+   ],
+   "fingerprint": "wordpressorgazrbaycandiliopensourcesoftwarewhichyoucanusetoeasilycreateabeautifulwebsiteblo",
+   "vibes": [
+    "artsy"
+   ],
+   "archive_checked": "2026-11-28",
+   "first_seen": 2012,
+   "screenshot_file": "eeed9444531a313b995b.jpg"
+  },
+  {
+   "url": "https://fao.wordpress.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "fao.wordpress.org"
+   ],
+   "lang": "fo",
+   "load_time": 0.44,
+   "https": true,
+   "words": 351,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress"
+   ],
+   "vector": [
+    0.22,
+    0.05,
+    0.0,
+    0.7,
+    0.1,
+    0.2,
+    0.1,
+    0.317,
+    0.5,
+    0.05,
+    0.3,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "WordPress.org Faroese",
+   "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
+   "category": "Art",
+   "confidence": 0.6,
+   "tags": [
+    "Communities"
+   ],
+   "fingerprint": "wordpressorgfaroeseopensourcesoftwarewhichyoucanusetoeasilycreateabeautifulwebsiteblo",
+   "vibes": [
+    "artsy"
+   ],
+   "archive_checked": "2026-11-28",
+   "first_seen": 2016,
+   "screenshot_file": "a0b98bd6a38e96181bef.jpg"
+  },
+  {
+   "url": "https://mya.wordpress.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "mya.wordpress.org"
+   ],
+   "lang": "my",
+   "load_time": 0.47,
+   "https": true,
+   "words": 263,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress"
+   ],
+   "vector": [
+    0.22,
+    0.05,
+    0.0,
+    0.8,
+    0.1,
+    0.1,
+    0.1,
+    0.288,
+    0.2,
+    0.05,
+    0.3,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "WordPress.org မြန်မာ | Burmese",
+   "description": "Create any website with flexible design tools and the power of blocks. Start with a blank canvas or choose a theme. Customize every detail—no code needed.",
+   "category": "Art",
+   "confidence": 0.6,
+   "tags": [
+    "Developer",
+    "Art"
+   ],
+   "fingerprint": "wordpressorgburmesecreateanywebsitewithflexibledesigntoolsandthepowerofblocksstartwit",
+   "vibes": [
+    "artsy",
+    "minimal"
+   ],
+   "archive_checked": "2026-11-28",
+   "first_seen": 2011,
+   "screenshot_file": "020ead56b6721b607818.jpg"
+  },
+  {
+   "url": "https://mri.wordpress.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "mri.wordpress.org"
+   ],
+   "lang": "mr",
+   "load_time": 0.46,
+   "https": true,
+   "words": 361,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress"
+   ],
+   "vector": [
+    0.22,
+    0.05,
+    0.0,
+    0.7,
+    0.1,
+    0.2,
+    0.1,
+    0.32,
+    0.5,
+    0.05,
+    0.3,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "WordPress.org Te Reo Māori",
+   "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
+   "category": "Art",
+   "confidence": 0.6,
+   "tags": [
+    "Communities"
+   ],
+   "fingerprint": "wordpressorgtereomoriopensourcesoftwarewhichyoucanusetoeasilycreateabeautifulwebsiteblo",
+   "vibes": [
+    "artsy"
+   ],
+   "archive_checked": "2026-11-28",
+   "first_seen": 2013,
+   "screenshot_file": "60d2bb7ff8c1b53a4968.jpg"
+  },
+  {
+   "url": "https://hau.wordpress.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "hau.wordpress.org"
+   ],
+   "lang": "ha",
+   "load_time": 0.45,
+   "https": true,
+   "words": 351,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress"
+   ],
+   "vector": [
+    0.22,
+    0.05,
+    0.0,
+    0.7,
+    0.1,
+    0.2,
+    0.1,
+    0.317,
+    0.5,
+    0.05,
+    0.3,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "WordPress.org Hausa",
+   "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
+   "category": "Art",
+   "confidence": 0.6,
+   "tags": [
+    "Communities"
+   ],
+   "fingerprint": "wordpressorghausaopensourcesoftwarewhichyoucanusetoeasilycreateabeautifulwebsiteblo",
+   "vibes": [
+    "artsy"
+   ],
+   "archive_checked": "2026-11-28",
+   "first_seen": 2017,
+   "screenshot_file": "55596865cd2a675985b7.jpg"
+  },
+  {
+   "url": "https://et.wordpress.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "et.wordpress.org"
+   ],
+   "lang": "et",
+   "load_time": 0.52,
+   "https": true,
+   "words": 362,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress"
+   ],
+   "vector": [
+    0.22,
+    0.05,
+    0.0,
+    0.7,
+    0.1,
+    0.2,
+    0.1,
+    0.321,
+    0.5,
+    0.05,
+    0.3,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "WordPress.org Eesti",
+   "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
+   "category": "Art",
+   "confidence": 0.6,
+   "tags": [
+    "Communities"
+   ],
+   "fingerprint": "wordpressorgeestiopensourcesoftwarewhichyoucanusetoeasilycreateabeautifulwebsiteblo",
+   "vibes": [
+    "artsy"
+   ],
+   "archive_checked": "2026-11-28",
+   "screenshot_file": "771e3d7aee83e88ae03f.jpg"
+  },
+  {
+   "url": "https://kin.wordpress.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "kin.wordpress.org"
+   ],
+   "lang": "rw",
+   "load_time": 0.41,
+   "https": true,
+   "words": 351,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress"
+   ],
+   "vector": [
+    0.22,
+    0.05,
+    0.0,
+    0.7,
+    0.1,
+    0.2,
+    0.1,
+    0.317,
+    0.5,
+    0.05,
+    0.3,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "WordPress.org Ikinyarwanda",
+   "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
+   "category": "Art",
+   "confidence": 0.6,
+   "tags": [
+    "Communities"
+   ],
+   "fingerprint": "wordpressorgikinyarwandaopensourcesoftwarewhichyoucanusetoeasilycreateabeautifulwebsiteblo",
+   "vibes": [
+    "artsy"
+   ],
+   "archive_checked": "2026-11-28",
+   "first_seen": 2016,
+   "screenshot_file": "4a6ceefff5eadc0d0fe1.jpg"
+  },
+  {
+   "url": "https://kir.wordpress.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "kir.wordpress.org"
+   ],
+   "lang": "ky",
+   "load_time": 0.47,
+   "https": true,
+   "words": 348,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress"
+   ],
+   "vector": [
+    0.22,
+    0.05,
+    0.0,
+    0.7,
+    0.1,
+    0.2,
+    0.1,
+    0.316,
+    0.5,
+    0.05,
+    0.3,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "WordPress.org Kyrgyz",
+   "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
+   "category": "Art",
+   "confidence": 0.6,
+   "tags": [
+    "Personal",
+    "Tools"
+   ],
+   "fingerprint": "wordpressorgkyrgyzopensourcesoftwarewhichyoucanusetoeasilycreateabeautifulwebsiteblo",
+   "vibes": [
+    "artsy"
+   ],
+   "archive_checked": "2026-11-28",
+   "screenshot_file": "c5e3de11c499c45de454.jpg"
+  },
+  {
+   "url": "https://zul.wordpress.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "zul.wordpress.org"
+   ],
+   "lang": "zu",
+   "load_time": 0.38,
+   "https": true,
+   "words": 351,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress"
+   ],
+   "vector": [
+    0.22,
+    0.05,
+    0.0,
+    0.7,
+    0.1,
+    0.2,
+    0.1,
+    0.317,
+    0.5,
+    0.05,
+    0.3,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "WordPress.org isiZulu",
+   "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
+   "category": "Art",
+   "confidence": 0.6,
+   "tags": [
+    "Communities"
+   ],
+   "fingerprint": "wordpressorgisizuluopensourcesoftwarewhichyoucanusetoeasilycreateabeautifulwebsiteblo",
+   "vibes": [
+    "artsy"
+   ],
+   "archive_checked": "2026-11-28",
+   "screenshot_file": "817751b043396c92eb69.jpg"
+  },
+  {
+   "url": "https://tuk.wordpress.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "tuk.wordpress.org"
+   ],
+   "lang": "tu",
+   "load_time": 0.47,
+   "https": true,
+   "words": 351,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress"
+   ],
+   "vector": [
+    0.22,
+    0.05,
+    0.0,
+    0.7,
+    0.1,
+    0.2,
+    0.1,
+    0.317,
+    0.5,
+    0.05,
+    0.3,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "WordPress.org Türkmençe",
+   "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
+   "category": "Art",
+   "confidence": 0.6,
+   "tags": [
+    "Communities"
+   ],
+   "fingerprint": "wordpressorgtrkmeneopensourcesoftwarewhichyoucanusetoeasilycreateabeautifulwebsiteblo",
+   "vibes": [
+    "artsy"
+   ],
+   "archive_checked": "2026-11-28",
+   "screenshot_file": "3244397c213fa7c263b4.jpg"
+  },
+  {
+   "url": "https://nb.wordpress.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "nb.wordpress.org"
+   ],
+   "lang": "nb",
+   "load_time": 0.71,
+   "https": true,
+   "words": 356,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress"
+   ],
+   "vector": [
+    0.22,
+    0.05,
+    0.0,
+    0.7,
+    0.1,
+    0.2,
+    0.1,
+    0.319,
+    0.5,
+    0.05,
+    0.3,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "WordPress.org Norsk (Bokmål)",
+   "description": "Åpen kildekode-programvare du kan bruke til å lage et nydelig nettsted, en blogg eller en app.",
+   "category": "Art",
+   "confidence": 0.6,
+   "tags": [
+    "Tools"
+   ],
+   "fingerprint": "wordpressorgnorskbokmlpenkildekodeprogramvaredukanbruketillageetnydelignettstedenblogg",
+   "vibes": [
+    "artsy"
+   ],
+   "archive_checked": "2026-11-28",
+   "screenshot_file": "03359c664f759f5f445f.jpg"
+  },
+  {
+   "url": "https://ibo.wordpress.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "ibo.wordpress.org"
+   ],
+   "lang": "ig",
+   "load_time": 0.47,
+   "https": true,
+   "words": 351,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress"
+   ],
+   "vector": [
+    0.22,
+    0.05,
+    0.0,
+    0.7,
+    0.1,
+    0.2,
+    0.1,
+    0.317,
+    0.5,
+    0.05,
+    0.3,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "WordPress.org Igbo",
+   "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
+   "category": "Art",
+   "confidence": 0.6,
+   "tags": [
+    "Communities"
+   ],
+   "fingerprint": "wordpressorgigboopensourcesoftwarewhichyoucanusetoeasilycreateabeautifulwebsiteblo",
+   "vibes": [
+    "artsy"
+   ],
+   "archive_checked": "2026-11-28",
+   "screenshot_file": "7dc77ca9d20c35314c7e.jpg"
+  },
+  {
+   "url": "https://sna.wordpress.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "sna.wordpress.org"
+   ],
+   "lang": "sn",
+   "load_time": 0.42,
+   "https": true,
+   "words": 351,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress"
+   ],
+   "vector": [
+    0.22,
+    0.05,
+    0.0,
+    0.7,
+    0.1,
+    0.2,
+    0.1,
+    0.317,
+    0.5,
+    0.05,
+    0.3,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "WordPress.org Shona",
+   "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
+   "category": "Art",
+   "confidence": 0.6,
+   "tags": [
+    "Communities"
+   ],
+   "fingerprint": "wordpressorgshonaopensourcesoftwarewhichyoucanusetoeasilycreateabeautifulwebsiteblo",
+   "vibes": [
+    "artsy"
+   ],
+   "archive_checked": "2026-11-28",
+   "screenshot_file": "0d55bc7d5743601f6ae0.jpg"
+  },
+  {
+   "url": "https://en-nz.wordpress.org",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-11-28",
+   "checked": "2026-11-28",
+   "fails": 0,
+   "aliases": [
+    "en-nz.wordpress.org"
+   ],
+   "lang": "en",
+   "load_time": 0.5,
+   "https": true,
+   "words": 352,
+   "embed": false,
+   "safety_checked": "2026-11-28",
+   "tech": [
+    "WordPress"
+   ],
+   "vector": [
+    0.22,
+    0.05,
+    0.0,
+    0.7,
+    0.1,
+    0.2,
+    0.1,
+    0.317,
+    0.5,
+    0.05,
+    0.3,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "WordPress.org English (New Zealand)",
+   "description": "Open source software which you can use to easily create a beautiful website, blog, or app.",
+   "category": "Art",
+   "confidence": 0.6,
+   "tags": [
+    "Communities"
+   ],
+   "fingerprint": "wordpressorgenglishnewzealandopensourcesoftwarewhichyoucanusetoeasilycreateabeautifulwebsiteblo",
+   "vibes": [
+    "artsy"
+   ],
+   "archive_checked": "2026-11-28",
+   "screenshot_file": "a335320a4f03e3f88b00.jpg"
   }
  ]
 }
