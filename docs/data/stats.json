@@ -1,22 +1,22 @@
 {
- "total": 591,
+ "total": 600,
  "dead": 5,
  "flagged": 7,
- "runs": 108,
- "last_run": "2026-12-06T23:22:00Z",
- "found_last_run": 5,
+ "runs": 109,
+ "last_run": "2026-12-07T08:09:15Z",
+ "found_last_run": 9,
  "beta": false,
  "categories": {
   "Games": 33,
   "Creative": 8,
   "Tools": 26,
-  "Art": 22,
+  "Art": 24,
   "Retro": 20,
   "Curiosities": 11,
   "Technology": 9,
   "Communities": 34,
   "Developer": 101,
-  "Education": 262,
+  "Education": 269,
   "Random": 7,
   "Personal": 9,
   "Science": 21,
@@ -564,9 +564,43 @@
    "date": "2026-12-06",
    "added": 5,
    "total": 591
+  },
+  {
+   "date": "2026-12-07",
+   "added": 9,
+   "total": 600
   }
  ],
  "runs_log": [
+  {
+   "started": "2026-12-07T08:09:15Z",
+   "rejected": {
+    "duplicate": 16,
+    "unsure category": 39,
+    "weak description": 14,
+    "lazy title": 19,
+    "unreachable": 15,
+    "too few words": 8,
+    "unsafe": 1,
+    "empty javascript shell": 12,
+    "bot challenge": 3,
+    "parked": 1,
+    "link farm": 1,
+    "cookie wall": 1,
+    "login gate": 1
+   },
+   "duplicates_removed": 0,
+   "sources": {},
+   "candidates": 140,
+   "deep_links": 188,
+   "added": 9,
+   "rechecked": 200,
+   "stale_rechecked": 0,
+   "newly_dead": 0,
+   "flagged": 1,
+   "malware_list": 0,
+   "archive_years": 9
+  },
   {
    "started": "2026-12-06T23:22:00Z",
    "rejected": {
@@ -1435,37 +1469,6 @@
    "flagged": 1,
    "malware_list": 0,
    "archive_years": 4
-  },
-  {
-   "started": "2026-11-24T17:43:58Z",
-   "rejected": {
-    "duplicate": 2,
-    "too few words": 6,
-    "lazy title": 14,
-    "unsure category": 5,
-    "flipped": 1,
-    "unreachable": 13,
-    "empty javascript shell": 8,
-    "parked": 2,
-    "weak description": 4,
-    "bot challenge": 6,
-    "unsafe": 1,
-    "big platform": 1,
-    "login gate": 6,
-    "not html": 3,
-    "cookie wall": 1
-   },
-   "duplicates_removed": 0,
-   "sources": {},
-   "candidates": 75,
-   "deep_links": 75,
-   "added": 2,
-   "rechecked": 200,
-   "stale_rechecked": 0,
-   "newly_dead": 1,
-   "flagged": 0,
-   "malware_list": 0,
-   "archive_years": 2
   }
  ],
  "reset": "2026-10-26",
