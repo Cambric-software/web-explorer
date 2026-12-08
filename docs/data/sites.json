@@ -21350,17 +21350,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-26",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "thecommons.vcu.edu"
    ],
    "lang": "en",
-   "load_time": 0.2,
+   "load_time": 0.25,
    "https": true,
    "words": 137,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -21401,20 +21401,20 @@
   {
    "url": "https://events.sjsu.edu",
    "source": "link from sjsu.edu",
-   "status": "warn",
+   "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-26",
-   "checked": "2026-12-06",
-   "fails": 1,
+   "checked": "2026-12-08",
+   "fails": 0,
    "aliases": [
     "events.sjsu.edu"
    ],
    "lang": "en",
-   "load_time": 0.67,
+   "load_time": 0.36,
    "https": true,
-   "words": 3001,
+   "words": 3000,
    "embed": false,
-   "safety_checked": "2026-12-05",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -21439,7 +21439,7 @@
    "title": "SJSU Events Calendar",
    "description": "SJSU Events Calendar events updated every day. Powered by the Localist Community Event Platform",
    "category": "Education",
-   "confidence": 0.6,
+   "confidence": 0.55,
    "tags": [
     "Communities"
    ],
@@ -21458,17 +21458,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "stride.ucsd.edu"
    ],
    "lang": "en",
-   "load_time": 0.38,
+   "load_time": 0.43,
    "https": true,
-   "words": 477,
+   "words": 507,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -21482,7 +21482,7 @@
     0.6,
     0.1,
     0.2,
-    0.359,
+    0.369,
     0.5,
     0.05,
     0.15,
@@ -21511,17 +21511,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "bbpress.org"
    ],
    "lang": "?",
-   "load_time": 0.18,
+   "load_time": 0.12,
    "https": true,
-   "words": 229,
+   "words": 227,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -21564,17 +21564,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "buddypress.org"
    ],
    "lang": "?",
-   "load_time": 0.27,
+   "load_time": 0.34,
    "https": true,
-   "words": 299,
+   "words": 300,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -21588,7 +21588,7 @@
     0.1,
     0.2,
     0.3,
-    0.2,
+    0.5,
     0.05,
     0.3,
     0.85,
@@ -21606,8 +21606,7 @@
    ],
    "fingerprint": "meetbuddypressfunflexiblesoftwareforonlinecommunitiesteamsandgroups",
    "vibes": [
-    "playful",
-    "minimal"
+    "playful"
    ],
    "archive_checked": "2026-11-27",
    "first_seen": 2008,
@@ -21619,17 +21618,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "developer.wordpress.org"
    ],
    "lang": "en",
-   "load_time": 0.47,
+   "load_time": 0.39,
    "https": true,
    "words": 185,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -21671,17 +21670,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "hi.wordpress.org"
    ],
    "lang": "hi",
-   "load_time": 0.59,
+   "load_time": 0.47,
    "https": true,
    "words": 388,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -21722,17 +21721,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "da.wordpress.org"
    ],
    "lang": "da",
-   "load_time": 0.53,
+   "load_time": 0.56,
    "https": true,
    "words": 373,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -21773,17 +21772,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "cs.wordpress.org"
    ],
    "lang": "cs",
-   "load_time": 0.6,
+   "load_time": 0.51,
    "https": true,
    "words": 336,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -21822,17 +21821,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "oci.wordpress.org"
    ],
    "lang": "oc",
-   "load_time": 0.42,
+   "load_time": 0.37,
    "https": true,
    "words": 389,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -21875,17 +21874,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "ceb.wordpress.org"
    ],
    "lang": "ce",
-   "load_time": 0.44,
+   "load_time": 0.42,
    "https": true,
    "words": 389,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -21928,17 +21927,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "te.wordpress.org"
    ],
    "lang": "te",
-   "load_time": 0.45,
+   "load_time": 0.32,
    "https": true,
    "words": 387,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -21981,17 +21980,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "zh-hk.wordpress.org"
    ],
    "lang": "zh",
-   "load_time": 0.55,
+   "load_time": 0.44,
    "https": true,
    "words": 399,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22034,17 +22033,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "ca-valencia.wordpress.org"
    ],
    "lang": "ca",
-   "load_time": 0.39,
+   "load_time": 0.37,
    "https": true,
    "words": 393,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22087,17 +22086,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "jv.wordpress.org"
    ],
    "lang": "jv",
-   "load_time": 0.51,
+   "load_time": 0.32,
    "https": true,
    "words": 405,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22140,17 +22139,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "si.wordpress.org"
    ],
    "lang": "si",
-   "load_time": 0.54,
+   "load_time": 0.38,
    "https": true,
    "words": 396,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22193,17 +22192,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "tl.wordpress.org"
    ],
    "lang": "tl",
-   "load_time": 0.49,
+   "load_time": 0.4,
    "https": true,
    "words": 381,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22246,17 +22245,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "uz.wordpress.org"
    ],
    "lang": "uz",
-   "load_time": 0.48,
+   "load_time": 0.43,
    "https": true,
    "words": 400,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22299,17 +22298,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "lt.wordpress.org"
    ],
    "lang": "lt",
-   "load_time": 0.61,
+   "load_time": 0.35,
    "https": true,
    "words": 408,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22352,17 +22351,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "is.wordpress.org"
    ],
    "lang": "is",
-   "load_time": 0.52,
+   "load_time": 0.36,
    "https": true,
    "words": 401,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22405,17 +22404,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "es-gt.wordpress.org"
    ],
    "lang": "es",
-   "load_time": 0.47,
+   "load_time": 0.34,
    "https": true,
    "words": 406,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22458,17 +22457,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "af.wordpress.org"
    ],
    "lang": "af",
-   "load_time": 0.59,
+   "load_time": 0.38,
    "https": true,
    "words": 410,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22511,17 +22510,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "ga.wordpress.org"
    ],
    "lang": "ga",
-   "load_time": 0.46,
+   "load_time": 0.34,
    "https": true,
    "words": 361,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22564,17 +22563,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "ms.wordpress.org"
    ],
    "lang": "ms",
-   "load_time": 0.47,
+   "load_time": 0.44,
    "https": true,
    "words": 389,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22616,17 +22615,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "business.vcu.edu"
    ],
    "lang": "en",
-   "load_time": 0.51,
+   "load_time": 0.34,
    "https": true,
-   "words": 449,
+   "words": 546,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -22639,7 +22638,7 @@
     0.1,
     0.1,
     0.1,
-    0.35,
+    0.382,
     0.5,
     0.05,
     0.15,
@@ -22652,10 +22651,14 @@
    "title": "VCU Business",
    "description": "At VCU Business, every program connects you with the knowledge, skills and network to turn ambition into impact.",
    "category": "Business",
-   "confidence": 0.67,
-   "tags": [],
+   "confidence": 0.63,
+   "tags": [
+    "Education"
+   ],
    "fingerprint": "vcubusinessatvcubusinesseveryprogramconnectsyouwiththeknowledgeskillsandnetwo",
-   "vibes": [],
+   "vibes": [
+    "nerdy"
+   ],
    "archive_checked": "2026-11-27",
    "screenshot_file": "0ade4d0ca03adb2edf9c.jpg"
   },
@@ -22665,17 +22668,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "lin.wordpress.org"
    ],
    "lang": "li",
-   "load_time": 0.39,
+   "load_time": 0.32,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22717,17 +22720,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "bn.wordpress.org"
    ],
    "lang": "bn",
-   "load_time": 0.5,
+   "load_time": 0.42,
    "https": true,
    "words": 333,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22770,17 +22773,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "tir.wordpress.org"
    ],
    "lang": "ti",
-   "load_time": 0.38,
+   "load_time": 0.29,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22822,17 +22825,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "ltz.wordpress.org"
    ],
    "lang": "lb",
-   "load_time": 0.43,
+   "load_time": 0.31,
    "https": true,
    "words": 361,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22874,17 +22877,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "ssw.wordpress.org"
    ],
    "lang": "ss",
-   "load_time": 0.44,
+   "load_time": 0.29,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22926,17 +22929,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "sl.wordpress.org"
    ],
    "lang": "sl",
-   "load_time": 0.62,
+   "load_time": 0.45,
    "https": true,
    "words": 371,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -22978,17 +22981,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "sq-xk.wordpress.org"
    ],
    "lang": "sq",
-   "load_time": 0.47,
+   "load_time": 0.33,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -23030,17 +23033,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "so.wordpress.org"
    ],
    "lang": "so",
-   "load_time": 0.47,
+   "load_time": 0.27,
    "https": true,
    "words": 363,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -23082,17 +23085,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "tw.wordpress.org"
    ],
    "lang": "zh",
-   "load_time": 0.43,
+   "load_time": 0.31,
    "https": true,
    "words": 223,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -23133,17 +23136,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "bre.wordpress.org"
    ],
    "lang": "br",
-   "load_time": 0.43,
+   "load_time": 0.32,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -23185,17 +23188,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "fr.wordpress.org"
    ],
    "lang": "fr",
-   "load_time": 0.5,
+   "load_time": 0.4,
    "https": true,
    "words": 410,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -23238,17 +23241,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "pt.wordpress.org"
    ],
    "lang": "pt",
-   "load_time": 0.62,
+   "load_time": 0.53,
    "https": true,
    "words": 379,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -23291,17 +23294,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-27",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "roh.wordpress.org"
    ],
    "lang": "rm",
-   "load_time": 0.43,
+   "load_time": 0.38,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -23343,17 +23346,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "blog.knowbe4.com"
    ],
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.15,
    "https": true,
    "words": 489,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -23397,17 +23400,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "payments.jpost.com"
    ],
    "lang": "en",
-   "load_time": 0.38,
+   "load_time": 0.22,
    "https": true,
    "words": 708,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -23448,7 +23451,7 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "weareaptn.org"
@@ -23458,7 +23461,7 @@
    "https": true,
    "words": 744,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -23498,17 +23501,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "lalgbtcenter.org"
    ],
    "lang": "en",
-   "load_time": 0.21,
+   "load_time": 0.3,
    "https": true,
    "words": 578,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery",
@@ -23550,17 +23553,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "trans.health"
    ],
    "lang": "en",
-   "load_time": 0.43,
+   "load_time": 0.11,
    "https": true,
    "words": 459,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -23600,17 +23603,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "stonewallfoundation.org"
    ],
    "lang": "en",
-   "load_time": 0.62,
+   "load_time": 0.45,
    "https": true,
    "words": 405,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Squarespace"
    ],
@@ -23651,17 +23654,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "folxhealth.com"
    ],
    "lang": "en",
-   "load_time": 0.39,
+   "load_time": 0.49,
    "https": true,
    "words": 919,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Next.js",
     "Tailwind"
@@ -23701,17 +23704,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "isna.org"
    ],
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.34,
    "https": true,
    "words": 1172,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -23753,17 +23756,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "queersoccersd.org"
    ],
    "lang": "en",
-   "load_time": 0.82,
+   "load_time": 0.78,
    "https": true,
    "words": 102,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -23806,17 +23809,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "yourtact.org"
    ],
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.26,
    "https": true,
    "words": 362,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -23855,17 +23858,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "ilga.org"
    ],
    "lang": "en",
-   "load_time": 0.29,
+   "load_time": 0.12,
    "https": true,
    "words": 560,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -23907,17 +23910,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "fhcsd.org"
    ],
    "lang": "en",
-   "load_time": 0.59,
+   "load_time": 0.63,
    "https": true,
    "words": 398,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -23959,17 +23962,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "glaad.org"
    ],
    "lang": "en",
-   "load_time": 1.54,
+   "load_time": 2.08,
    "https": true,
    "words": 1649,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -24011,17 +24014,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "teachingprofessor.com"
    ],
    "lang": "en",
-   "load_time": 0.71,
+   "load_time": 1.18,
    "https": true,
-   "words": 675,
+   "words": 608,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -24034,7 +24037,7 @@
     0.9,
     0.1,
     0.1,
-    0.425,
+    0.403,
     0.5,
     0.05,
     0.15,
@@ -24047,7 +24050,7 @@
    "title": "The Teaching Professor",
    "description": "A trusted resource for evidence-based ideas, strategies that work, and pragmatic approaches to enhance learning in the college classroom.",
    "category": "Education",
-   "confidence": 1.0,
+   "confidence": 0.95,
    "tags": [],
    "fingerprint": "theteachingprofessoratrustedresourceforevidencebasedideasstrategiesthatworkandpragmatic",
    "vibes": [
@@ -24063,17 +24066,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "nl.wordpress.org"
    ],
    "lang": "nl",
-   "load_time": 0.44,
+   "load_time": 0.56,
    "https": true,
    "words": 416,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -24112,17 +24115,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "gd.wordpress.org"
    ],
    "lang": "gd",
-   "load_time": 0.48,
+   "load_time": 0.3,
    "https": true,
    "words": 404,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -24165,17 +24168,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "az.wordpress.org"
    ],
    "lang": "az",
-   "load_time": 0.5,
+   "load_time": 0.36,
    "https": true,
    "words": 405,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -24218,17 +24221,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "fao.wordpress.org"
    ],
    "lang": "fo",
-   "load_time": 0.46,
+   "load_time": 0.26,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -24271,17 +24274,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "mya.wordpress.org"
    ],
    "lang": "my",
-   "load_time": 0.47,
+   "load_time": 0.33,
    "https": true,
    "words": 272,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -24326,17 +24329,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "mri.wordpress.org"
    ],
    "lang": "mr",
-   "load_time": 0.44,
+   "load_time": 0.26,
    "https": true,
    "words": 370,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -24379,17 +24382,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "hau.wordpress.org"
    ],
    "lang": "ha",
-   "load_time": 0.43,
+   "load_time": 0.36,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -24432,17 +24435,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "et.wordpress.org"
    ],
    "lang": "et",
-   "load_time": 0.55,
+   "load_time": 0.48,
    "https": true,
    "words": 371,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -24484,17 +24487,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "kin.wordpress.org"
    ],
    "lang": "rw",
-   "load_time": 0.43,
+   "load_time": 0.3,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -24537,17 +24540,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "kir.wordpress.org"
    ],
    "lang": "ky",
-   "load_time": 0.5,
+   "load_time": 0.33,
    "https": true,
    "words": 357,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -24590,17 +24593,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "zul.wordpress.org"
    ],
    "lang": "zu",
-   "load_time": 0.49,
+   "load_time": 0.27,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -24642,17 +24645,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "tuk.wordpress.org"
    ],
    "lang": "tu",
-   "load_time": 0.42,
+   "load_time": 0.32,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -24694,17 +24697,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "nb.wordpress.org"
    ],
    "lang": "nb",
-   "load_time": 0.48,
+   "load_time": 0.38,
    "https": true,
    "words": 365,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -24746,17 +24749,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "ibo.wordpress.org"
    ],
    "lang": "ig",
-   "load_time": 0.47,
+   "load_time": 0.33,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -24798,17 +24801,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "sna.wordpress.org"
    ],
    "lang": "sn",
-   "load_time": 0.41,
+   "load_time": 0.33,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -24850,17 +24853,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-28",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "en-nz.wordpress.org"
    ],
    "lang": "en",
-   "load_time": 0.49,
+   "load_time": 0.54,
    "https": true,
    "words": 361,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -24902,17 +24905,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "mstat.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.2,
+   "load_time": 0.32,
    "https": true,
    "words": 379,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -24954,17 +24957,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "shopswiss.com"
    ],
    "lang": "en",
-   "load_time": 0.22,
+   "load_time": 0.28,
    "https": true,
    "words": 1368,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -25008,17 +25011,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "pe.wordpress.org"
    ],
    "lang": "es",
-   "load_time": 0.49,
+   "load_time": 0.46,
    "https": true,
    "words": 407,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -25061,17 +25064,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "su.wordpress.org"
    ],
    "lang": "su",
-   "load_time": 0.46,
+   "load_time": 0.29,
    "https": true,
    "words": 403,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -25114,17 +25117,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "eo.wordpress.org"
    ],
    "lang": "eo",
-   "load_time": 0.66,
+   "load_time": 0.55,
    "https": true,
    "words": 375,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -25167,17 +25170,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "ro.wordpress.org"
    ],
    "lang": "ro",
-   "load_time": 0.56,
+   "load_time": 0.57,
    "https": true,
    "words": 404,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -25216,17 +25219,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "tiimo.nolt.io"
    ],
    "lang": "en",
-   "load_time": 0.63,
+   "load_time": 0.48,
    "https": true,
    "words": 567,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Next.js"
    ],
@@ -25267,17 +25270,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "dv.wordpress.org"
    ],
    "lang": "dv",
-   "load_time": 0.48,
+   "load_time": 0.37,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -25320,17 +25323,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "br.wordpress.org"
    ],
    "lang": "pt",
-   "load_time": 0.54,
+   "load_time": 0.59,
    "https": true,
    "words": 379,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -25371,17 +25374,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "cy.wordpress.org"
    ],
    "lang": "cy",
-   "load_time": 0.52,
+   "load_time": 0.44,
    "https": true,
    "words": 379,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -25425,17 +25428,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "en-gb.wordpress.org"
    ],
    "lang": "en",
-   "load_time": 0.51,
+   "load_time": 0.4,
    "https": true,
    "words": 373,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -25479,17 +25482,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "fr-ca.wordpress.org"
    ],
    "lang": "fr",
-   "load_time": 0.66,
+   "load_time": 0.51,
    "https": true,
    "words": 377,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -25533,17 +25536,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "az-tr.wordpress.org"
    ],
    "lang": "az",
-   "load_time": 0.4,
+   "load_time": 0.35,
    "https": true,
    "words": 361,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -25586,17 +25589,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "icr.qatar.vcu.edu"
    ],
    "lang": "en",
-   "load_time": 0.24,
+   "load_time": 0.23,
    "https": true,
    "words": 228,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery",
@@ -25640,17 +25643,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "uk.wordpress.org"
    ],
    "lang": "uk",
-   "load_time": 0.49,
+   "load_time": 0.57,
    "https": true,
    "words": 367,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -25691,17 +25694,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "cor.wordpress.org"
    ],
    "lang": "kw",
-   "load_time": 0.46,
+   "load_time": 0.3,
    "https": true,
    "words": 367,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -25744,17 +25747,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "es-hn.wordpress.org"
    ],
    "lang": "es",
-   "load_time": 0.44,
+   "load_time": 0.37,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -25797,17 +25800,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "ewe.wordpress.org"
    ],
    "lang": "ew",
-   "load_time": 0.44,
+   "load_time": 0.38,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -25850,17 +25853,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "lv.wordpress.org"
    ],
    "lang": "lv",
-   "load_time": 0.62,
+   "load_time": 0.49,
    "https": true,
    "words": 362,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -25901,17 +25904,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "xho.wordpress.org"
    ],
    "lang": "xh",
-   "load_time": 0.44,
+   "load_time": 0.32,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -25954,17 +25957,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "emberjs.com"
    ],
    "lang": "en",
-   "load_time": 0.32,
+   "load_time": 0.2,
    "https": true,
    "words": 1113,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -26006,17 +26009,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "bassistance.de"
    ],
    "lang": "?",
-   "load_time": 0.78,
+   "load_time": 0.64,
    "https": true,
    "words": 3015,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -26058,17 +26061,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "es-pr.wordpress.org"
    ],
    "lang": "es",
-   "load_time": 0.43,
+   "load_time": 0.3,
    "https": true,
    "words": 391,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -26111,17 +26114,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "fr-be.wordpress.org"
    ],
    "lang": "fr",
-   "load_time": 0.57,
+   "load_time": 0.43,
    "https": true,
    "words": 406,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -26165,17 +26168,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "dzo.wordpress.org"
    ],
    "lang": "dz",
-   "load_time": 0.43,
+   "load_time": 0.36,
    "https": true,
    "words": 389,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -26218,17 +26221,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "th.wordpress.org"
    ],
    "lang": "th",
-   "load_time": 0.5,
+   "load_time": 0.55,
    "https": true,
    "words": 406,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -26271,17 +26274,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "es-uy.wordpress.org"
    ],
    "lang": "es",
-   "load_time": 0.44,
+   "load_time": 0.34,
    "https": true,
    "words": 390,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -26324,17 +26327,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "de-at.wordpress.org"
    ],
    "lang": "de",
-   "load_time": 0.52,
+   "load_time": 0.43,
    "https": true,
    "words": 361,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -26379,17 +26382,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "de.wordpress.org"
    ],
    "lang": "de",
-   "load_time": 0.55,
+   "load_time": 0.4,
    "https": true,
    "words": 399,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -26434,17 +26437,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "co.wordpress.org"
    ],
    "lang": "co",
-   "load_time": 0.51,
+   "load_time": 0.38,
    "https": true,
    "words": 361,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -26487,17 +26490,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "sk.wordpress.org"
    ],
    "lang": "sk",
-   "load_time": 0.5,
+   "load_time": 0.55,
    "https": true,
    "words": 334,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -26538,17 +26541,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "wol.wordpress.org"
    ],
    "lang": "wo",
-   "load_time": 0.48,
+   "load_time": 0.32,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -26591,17 +26594,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "zh-sg.wordpress.org"
    ],
    "lang": "zh",
-   "load_time": 0.5,
+   "load_time": 0.31,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -26644,17 +26647,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "kal.wordpress.org"
    ],
    "lang": "ka",
-   "load_time": 0.47,
+   "load_time": 0.29,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -26697,17 +26700,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "en-za.wordpress.org"
    ],
    "lang": "en",
-   "load_time": 0.61,
+   "load_time": 0.39,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -26750,17 +26753,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "hr.wordpress.org"
    ],
    "lang": "hr",
-   "load_time": 0.64,
+   "load_time": 0.39,
    "https": true,
    "words": 344,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -26801,17 +26804,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "mg.wordpress.org"
    ],
    "lang": "mg",
-   "load_time": 0.46,
+   "load_time": 0.35,
    "https": true,
    "words": 372,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -26852,17 +26855,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "lug.wordpress.org"
    ],
    "lang": "lu",
-   "load_time": 0.46,
+   "load_time": 0.31,
    "https": true,
    "words": 359,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -26905,17 +26908,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "supportuw.org"
    ],
    "lang": "en",
-   "load_time": 0.42,
+   "load_time": 0.43,
    "https": true,
    "words": 164,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery",
@@ -26959,17 +26962,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "earlham.edu"
    ],
    "lang": "en",
-   "load_time": 0.27,
+   "load_time": 0.21,
    "https": true,
-   "words": 858,
+   "words": 860,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery",
@@ -26983,7 +26986,7 @@
     0.8,
     0.1,
     0.2,
-    0.486,
+    0.487,
     0.5,
     0.05,
     0.15,
@@ -27012,17 +27015,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "wisconsin.edu"
    ],
    "lang": "en",
-   "load_time": 0.67,
+   "load_time": 0.64,
    "https": true,
-   "words": 574,
+   "words": 583,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -27035,7 +27038,7 @@
     0.6,
     0.1,
     0.1,
-    0.391,
+    0.394,
     0.5,
     0.05,
     0.15,
@@ -27048,7 +27051,7 @@
    "title": "Universities of Wisconsin",
    "description": "We are the Universities of Wisconsin. Each of our 13 universities offers its own strengths, stories, and life-changing opportunities that create real-world impact.",
    "category": "Education",
-   "confidence": 0.76,
+   "confidence": 0.74,
    "tags": [],
    "fingerprint": "universitiesofwisconsinwearetheuniversitiesofwisconsineachofour13universitiesoffersitsown",
    "vibes": [
@@ -27065,17 +27068,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "utsystem.edu"
    ],
    "lang": "en",
-   "load_time": 0.63,
+   "load_time": 0.74,
    "https": true,
    "words": 736,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -27119,17 +27122,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "guides.library.cornell.edu"
    ],
    "lang": "en",
-   "load_time": 0.71,
+   "load_time": 0.33,
    "https": true,
    "words": 72,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -27173,8 +27176,8 @@
    "status": "warn",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
-   "fails": 1,
+   "checked": "2026-12-08",
+   "fails": 2,
    "aliases": [
     "morgridge.wisc.edu"
    ],
@@ -27219,7 +27222,7 @@
    "archive_checked": "2026-11-29",
    "first_seen": 2001,
    "screenshot_file": "0af59e7d274c076eefd9.jpg",
-   "robot_note": "http 202 (2026-12-06)"
+   "robot_note": "http 202 (2026-12-08)"
   },
   {
    "url": "https://stanford.edu",
@@ -27227,17 +27230,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.83,
+   "load_time": 0.66,
    "https": true,
-   "words": 650,
+   "words": 657,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Next.js",
     "Tailwind"
@@ -27250,7 +27253,7 @@
     0.9,
     0.1,
     0.1,
-    0.417,
+    0.419,
     0.5,
     0.05,
     0.15,
@@ -27263,7 +27266,7 @@
    "title": "Stanford University",
    "description": "At Stanford, a spirit of optimism and possibility energizes our mission of discovery and learning.",
    "category": "Education",
-   "confidence": 0.77,
+   "confidence": 0.71,
    "tags": [],
    "fingerprint": "stanforduniversityatstanfordaspiritofoptimismandpossibilityenergizesourmissionofdisco",
    "vibes": [
@@ -27280,17 +27283,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "library.columbia.edu"
    ],
    "lang": "en",
-   "load_time": 0.18,
+   "load_time": 0.07,
    "https": true,
    "words": 433,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -27330,20 +27333,20 @@
   {
    "url": "https://uwpd.wisc.edu",
    "source": "link from wisc.edu",
-   "status": "warn",
+   "status": "ok",
    "review": "flagged",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
-   "fails": 2,
+   "checked": "2026-12-08",
+   "fails": 0,
    "aliases": [
     "uwpd.wisc.edu"
    ],
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.2,
    "https": true,
-   "words": 449,
+   "words": 434,
    "embed": true,
-   "safety_checked": "2026-12-03",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -27356,7 +27359,7 @@
     0.6,
     0.1,
     0.1,
-    0.35,
+    0.345,
     0.5,
     0.05,
     0.15,
@@ -27387,8 +27390,8 @@
    "status": "warn",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
-   "fails": 1,
+   "checked": "2026-12-08",
+   "fails": 2,
    "aliases": [
     "free-expression.wisc.edu"
    ],
@@ -27431,7 +27434,7 @@
    "archive_checked": "2026-11-29",
    "first_seen": 2023,
    "screenshot_file": "36a3e44edd648de61c00.jpg",
-   "robot_note": "http 202 (2026-12-06)"
+   "robot_note": "http 202 (2026-12-08)"
   },
   {
    "url": "https://policy.wisc.edu",
@@ -27439,17 +27442,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "policy.wisc.edu"
    ],
    "lang": "en",
-   "load_time": 0.29,
+   "load_time": 0.17,
    "https": true,
    "words": 147,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "Tailwind"
@@ -27491,17 +27494,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "yor.wordpress.org"
    ],
    "lang": "yo",
-   "load_time": 0.45,
+   "load_time": 0.29,
    "https": true,
    "words": 389,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -27542,17 +27545,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "sw.wordpress.org"
    ],
    "lang": "sw",
-   "load_time": 0.48,
+   "load_time": 0.33,
    "https": true,
    "words": 398,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -27595,17 +27598,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "hu.wordpress.org"
    ],
    "lang": "hu",
-   "load_time": 0.59,
+   "load_time": 0.38,
    "https": true,
    "words": 380,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -27648,17 +27651,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "mlt.wordpress.org"
    ],
    "lang": "ml",
-   "load_time": 0.38,
+   "load_time": 0.26,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -27701,17 +27704,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-29",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "hat.wordpress.org"
    ],
    "lang": "ha",
-   "load_time": 0.35,
+   "load_time": 0.3,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -27751,20 +27754,20 @@
   {
    "url": "https://bds.org.np",
    "source": "link from weareaptn.org",
-   "status": "warn",
+   "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-30",
-   "checked": "2026-12-06",
-   "fails": 1,
+   "checked": "2026-12-08",
+   "fails": 0,
    "aliases": [
     "bds.org.np"
    ],
    "lang": "en",
-   "load_time": 3.16,
+   "load_time": 2.21,
    "https": true,
    "words": 812,
    "embed": true,
-   "safety_checked": "2026-12-05",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -27807,17 +27810,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-30",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "apply.universityofcalifornia.edu"
    ],
    "lang": "en",
-   "load_time": 1.04,
+   "load_time": 1.8,
    "https": true,
-   "words": 371,
+   "words": 397,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -27831,7 +27834,7 @@
     0.6,
     0.1,
     0.1,
-    0.324,
+    0.332,
     0.5,
     0.05,
     0.15,
@@ -27842,11 +27845,11 @@
     0.85
    ],
    "title": "UC application",
-   "description": "Welcome to the University of California's application for undergraduate admissions and scholarships.",
+   "description": "Please take note: the UC Application will be unavailable for a short period of time for system maintenance on Tuesday, December 8th from 10:00pm - 11:30pm PST.",
    "category": "Education",
-   "confidence": 0.86,
+   "confidence": 0.82,
    "tags": [],
-   "fingerprint": "ucapplicationwelcometotheuniversityofcaliforniasapplicationforundergraduateadmissio",
+   "fingerprint": "ucapplicationpleasetakenotetheucapplicationwillbeunavailableforashortperiodoft",
    "vibes": [
     "handmade"
    ],
@@ -27859,8 +27862,8 @@
    "status": "warn",
    "review": "unreviewed",
    "added": "2026-11-30",
-   "checked": "2026-12-06",
-   "fails": 1,
+   "checked": "2026-12-08",
+   "fails": 2,
    "aliases": [
     "development.policy.wisc.edu"
    ],
@@ -27901,7 +27904,7 @@
    "archive_checked": "2026-11-30",
    "first_seen": 2021,
    "screenshot_file": "efa61502a92072a4681f.jpg",
-   "robot_note": "http 202 (2026-12-06)"
+   "robot_note": "http 202 (2026-12-08)"
   },
   {
    "url": "https://en-ca.wordpress.org",
@@ -27909,17 +27912,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-30",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "en-ca.wordpress.org"
    ],
    "lang": "en",
-   "load_time": 0.47,
+   "load_time": 0.31,
    "https": true,
    "words": 381,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -27962,17 +27965,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-30",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "insideman.knowbe4.com"
    ],
    "lang": "en",
-   "load_time": 0.15,
+   "load_time": 0.1,
    "https": true,
    "words": 301,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -28011,20 +28014,20 @@
   {
    "url": "https://vcuqddf.com",
    "source": "link from qatar.vcu.edu",
-   "status": "warn",
+   "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-30",
-   "checked": "2026-12-06",
-   "fails": 1,
+   "checked": "2026-12-08",
+   "fails": 0,
    "aliases": [
     "vcuqddf.com"
    ],
    "lang": "en",
-   "load_time": 0.74,
+   "load_time": 0.32,
    "https": true,
-   "words": 263,
+   "words": 331,
    "embed": false,
-   "safety_checked": "2026-12-05",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Squarespace"
    ],
@@ -28036,8 +28039,8 @@
     0.2,
     0.1,
     0.1,
-    0.288,
-    0.2,
+    0.31,
+    0.5,
     0.05,
     0.3,
     0.85,
@@ -28056,8 +28059,7 @@
    ],
    "fingerprint": "digitaldesignfabricationhousedwithinvcusuniqueqatarcampusdigitaldesignfabricationprovidese",
    "vibes": [
-    "artsy",
-    "minimal"
+    "artsy"
    ],
    "archive_checked": "2026-11-30",
    "first_seen": 2024,
@@ -28070,17 +28072,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-30",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "dlc.library.columbia.edu"
    ],
    "lang": "en",
-   "load_time": 0.25,
+   "load_time": 0.09,
    "https": true,
    "words": 188,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -28122,17 +28124,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-30",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "arts.vcu.edu"
    ],
    "lang": "en",
-   "load_time": 0.19,
+   "load_time": 0.2,
    "https": true,
-   "words": 2115,
+   "words": 2120,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -28145,7 +28147,7 @@
     0.9,
     0.1,
     0.45,
-    0.905,
+    0.907,
     0.2,
     0.05,
     0.15,
@@ -28158,7 +28160,7 @@
    "title": "VCUarts",
    "description": "Creativity meets opportunity at VCUarts. Explore a thriving arts community within a pioneering research university.",
    "category": "Education",
-   "confidence": 0.54,
+   "confidence": 0.6,
    "tags": [
     "Art"
    ],
@@ -28177,17 +28179,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-30",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "en-au.wordpress.org"
    ],
    "lang": "en",
-   "load_time": 0.54,
+   "load_time": 0.6,
    "https": true,
    "words": 370,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -28230,17 +28232,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-30",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "heysadie.ai"
    ],
    "lang": "en",
-   "load_time": 0.58,
+   "load_time": 0.42,
    "https": true,
-   "words": 322,
+   "words": 214,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -28252,8 +28254,8 @@
     0.1,
     0.1,
     0.1,
-    0.307,
-    0.5,
+    0.271,
+    0.2,
     0.05,
     0.15,
     0.85,
@@ -28269,7 +28271,8 @@
    "tags": [],
    "fingerprint": "sadiesadieistheaihostandreservationsystemforrestaurantsitanswerseveryca",
    "vibes": [
-    "handmade"
+    "handmade",
+    "minimal"
    ],
    "archive_checked": "2026-11-30",
    "first_seen": 2025,
@@ -28281,17 +28284,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-30",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "roommaster.com"
    ],
    "lang": "en",
-   "load_time": 1.81,
+   "load_time": 0.25,
    "https": true,
    "words": 2317,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Webflow",
     "jQuery"
@@ -28333,17 +28336,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-30",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "airbase.com"
    ],
    "lang": "en",
-   "load_time": 0.14,
+   "load_time": 0.26,
    "https": true,
    "words": 172,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -28388,17 +28391,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-30",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "docs.phonegap.com"
    ],
    "lang": "en",
-   "load_time": 0.88,
+   "load_time": 0.68,
    "https": true,
    "words": 468,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -28441,17 +28444,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-11-30",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "nl-be.wordpress.org"
    ],
    "lang": "nl",
-   "load_time": 0.51,
+   "load_time": 0.44,
    "https": true,
    "words": 420,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -28490,17 +28493,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-01",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "rss.com"
    ],
    "lang": "en",
-   "load_time": 0.18,
+   "load_time": 0.11,
    "https": true,
    "words": 619,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -28541,17 +28544,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-01",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "bulletin.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.29,
+   "load_time": 0.09,
    "https": true,
    "words": 109,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Next.js",
     "Tailwind"
@@ -28593,17 +28596,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-01",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "gradadmissions.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.41,
+   "load_time": 0.32,
    "https": true,
    "words": 171,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -28647,17 +28650,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-01",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "adminguide.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.33,
+   "load_time": 0.28,
    "https": true,
    "words": 104,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -28701,17 +28704,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-01",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "visit.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.21,
+   "load_time": 0.25,
    "https": true,
    "words": 525,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -28753,17 +28756,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-01",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "library.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.24,
+   "load_time": 0.21,
    "https": true,
    "words": 437,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Next.js",
     "Tailwind"
@@ -28805,17 +28808,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-01",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "balinterdi.com"
    ],
    "lang": "en",
-   "load_time": 0.23,
+   "load_time": 0.27,
    "https": true,
    "words": 466,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -28856,17 +28859,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-01",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "profiles.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.27,
+   "load_time": 0.49,
    "https": true,
    "words": 259,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -28909,17 +28912,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-01",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "arg.wordpress.org"
    ],
    "lang": "an",
-   "load_time": 0.46,
+   "load_time": 0.32,
    "https": true,
    "words": 389,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -28962,17 +28965,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-01",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "flissc.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.29,
+   "load_time": 0.05,
    "https": true,
    "words": 177,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -29017,17 +29020,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-01",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "engineering.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.25,
+   "load_time": 0.43,
    "https": true,
    "words": 424,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -29073,17 +29076,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-01",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "careered.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.42,
+   "load_time": 0.16,
    "https": true,
    "words": 192,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -29127,17 +29130,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-01",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "med.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.21,
+   "load_time": 0.08,
    "https": true,
    "words": 252,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -29183,17 +29186,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-02",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "tevapharm.com"
    ],
    "lang": "en",
-   "load_time": 0.61,
+   "load_time": 0.44,
    "https": true,
    "words": 719,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -29237,17 +29240,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-02",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "blogs.sjsu.edu"
    ],
    "lang": "en",
-   "load_time": 1.04,
+   "load_time": 0.56,
    "https": true,
    "words": 104,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -29291,17 +29294,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-02",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "ippog.org"
    ],
    "lang": "en",
-   "load_time": 1.21,
+   "load_time": 1.15,
    "https": true,
    "words": 436,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "React"
@@ -29345,17 +29348,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-03",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "folx-health.mn.co"
    ],
    "lang": "en",
-   "load_time": 0.34,
+   "load_time": 0.31,
    "https": true,
    "words": 114,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -29397,17 +29400,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-03",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "igp.ucsd.edu"
    ],
    "lang": "en",
-   "load_time": 0.37,
+   "load_time": 0.54,
    "https": true,
    "words": 174,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -29451,17 +29454,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "field2.com"
    ],
    "lang": "en",
-   "load_time": 0.26,
+   "load_time": 0.25,
    "https": true,
    "words": 240,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -29505,17 +29508,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "queer.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.31,
+   "load_time": 0.15,
    "https": true,
    "words": 102,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -29558,17 +29561,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "emergency.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.62,
+   "load_time": 0.28,
    "https": true,
    "words": 110,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Next.js"
    ],
@@ -29610,17 +29613,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "nacc.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.39,
+   "load_time": 0.38,
    "https": true,
    "words": 298,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -29664,17 +29667,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "wcc.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.47,
+   "load_time": 0.28,
    "https": true,
    "words": 217,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -29717,17 +29720,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "codex.buddypress.org"
    ],
    "lang": "?",
-   "load_time": 0.31,
+   "load_time": 0.18,
    "https": true,
    "words": 522,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -29766,17 +29769,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "elcentro.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.3,
+   "load_time": 0.26,
    "https": true,
    "words": 250,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -29821,17 +29824,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "markaz.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.34,
+   "load_time": 0.36,
    "https": true,
    "words": 113,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -29876,17 +29879,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "cecl.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.28,
+   "load_time": 0.11,
    "https": true,
    "words": 377,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -29930,17 +29933,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "postdocs.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 1.65,
+   "load_time": 1.83,
    "https": true,
    "words": 163,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -29984,17 +29987,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "gap.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.27,
    "https": true,
    "words": 224,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -30037,17 +30040,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "advising.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.3,
+   "load_time": 0.13,
    "https": true,
    "words": 215,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -30090,17 +30093,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "hazards.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.19,
+   "load_time": 0.32,
    "https": true,
    "words": 260,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -30143,17 +30146,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "a3c.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.25,
+   "load_time": 0.08,
    "https": true,
    "words": 226,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -30196,17 +30199,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "digit.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.2,
    "https": true,
    "words": 130,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -30252,17 +30255,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "nrotc.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.2,
+   "load_time": 0.36,
    "https": true,
    "words": 1048,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -30304,17 +30307,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "economics.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.61,
+   "load_time": 0.69,
    "https": true,
    "words": 522,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -30356,17 +30359,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "ess.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.38,
+   "load_time": 0.53,
    "https": true,
    "words": 653,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -30408,7 +30411,7 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "sustainability.stanford.edu"
@@ -30418,7 +30421,7 @@
    "https": true,
    "words": 1268,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery",
@@ -30461,17 +30464,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "sustain.ucsd.edu"
    ],
    "lang": "en",
-   "load_time": 0.39,
+   "load_time": 0.43,
    "https": true,
    "words": 312,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -30514,17 +30517,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "humanrights.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.51,
+   "load_time": 0.73,
    "https": true,
    "words": 518,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -30567,17 +30570,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-04",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "bcsc.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.1,
+   "load_time": 0.29,
    "https": true,
    "words": 553,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -30622,7 +30625,7 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-05",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "staysafeonline.org"
@@ -30632,7 +30635,7 @@
    "https": true,
    "words": 112,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -30675,17 +30678,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-05",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "support.vcu.edu"
    ],
    "lang": "en",
-   "load_time": 0.26,
+   "load_time": 0.1,
    "https": true,
    "words": 205,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -30730,17 +30733,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-05",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "wiki.commonjs.org"
    ],
    "lang": "en",
-   "load_time": 0.29,
+   "load_time": 0.19,
    "https": true,
    "words": 430,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -30780,17 +30783,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-05",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "ucan.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.12,
+   "load_time": 0.16,
    "https": true,
    "words": 654,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -30831,17 +30834,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-05",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "technologylicensing.utah.edu"
    ],
    "lang": "en",
-   "load_time": 1.16,
+   "load_time": 1.22,
    "https": true,
-   "words": 2465,
+   "words": 2683,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -30860,7 +30863,7 @@
     0.15,
     0.85,
     0.0,
-    0.5,
+    0.4,
     0.0,
     0.85
    ],
@@ -30874,7 +30877,7 @@
    "fingerprint": "technologylicensingofficeattheuniversityofutahthetechnologylicensingofficestrivestobealeaderininnovationmanagement",
    "vibes": [
     "nerdy",
-    "handmade"
+    "deep read"
    ],
    "archive_checked": "2026-12-05",
    "screenshot_file": "96521537b4daf685018a.jpg"
@@ -30885,17 +30888,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-05",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "bandainamcoent.com"
    ],
    "lang": "en",
-   "load_time": 0.86,
+   "load_time": 0.7,
    "https": true,
    "words": 273,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -30938,17 +30941,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "remix-tools.com"
    ],
    "lang": "?",
-   "load_time": 0.72,
+   "load_time": 0.41,
    "https": true,
    "words": 107,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -30990,17 +30993,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "abcdinamo.com"
    ],
    "lang": "en",
-   "load_time": 1.6,
+   "load_time": 1.03,
    "https": true,
    "words": 528,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -31043,17 +31046,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "stanfordmag.org"
    ],
    "lang": "en",
-   "load_time": 0.77,
+   "load_time": 0.33,
    "https": true,
    "words": 330,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Tailwind",
     "Hand-coded"
@@ -31062,28 +31065,29 @@
     0.1,
     0.05,
     0.0,
+    0.05,
     0.7,
-    0.2,
     0.1,
     0.1,
     0.31,
     0.5,
     0.05,
-    0.3,
+    0.15,
     0.85,
     0.0,
     0.5,
     0.0,
-    0.85
+    0.45
    ],
    "title": "STANFORD magazine",
    "description": "STANFORD magazine provides news and views through a Stanford alumni lens.",
-   "category": "Art",
-   "confidence": 0.6,
+   "category": "News",
+   "confidence": 0.87,
    "tags": [],
    "fingerprint": "stanfordmagazinestanfordmagazineprovidesnewsandviewsthroughastanfordalumnilens",
    "vibes": [
-    "handmade"
+    "handmade",
+    "retro"
    ],
    "archive_checked": "2026-12-06",
    "first_seen": 1998,
@@ -31095,17 +31099,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "map.wisc.edu"
    ],
    "lang": "en",
-   "load_time": 0.12,
+   "load_time": 0.15,
    "https": true,
    "words": 159,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -31147,17 +31151,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "madison.wisc.edu"
    ],
    "lang": "en",
-   "load_time": 0.34,
+   "load_time": 0.16,
    "https": true,
    "words": 294,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -31199,30 +31203,30 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "login.wisc.edu"
    ],
    "lang": "en",
-   "load_time": 1.05,
+   "load_time": 0.47,
    "https": true,
-   "words": 120,
+   "words": 524,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
    "vector": [
-    0.1,
+    0.22,
     0.05,
     0.0,
     0.05,
-    0.6,
+    0.7,
     0.1,
     0.1,
-    0.24,
-    0.2,
+    0.375,
+    0.5,
     0.05,
     0.15,
     0.85,
@@ -31231,15 +31235,15 @@
     0.0,
     0.85
    ],
-   "title": "University of Wisconsin-Madison Login",
-   "description": "Left unchecked, this can cause errors on some browsers or result in you returning to the web site you tried to leave, so this page is presented instead.",
+   "title": "University of Wisconsin–Madison",
+   "description": "The University of Wisconsin is a top-ranked research institution located in Madison, Wisconsin, providing exceptional education opportunities to undergraduates, graduate and professional students.",
    "category": "Education",
-   "confidence": 1.0,
+   "confidence": 0.74,
    "tags": [],
-   "fingerprint": "universityofwisconsinmadisonloginleftuncheckedthiscancauseerrorsonsomebrowsersorresultinyoureturnin",
+   "fingerprint": "universityofwisconsinmadisontheuniversityofwisconsinisatoprankedresearchinstitutionlocatedinmadi",
    "vibes": [
-    "handmade",
-    "minimal"
+    "nerdy",
+    "handmade"
    ],
    "archive_checked": "2026-12-06",
    "first_seen": 2006,
@@ -31248,11 +31252,11 @@
   {
    "url": "https://secfac.wisc.edu",
    "source": "link from wisc.edu",
-   "status": "ok",
+   "status": "warn",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
-   "fails": 0,
+   "checked": "2026-12-08",
+   "fails": 1,
    "aliases": [
     "secfac.wisc.edu"
    ],
@@ -31295,7 +31299,8 @@
    ],
    "archive_checked": "2026-12-06",
    "first_seen": 2004,
-   "screenshot_file": "f3b90427df4cedeb0538.jpg"
+   "screenshot_file": "f3b90427df4cedeb0538.jpg",
+   "robot_note": "http 202 (2026-12-08)"
   },
   {
    "url": "https://healthyframework.com",
@@ -31303,17 +31308,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "healthyframework.com"
    ],
    "lang": "en",
-   "load_time": 0.19,
+   "load_time": 0.17,
    "https": true,
    "words": 551,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -31342,7 +31347,8 @@
    "tags": [],
    "fingerprint": "healthyframeworkcenterfordigitalsafetyhfcdssetsaclearframeworkofexpectationsforhowdigitalplatformsshouldop",
    "vibes": [
-    "nerdy"
+    "nerdy",
+    "retro"
    ],
    "archive_checked": "2026-12-06",
    "first_seen": 2004,
@@ -31354,17 +31360,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "afrotc.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.29,
+   "load_time": 0.31,
    "https": true,
    "words": 128,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -31394,7 +31400,8 @@
    "fingerprint": "airforcerotctheappearanceofhyperlinksdoesnotconstituteendorsementbytheusairfor",
    "vibes": [
     "handmade",
-    "minimal"
+    "minimal",
+    "retro"
    ],
    "archive_checked": "2026-12-06",
    "first_seen": 1998,
@@ -31406,17 +31413,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "bpdevel.wordpress.com"
    ],
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.08,
    "https": true,
    "words": 1554,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "React"
@@ -31456,17 +31463,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "175.wisc.edu"
    ],
    "lang": "en",
-   "load_time": 0.14,
+   "load_time": 0.23,
    "https": true,
    "words": 537,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -31506,17 +31513,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "impact.wisc.edu"
    ],
    "lang": "en",
-   "load_time": 0.29,
+   "load_time": 0.27,
    "https": true,
    "words": 483,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress"
    ],
@@ -31557,17 +31564,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "working.wisc.edu"
    ],
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.19,
    "https": true,
    "words": 1112,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -31607,17 +31614,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "powerampapp.com"
    ],
    "lang": "en",
-   "load_time": 0.58,
+   "load_time": 0.43,
    "https": true,
-   "words": 3049,
+   "words": 3014,
    "embed": true,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Hand-coded"
    ],
@@ -31659,17 +31666,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "resilio.com"
    ],
    "lang": "?",
-   "load_time": 0.46,
+   "load_time": 0.35,
    "https": true,
    "words": 473,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "Webflow",
     "jQuery"
@@ -31711,17 +31718,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "esr.earlham.edu"
    ],
    "lang": "en",
-   "load_time": 0.34,
+   "load_time": 0.17,
    "https": true,
    "words": 468,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -31750,7 +31757,9 @@
    "confidence": 0.95,
    "tags": [],
    "fingerprint": "earlhamschoolofreligionearlhamschoolofreligionisaseminaryfoundedonquakervaluesoureducation",
-   "vibes": [],
+   "vibes": [
+    "retro"
+   ],
    "archive_checked": "2026-12-06",
    "first_seen": 1998,
    "screenshot_file": "3dfae5ff19b6623561e3.jpg"
@@ -31761,17 +31770,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "lightspeedhq.com"
    ],
    "lang": "en",
-   "load_time": 0.29,
+   "load_time": 0.16,
    "https": true,
-   "words": 841,
+   "words": 845,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "Bootstrap",
@@ -31782,10 +31791,10 @@
     0.05,
     0.0,
     0.05,
-    0.3,
+    0.8,
     0.1,
     0.1,
-    0.48,
+    0.482,
     0.5,
     0.05,
     0.15,
@@ -31793,14 +31802,14 @@
     0.0,
     0.4,
     0.0,
-    0.7
+    0.85
    ],
    "title": "Lightspeed",
-   "description": "Sell in person and online from one connected platform that simplifies your entire business",
-   "category": "Business",
-   "confidence": 0.81,
+   "description": "It was an amazing year for Lightspeed Golf. Discover all of the product innovations we delivered in 2026 to help courses simplify tasks, delight golfers and drive results.",
+   "category": "Education",
+   "confidence": 0.52,
    "tags": [],
-   "fingerprint": "lightspeedsellinpersonandonlinefromoneconnectedplatformthatsimplifiesyourentir",
+   "fingerprint": "lightspeeditwasanamazingyearforlightspeedgolfdiscoveralloftheproductinnovati",
    "vibes": [],
    "archive_checked": "2026-12-06",
    "first_seen": 2015,
@@ -31812,17 +31821,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-06",
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "fails": 0,
    "aliases": [
     "hr.earlham.edu"
    ],
    "lang": "en",
-   "load_time": 0.23,
+   "load_time": 0.21,
    "https": true,
    "words": 1110,
    "embed": false,
-   "safety_checked": "2026-12-06",
+   "safety_checked": "2026-12-08",
    "tech": [
     "WordPress",
     "jQuery"
@@ -32483,6 +32492,312 @@
    "archive_checked": "2026-12-07",
    "first_seen": 2023,
    "screenshot_file": "bbe4aa8fe789b06d4854.jpg"
+  },
+  {
+   "url": "https://compliance.wisc.edu",
+   "source": "link from wisc.edu",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-12-08",
+   "checked": "2026-12-08",
+   "fails": 0,
+   "aliases": [
+    "compliance.wisc.edu"
+   ],
+   "lang": "en",
+   "load_time": 0.64,
+   "https": true,
+   "words": 305,
+   "embed": true,
+   "safety_checked": "2026-12-08",
+   "tech": [
+    "WordPress",
+    "jQuery"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.05,
+    0.6,
+    0.1,
+    0.1,
+    0.302,
+    0.5,
+    0.05,
+    0.15,
+    0.85,
+    1.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "Office of Compliance",
+   "description": "Compliance at UW-Madison Compliance is the action of understanding and adhering to prescribed laws, regulations, standards and policies.",
+   "category": "Education",
+   "confidence": 1.0,
+   "tags": [],
+   "fingerprint": "officeofcompliancecomplianceatuwmadisoncomplianceistheactionofunderstandingandadhering",
+   "vibes": [],
+   "archive_checked": "2026-12-08",
+   "first_seen": 2017,
+   "screenshot_file": "25d010d0506837e6240f.jpg"
+  },
+  {
+   "url": "https://getplume.co",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-12-08",
+   "checked": "2026-12-08",
+   "fails": 0,
+   "aliases": [
+    "getplume.co"
+   ],
+   "lang": "en",
+   "load_time": 0.35,
+   "https": true,
+   "words": 787,
+   "embed": true,
+   "safety_checked": "2026-12-08",
+   "tech": [
+    "WordPress",
+    "jQuery",
+    "Bootstrap"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.05,
+    0.3,
+    0.1,
+    0.1,
+    0.462,
+    0.5,
+    0.05,
+    0.15,
+    0.85,
+    1.0,
+    0.4,
+    0.0,
+    0.7
+   ],
+   "title": "Plume Clinic",
+   "description": "Explore Plume Clinic for virtual gender-affirming care. Healthcare for the transgender and gender nonconforming community.",
+   "category": "Communities",
+   "confidence": 0.78,
+   "tags": [],
+   "fingerprint": "plumeclinicexploreplumeclinicforvirtualgenderaffirmingcarehealthcareforthetrans",
+   "vibes": [],
+   "archive_checked": "2026-12-08",
+   "first_seen": 2020,
+   "screenshot_file": "e6c20c7512dc186710fc.jpg"
+  },
+  {
+   "url": "https://ctl.stanford.edu",
+   "source": "link page",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-12-08",
+   "checked": "2026-12-08",
+   "fails": 0,
+   "aliases": [
+    "ctl.stanford.edu"
+   ],
+   "lang": "en",
+   "load_time": 0.38,
+   "https": true,
+   "words": 635,
+   "embed": false,
+   "safety_checked": "2026-12-08",
+   "tech": [
+    "jQuery",
+    "Hand-coded"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.05,
+    0.9,
+    0.1,
+    0.1,
+    0.412,
+    0.5,
+    0.05,
+    0.15,
+    0.85,
+    0.0,
+    0.5,
+    0.0,
+    0.85
+   ],
+   "title": "Center for Teaching and Learning",
+   "description": "Stanford's hub for evidence-based and inclusive learning and teaching.",
+   "category": "Education",
+   "confidence": 0.95,
+   "tags": [],
+   "fingerprint": "centerforteachingandlearningstanfordshubforevidencebasedandinclusivelearningandteaching",
+   "vibes": [
+    "handmade"
+   ],
+   "archive_checked": "2026-12-08",
+   "first_seen": 2002,
+   "screenshot_file": "208a8453dc3b91156cda.jpg"
+  },
+  {
+   "url": "https://developers.notion.com",
+   "source": "link from notion.com",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-12-08",
+   "checked": "2026-12-08",
+   "fails": 0,
+   "aliases": [
+    "developers.notion.com"
+   ],
+   "lang": "en",
+   "load_time": 2.71,
+   "https": true,
+   "words": 548,
+   "embed": false,
+   "safety_checked": "2026-12-08",
+   "tech": [
+    "Next.js",
+    "Tailwind"
+   ],
+   "vector": [
+    0.6,
+    0.05,
+    0.0,
+    0.05,
+    0.6,
+    0.2,
+    0.1,
+    0.383,
+    0.5,
+    0.05,
+    0.15,
+    0.85,
+    0.0,
+    0.4,
+    0.0,
+    0.7
+   ],
+   "title": "Notion Docs",
+   "description": "Create a page in your Notion workspace with a personal access token and a single API request.",
+   "category": "Developer",
+   "confidence": 0.86,
+   "tags": [],
+   "fingerprint": "notiondocscreateapageinyournotionworkspacewithapersonalaccesstokenandasingle",
+   "vibes": [],
+   "archive_checked": "2026-12-08",
+   "first_seen": 2021,
+   "screenshot_file": "9d5a572b85025f2bec5e.jpg"
+  },
+  {
+   "url": "https://tritonfirsts.ucsd.edu",
+   "source": "link from srs.ucsd.edu",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-12-08",
+   "checked": "2026-12-08",
+   "fails": 0,
+   "aliases": [
+    "tritonfirsts.ucsd.edu"
+   ],
+   "lang": "en",
+   "load_time": 0.59,
+   "https": true,
+   "words": 417,
+   "embed": true,
+   "safety_checked": "2026-12-08",
+   "tech": [
+    "jQuery",
+    "Bootstrap",
+    "Hand-coded"
+   ],
+   "vector": [
+    0.22,
+    0.05,
+    0.0,
+    0.05,
+    0.8,
+    0.1,
+    0.1,
+    0.339,
+    0.5,
+    0.05,
+    0.15,
+    0.85,
+    1.0,
+    0.5,
+    0.0,
+    0.85
+   ],
+   "title": "Triton Firsts Initiative",
+   "description": "Learn about the Triton Firsts initiative: Engaging first-generation professors, lecturers, researchers, staff, graduate students, and alumni to support and inspire first-generation students at UC San…",
+   "category": "Education",
+   "confidence": 0.79,
+   "tags": [],
+   "fingerprint": "tritonfirstsinitiativelearnaboutthetritonfirstsinitiativeengagingfirstgenerationprofessors",
+   "vibes": [
+    "handmade"
+   ],
+   "archive_checked": "2026-12-08",
+   "first_seen": 2025,
+   "screenshot_file": "a4f7866b741c8b3f5045.jpg"
+  },
+  {
+   "url": "https://students.wisc.edu",
+   "source": "link from wisc.edu",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-12-08",
+   "checked": "2026-12-08",
+   "fails": 0,
+   "aliases": [
+    "students.wisc.edu"
+   ],
+   "lang": "en",
+   "load_time": 0.79,
+   "https": true,
+   "words": 466,
+   "embed": true,
+   "safety_checked": "2026-12-08",
+   "tech": [
+    "WordPress",
+    "jQuery"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.05,
+    0.7,
+    0.1,
+    0.2,
+    0.355,
+    0.5,
+    0.05,
+    0.15,
+    0.85,
+    1.0,
+    0.4,
+    0.0,
+    0.85
+   ],
+   "title": "Student Affairs",
+   "description": "Your place to learn more about becoming, being, and belonging at UW-Madison. Your place to build community, find support, get involved, and stay healthy.",
+   "category": "Education",
+   "confidence": 0.71,
+   "tags": [],
+   "fingerprint": "studentaffairsyourplacetolearnmoreaboutbecomingbeingandbelongingatuwmadisonyou",
+   "vibes": [],
+   "archive_checked": "2026-12-08",
+   "first_seen": 2002,
+   "screenshot_file": "26bcae287611ca8f6a7d.jpg"
   }
  ]
 }
