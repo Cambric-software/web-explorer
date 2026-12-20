@@ -11,7 +11,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 72,
+   "fails": 73,
    "https": true,
    "words": 150,
    "embed": true,
@@ -64,7 +64,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 72,
+   "fails": 73,
    "https": true,
    "words": 150,
    "embed": true,
@@ -117,7 +117,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 72,
+   "fails": 73,
    "https": true,
    "words": 150,
    "embed": true,
@@ -170,7 +170,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 72,
+   "fails": 73,
    "https": true,
    "words": 150,
    "embed": true,
@@ -223,7 +223,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 72,
+   "fails": 73,
    "https": true,
    "words": 150,
    "embed": true,
@@ -316,7 +316,7 @@
    ],
    "first_seen": 2013,
    "lang": "?",
-   "load_time": 0.24,
+   "load_time": 0.14,
    "safety_checked": "2026-12-20"
   },
   {
@@ -329,7 +329,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 72,
+   "fails": 73,
    "https": true,
    "words": 150,
    "embed": true,
@@ -382,7 +382,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 72,
+   "fails": 73,
    "https": true,
    "words": 150,
    "embed": true,
@@ -435,7 +435,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 72,
+   "fails": 73,
    "https": true,
    "words": 150,
    "embed": true,
@@ -488,7 +488,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 72,
+   "fails": 73,
    "https": true,
    "words": 150,
    "embed": true,
@@ -594,7 +594,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 72,
+   "fails": 73,
    "https": true,
    "words": 150,
    "embed": true,
@@ -647,7 +647,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 72,
+   "fails": 73,
    "https": true,
    "words": 150,
    "embed": true,
@@ -700,7 +700,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 0,
+   "fails": 1,
    "https": true,
    "words": 103,
    "embed": true,
@@ -739,7 +739,7 @@
     0.7
    ],
    "first_seen": 2011,
-   "robot_note": "unreachable (2026-12-19)",
+   "robot_note": "unreachable (2026-12-20)",
    "lang": "?",
    "load_time": 1.1,
    "safety_checked": "2026-12-20"
@@ -754,7 +754,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 72,
+   "fails": 73,
    "https": true,
    "words": 150,
    "embed": true,
@@ -847,7 +847,7 @@
    ],
    "first_seen": 2008,
    "lang": "en",
-   "load_time": 0.68,
+   "load_time": 1.44,
    "safety_checked": "2026-12-20"
   },
   {
@@ -860,7 +860,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 72,
+   "fails": 73,
    "https": true,
    "words": 150,
    "embed": true,
@@ -954,7 +954,7 @@
    "first_seen": 2015,
    "robot_note": "unreachable (2026-12-13)",
    "lang": "en",
-   "load_time": 1.09,
+   "load_time": 0.71,
    "safety_checked": "2026-12-20"
   },
   {
@@ -969,7 +969,7 @@
    "checked": "2026-12-20",
    "fails": 0,
    "https": true,
-   "words": 684,
+   "words": 693,
    "embed": false,
    "locked": true,
    "brick": true,
@@ -995,7 +995,7 @@
     0.3,
     0.1,
     0.4,
-    0.728,
+    0.731,
     0.5,
     0.05,
     0.3,
@@ -1007,7 +1007,7 @@
    ],
    "first_seen": 2000,
    "lang": "en",
-   "load_time": 0.92,
+   "load_time": 0.26,
    "safety_checked": "2026-12-20"
   },
   {
@@ -1020,7 +1020,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 71,
+   "fails": 72,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1073,7 +1073,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 71,
+   "fails": 72,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1126,7 +1126,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 71,
+   "fails": 72,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1219,7 +1219,7 @@
    ],
    "first_seen": 2015,
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.26,
    "safety_checked": "2026-12-20"
   },
   {
@@ -1274,7 +1274,7 @@
    "feed_url": "https://eieio.games/feed.xml",
    "last_tended": "2026-11-01",
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.11,
    "safety_checked": "2026-12-20"
   },
   {
@@ -1287,7 +1287,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 70,
+   "fails": 71,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1382,7 +1382,7 @@
    ],
    "first_seen": 2021,
    "lang": "ko",
-   "load_time": 0.16,
+   "load_time": 0.12,
    "safety_checked": "2026-12-20"
   },
   {
@@ -1435,7 +1435,7 @@
    ],
    "first_seen": 2023,
    "lang": "en",
-   "load_time": 0.23,
+   "load_time": 0.4,
    "safety_checked": "2026-12-20"
   },
   {
@@ -1448,7 +1448,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 69,
+   "fails": 70,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1501,7 +1501,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 69,
+   "fails": 70,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1594,7 +1594,7 @@
    ],
    "first_seen": 2016,
    "lang": "en",
-   "load_time": 0.24,
+   "load_time": 0.13,
    "safety_checked": "2026-12-20"
   },
   {
@@ -1648,7 +1648,7 @@
    ],
    "first_seen": 2014,
    "lang": "?",
-   "load_time": 0.17,
+   "load_time": 0.12,
    "safety_checked": "2026-12-20"
   },
   {
@@ -1702,7 +1702,7 @@
    ],
    "first_seen": 2015,
    "lang": "en",
-   "load_time": 0.17,
+   "load_time": 0.11,
    "safety_checked": "2026-12-20"
   },
   {
@@ -1717,13 +1717,12 @@
    "checked": "2026-12-20",
    "fails": 0,
    "https": true,
-   "words": 96,
+   "words": 654,
    "embed": true,
    "locked": true,
    "brick": true,
    "tech": [
-    "Hand-coded",
-    "No JavaScript"
+    "Hand-coded"
    ],
    "vibes": [
     "retro",
@@ -1737,26 +1736,26 @@
    "confidence": 1.0,
    "screenshot_file": "a57e1bd584200ac5335f.jpg",
    "vector": [
+    0.72,
+    0.17,
+    0.45,
+    0.15,
+    0.3,
     0.1,
-    0.05,
-    0.0,
-    0.05,
-    0.1,
-    0.1,
-    0.1,
-    0.232,
-    0.2,
+    0.4,
+    0.418,
+    0.5,
     0.05,
     0.15,
     0.85,
     1.0,
     0.5,
-    0.0,
-    0.7
+    0.3,
+    0.85
    ],
    "first_seen": 2012,
-   "lang": "?",
-   "load_time": 0.33,
+   "lang": "en",
+   "load_time": 0.13,
    "safety_checked": "2026-12-20"
   },
   {
@@ -1810,7 +1809,7 @@
    ],
    "first_seen": 2013,
    "lang": "?",
-   "load_time": 0.48,
+   "load_time": 0.23,
    "safety_checked": "2026-12-20"
   },
   {
@@ -1823,7 +1822,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 69,
+   "fails": 70,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1876,7 +1875,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 1,
+   "fails": 0,
    "https": true,
    "words": 3010,
    "embed": false,
@@ -1919,8 +1918,8 @@
    "feed_url": "https://mynoise.net/rss.xml",
    "last_tended": "2026-11-11",
    "lang": "en",
-   "load_time": 1.01,
-   "safety_checked": "2026-12-19",
+   "load_time": 0.75,
+   "safety_checked": "2026-12-20",
    "robot_note": "unreachable (2026-12-20)"
   },
   {
@@ -1933,7 +1932,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 69,
+   "fails": 70,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2026,7 +2025,7 @@
    ],
    "first_seen": 2013,
    "lang": "?",
-   "load_time": 1.22,
+   "load_time": 1.14,
    "safety_checked": "2026-12-20"
   },
   {
@@ -2039,7 +2038,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 68,
+   "fails": 69,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2092,7 +2091,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 68,
+   "fails": 69,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2185,7 +2184,7 @@
    ],
    "first_seen": 2008,
    "lang": "en",
-   "load_time": 0.68,
+   "load_time": 0.47,
    "safety_checked": "2026-12-20"
   },
   {
@@ -2198,7 +2197,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 67,
+   "fails": 68,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2253,7 +2252,7 @@
    "checked": "2026-12-20",
    "fails": 0,
    "https": true,
-   "words": 272,
+   "words": 282,
    "embed": false,
    "locked": true,
    "brick": true,
@@ -2279,7 +2278,7 @@
     0.1,
     0.1,
     0.1,
-    0.291,
+    0.294,
     0.2,
     0.05,
     0.15,
@@ -2291,7 +2290,7 @@
    ],
    "first_seen": 2016,
    "lang": "?",
-   "load_time": 1.13,
+   "load_time": 0.38,
    "safety_checked": "2026-12-20"
   },
   {
@@ -2304,7 +2303,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 67,
+   "fails": 68,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2397,7 +2396,7 @@
    ],
    "first_seen": 2004,
    "lang": "en",
-   "load_time": 0.48,
+   "load_time": 0.14,
    "safety_checked": "2026-12-20"
   },
   {
@@ -2410,7 +2409,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 67,
+   "fails": 68,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2465,7 +2464,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 67,
+   "fails": 68,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2506,7 +2505,7 @@
     0.9
    ],
    "first_seen": 2010,
-   "robot_note": "too little content (2026-12-20)"
+   "robot_note": "unsafe (2026-12-20)"
   },
   {
    "url": "https://stellarium-web.org",
@@ -2559,7 +2558,7 @@
    "first_seen": 2018,
    "robot_note": "too little content (2026-12-07)",
    "lang": "en",
-   "load_time": 0.27,
+   "load_time": 0.35,
    "safety_checked": "2026-12-20"
   },
   {
@@ -2614,7 +2613,7 @@
    "feed_url": "https://inconvergent.net/atom.xml",
    "last_tended": "2025-07-18",
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.14,
    "safety_checked": "2026-12-20"
   },
   {
@@ -2627,7 +2626,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 66,
+   "fails": 67,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2680,7 +2679,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 66,
+   "fails": 67,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2774,7 +2773,7 @@
    ],
    "first_seen": 2014,
    "lang": "?",
-   "load_time": 0.04,
+   "load_time": 0.09,
    "safety_checked": "2026-12-20"
   },
   {
@@ -2827,7 +2826,7 @@
    ],
    "first_seen": 2023,
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.16,
    "safety_checked": "2026-12-20"
   },
   {
@@ -2840,7 +2839,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 66,
+   "fails": 67,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2893,7 +2892,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 66,
+   "fails": 67,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2988,7 +2987,7 @@
    "feed_url": "https://pcjs.org/feed",
    "last_tended": "2026-11-11",
    "lang": "en",
-   "load_time": 0.44,
+   "load_time": 0.27,
    "safety_checked": "2026-12-20"
   },
   {
@@ -3001,7 +3000,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 65,
+   "fails": 66,
    "https": true,
    "words": 150,
    "embed": true,
@@ -3056,7 +3055,7 @@
    "checked": "2026-12-20",
    "fails": 0,
    "https": true,
-   "words": 135,
+   "words": 133,
    "embed": true,
    "locked": true,
    "brick": true,
@@ -3083,7 +3082,7 @@
     0.1,
     0.1,
     0.3,
-    0.545,
+    0.544,
     0.2,
     0.17,
     0.3,
@@ -3097,7 +3096,7 @@
    "feed_url": "https://webdesignmuseum.org/feed",
    "last_tended": "2026-11-13",
    "lang": "en",
-   "load_time": 0.12,
+   "load_time": 0.27,
    "safety_checked": "2026-12-20"
   },
   {
@@ -3110,7 +3109,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 65,
+   "fails": 66,
    "https": true,
    "words": 150,
    "embed": true,
@@ -3163,7 +3162,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 65,
+   "fails": 66,
    "https": true,
    "words": 150,
    "embed": true,
@@ -3256,7 +3255,7 @@
    ],
    "first_seen": 1994,
    "lang": "?",
-   "load_time": 0.19,
+   "load_time": 0.28,
    "safety_checked": "2026-12-20",
    "robot_note": "too little content (2026-12-19)"
   },
@@ -3270,7 +3269,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 65,
+   "fails": 66,
    "https": true,
    "words": 150,
    "embed": true,
@@ -3325,7 +3324,7 @@
    "checked": "2026-12-20",
    "fails": 0,
    "https": true,
-   "words": 3010,
+   "words": 3005,
    "embed": false,
    "locked": true,
    "brick": true,
@@ -3344,13 +3343,13 @@
    "confidence": 1.0,
    "screenshot_file": "ce9a68fb50701ad32c04.jpg",
    "vector": [
-    0.72,
+    0.1,
     0.17,
     0.0,
     0.05,
     0.3,
     0.1,
-    0.4,
+    0.2,
     1.0,
     0.2,
     0.05,
@@ -3359,13 +3358,13 @@
     0.0,
     0.4,
     0.0,
-    0.85
+    0.7
    ],
    "first_seen": 2011,
    "feed_url": "https://virtuallyfun.com/feed/",
    "last_tended": "2026-11-13",
    "lang": "en",
-   "load_time": 1.07,
+   "load_time": 0.61,
    "safety_checked": "2026-12-20",
    "robot_note": "parked (2026-11-18)"
   },
@@ -3420,7 +3419,7 @@
    ],
    "first_seen": 2021,
    "lang": "en",
-   "load_time": 0.04,
+   "load_time": 0.18,
    "safety_checked": "2026-12-20"
   },
   {
@@ -3475,7 +3474,7 @@
    ],
    "first_seen": 2021,
    "lang": "en",
-   "load_time": 0.04,
+   "load_time": 0.06,
    "safety_checked": "2026-12-20"
   },
   {
@@ -3530,7 +3529,7 @@
    ],
    "first_seen": 2022,
    "lang": "?",
-   "load_time": 0.03,
+   "load_time": 0.08,
    "safety_checked": "2026-12-20"
   },
   {
@@ -3585,7 +3584,7 @@
    ],
    "first_seen": 2021,
    "lang": "en",
-   "load_time": 0.04,
+   "load_time": 0.05,
    "safety_checked": "2026-12-20"
   },
   {
@@ -3639,7 +3638,7 @@
    ],
    "first_seen": 2022,
    "lang": "en",
-   "load_time": 0.05,
+   "load_time": 0.1,
    "safety_checked": "2026-12-20"
   },
   {
@@ -3693,7 +3692,7 @@
    ],
    "first_seen": 2016,
    "lang": "en",
-   "load_time": 0.14,
+   "load_time": 0.15,
    "safety_checked": "2026-12-20"
   },
   {
@@ -3746,7 +3745,7 @@
    ],
    "first_seen": 2013,
    "lang": "?",
-   "load_time": 1.24,
+   "load_time": 0.66,
    "safety_checked": "2026-12-20"
   },
   {
@@ -3759,7 +3758,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 65,
+   "fails": 66,
    "https": true,
    "words": 150,
    "embed": true,
@@ -3812,7 +3811,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 65,
+   "fails": 66,
    "https": true,
    "words": 150,
    "embed": true,
@@ -3905,7 +3904,7 @@
    ],
    "first_seen": 2020,
    "lang": "en",
-   "load_time": 0.07,
+   "load_time": 0.09,
    "safety_checked": "2026-12-20"
   },
   {
@@ -3918,7 +3917,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-20",
-   "fails": 65,
+   "fails": 66,
    "https": true,
    "words": 150,
    "embed": true,
@@ -4011,7 +4010,7 @@
    ],
    "first_seen": 2021,
    "lang": "en",
-   "load_time": 0.07,
+   "load_time": 0.08,
    "safety_checked": "2026-12-20"
   },
   {
@@ -4064,7 +4063,7 @@
    ],
    "first_seen": 2022,
    "lang": "en",
-   "load_time": 0.24,
+   "load_time": 0.33,
    "safety_checked": "2026-12-20"
   },
   {
@@ -31914,17 +31913,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-07",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "utexas.edu"
    ],
    "lang": "en",
-   "load_time": 0.2,
+   "load_time": 0.14,
    "https": true,
    "words": 379,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -31968,17 +31967,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-07",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "sfasu.edu"
    ],
    "lang": "en",
-   "load_time": 0.52,
+   "load_time": 0.78,
    "https": true,
-   "words": 434,
+   "words": 439,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -31991,7 +31990,7 @@
     0.6,
     0.1,
     0.1,
-    0.345,
+    0.346,
     0.5,
     0.05,
     0.15,
@@ -32021,17 +32020,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-07",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "utmb.edu"
    ],
    "lang": "en",
-   "load_time": 0.57,
+   "load_time": 0.86,
    "https": true,
    "words": 577,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -32073,11 +32072,11 @@
   {
    "url": "https://accessible.wisc.edu",
    "source": "link from 175.wisc.edu",
-   "status": "ok",
+   "status": "warn",
    "review": "unreviewed",
    "added": "2026-12-07",
-   "checked": "2026-12-19",
-   "fails": 0,
+   "checked": "2026-12-20",
+   "fails": 1,
    "aliases": [
     "accessible.wisc.edu"
    ],
@@ -32120,7 +32119,7 @@
    "archive_checked": "2026-12-07",
    "first_seen": 2022,
    "screenshot_file": "c7a7f4eeda517e1c1116.jpg",
-   "robot_note": "http 202 (2026-12-18)"
+   "robot_note": "http 202 (2026-12-20)"
   },
   {
    "url": "https://storymaps.arcgis.com",
@@ -32128,8 +32127,8 @@
    "status": "dead",
    "review": "unreviewed",
    "added": "2026-12-07",
-   "checked": "2026-12-19",
-   "fails": 6,
+   "checked": "2026-12-20",
+   "fails": 7,
    "aliases": [
     "storymaps.arcgis.com"
    ],
@@ -32172,7 +32171,7 @@
    "archive_checked": "2026-12-07",
    "first_seen": 2014,
    "screenshot_file": "b67811e1c0a4f05908ba.jpg",
-   "robot_note": "too little content (2026-12-19)"
+   "robot_note": "too little content (2026-12-20)"
   },
   {
    "url": "https://news.utsa.edu",
@@ -32180,17 +32179,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-07",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "news.utsa.edu"
    ],
    "lang": "en",
-   "load_time": 0.28,
+   "load_time": 0.22,
    "https": true,
    "words": 656,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "WordPress",
     "jQuery"
@@ -32229,11 +32228,11 @@
   {
    "url": "https://careers.wisc.edu",
    "source": "link from wisc.edu",
-   "status": "ok",
+   "status": "warn",
    "review": "unreviewed",
    "added": "2026-12-07",
-   "checked": "2026-12-19",
-   "fails": 0,
+   "checked": "2026-12-20",
+   "fails": 1,
    "aliases": [
     "careers.wisc.edu"
    ],
@@ -32277,7 +32276,7 @@
    "archive_checked": "2026-12-07",
    "first_seen": 2017,
    "screenshot_file": "fc495db552db11cdd52c.jpg",
-   "robot_note": "http 202 (2026-12-18)"
+   "robot_note": "http 202 (2026-12-20)"
   },
   {
    "url": "https://tmc.edu",
@@ -32285,17 +32284,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-07",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "tmc.edu"
    ],
    "lang": "en",
-   "load_time": 0.6,
+   "load_time": 0.63,
    "https": true,
    "words": 256,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "WordPress",
     "jQuery"
@@ -32338,11 +32337,11 @@
   {
    "url": "https://campushistory.wisc.edu",
    "source": "link page",
-   "status": "ok",
+   "status": "warn",
    "review": "unreviewed",
    "added": "2026-12-07",
-   "checked": "2026-12-19",
-   "fails": 0,
+   "checked": "2026-12-20",
+   "fails": 1,
    "aliases": [
     "campushistory.wisc.edu"
    ],
@@ -32386,16 +32385,16 @@
    "archive_checked": "2026-12-07",
    "first_seen": 2023,
    "screenshot_file": "bbe4aa8fe789b06d4854.jpg",
-   "robot_note": "http 202 (2026-12-18)"
+   "robot_note": "http 202 (2026-12-20)"
   },
   {
    "url": "https://compliance.wisc.edu",
    "source": "link from wisc.edu",
-   "status": "ok",
+   "status": "warn",
    "review": "unreviewed",
    "added": "2026-12-08",
-   "checked": "2026-12-19",
-   "fails": 0,
+   "checked": "2026-12-20",
+   "fails": 1,
    "aliases": [
     "compliance.wisc.edu"
    ],
@@ -32437,7 +32436,7 @@
    "archive_checked": "2026-12-08",
    "first_seen": 2017,
    "screenshot_file": "25d010d0506837e6240f.jpg",
-   "robot_note": "http 202 (2026-12-18)"
+   "robot_note": "http 202 (2026-12-20)"
   },
   {
    "url": "https://getplume.co",
@@ -32445,17 +32444,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-08",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "getplume.co"
    ],
    "lang": "en",
-   "load_time": 0.32,
+   "load_time": 0.16,
    "https": true,
    "words": 850,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "WordPress",
     "jQuery",
@@ -32496,7 +32495,7 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-08",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "ctl.stanford.edu"
@@ -32506,7 +32505,7 @@
    "https": true,
    "words": 635,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -32549,17 +32548,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-08",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "developers.notion.com"
    ],
    "lang": "en",
-   "load_time": 0.51,
+   "load_time": 0.36,
    "https": true,
    "words": 548,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Next.js",
     "Tailwind"
@@ -32599,7 +32598,7 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-08",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "tritonfirsts.ucsd.edu"
@@ -32609,7 +32608,7 @@
    "https": true,
    "words": 417,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -32649,11 +32648,11 @@
   {
    "url": "https://students.wisc.edu",
    "source": "link from wisc.edu",
-   "status": "ok",
+   "status": "warn",
    "review": "unreviewed",
    "added": "2026-12-08",
-   "checked": "2026-12-19",
-   "fails": 0,
+   "checked": "2026-12-20",
+   "fails": 1,
    "aliases": [
     "students.wisc.edu"
    ],
@@ -32697,7 +32696,7 @@
    "archive_checked": "2026-12-08",
    "first_seen": 2002,
    "screenshot_file": "26bcae287611ca8f6a7d.jpg",
-   "robot_note": "http 202 (2026-12-18)"
+   "robot_note": "http 202 (2026-12-20)"
   },
   {
    "url": "https://advanceuw.org",
@@ -32705,18 +32704,18 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-08",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "advanceuw.org",
     "advanceuw.wpengine.com"
    ],
    "lang": "en",
-   "load_time": 0.59,
+   "load_time": 0.44,
    "https": true,
    "words": 234,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Gatsby"
    ],
@@ -32757,17 +32756,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-08",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "uwadvancement.org"
    ],
    "lang": "en",
-   "load_time": 0.65,
+   "load_time": 0.59,
    "https": true,
    "words": 430,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Gatsby"
    ],
@@ -32808,17 +32807,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-08",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "ir.ucsd.edu"
    ],
    "lang": "en",
-   "load_time": 0.48,
+   "load_time": 0.55,
    "https": true,
    "words": 342,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -32864,17 +32863,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-09",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "h1bdata.info"
    ],
    "lang": "?",
-   "load_time": 0.43,
+   "load_time": 0.32,
    "https": true,
    "words": 142,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -32920,17 +32919,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-09",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "theforage.com"
    ],
    "lang": "en",
-   "load_time": 0.72,
+   "load_time": 0.27,
    "https": true,
    "words": 638,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Next.js",
     "Tailwind"
@@ -32970,17 +32969,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-09",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "diversionary.org"
    ],
    "lang": "en",
-   "load_time": 0.66,
+   "load_time": 0.88,
    "https": true,
    "words": 433,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "WordPress",
     "jQuery"
@@ -33022,8 +33021,8 @@
    "status": "dead",
    "review": "unreviewed",
    "added": "2026-12-09",
-   "checked": "2026-12-19",
-   "fails": 5,
+   "checked": "2026-12-20",
+   "fails": 6,
    "aliases": [
     "baronamuseum.com"
    ],
@@ -33064,7 +33063,7 @@
    "archive_checked": "2026-12-09",
    "first_seen": 2004,
    "screenshot_file": "5fcc892b0672653cbf85.jpg",
-   "robot_note": "too little content (2026-12-19)"
+   "robot_note": "too little content (2026-12-20)"
   },
   {
    "url": "https://hpaonline.com",
@@ -33072,17 +33071,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-09",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "hpaonline.com"
    ],
    "lang": "en",
-   "load_time": 0.66,
+   "load_time": 0.12,
    "https": true,
    "words": 381,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "WordPress",
     "jQuery"
@@ -33124,17 +33123,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-09",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "gorick.com"
    ],
    "lang": "en",
-   "load_time": 0.47,
+   "load_time": 0.24,
    "https": true,
    "words": 991,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Webflow",
     "jQuery"
@@ -33178,17 +33177,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-09",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "joinhandshake.com"
    ],
    "lang": "en",
-   "load_time": 0.22,
+   "load_time": 0.15,
    "https": true,
    "words": 230,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Next.js",
     "Tailwind"
@@ -33232,17 +33231,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-09",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "cap.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.34,
+   "load_time": 0.47,
    "https": true,
    "words": 800,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -33285,17 +33284,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-09",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "matheson.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.18,
+   "load_time": 0.26,
    "https": true,
    "words": 134,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -33339,7 +33338,7 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-09",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "about.dos-age.com"
@@ -33349,7 +33348,7 @@
    "https": true,
    "words": 821,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -33391,17 +33390,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-10",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "effective-software-engineering.com"
    ],
    "lang": "en",
-   "load_time": 0.46,
+   "load_time": 0.4,
    "https": true,
    "words": 1126,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Tailwind",
     "Hand-coded"
@@ -33443,18 +33442,18 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-10",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "2017.emberconf.com",
     "emberconf.com"
    ],
    "lang": "?",
-   "load_time": 0.22,
+   "load_time": 0.19,
    "https": true,
    "words": 169,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -33496,17 +33495,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-10",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "admission.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.32,
+   "load_time": 0.37,
    "https": true,
    "words": 549,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -33552,17 +33551,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-10",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "alumni.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.36,
+   "load_time": 0.13,
    "https": true,
    "words": 334,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Gatsby",
     "Tailwind"
@@ -33604,17 +33603,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-10",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "gostanford.com"
    ],
    "lang": "?",
-   "load_time": 0.21,
+   "load_time": 0.11,
    "https": true,
-   "words": 1591,
+   "words": 1577,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded",
     "No JavaScript"
@@ -33627,7 +33626,7 @@
     0.3,
     0.1,
     0.1,
-    0.73,
+    0.726,
     0.2,
     0.05,
     0.15,
@@ -33657,17 +33656,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-10",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "help.naturalreaders.com"
    ],
    "lang": "en",
-   "load_time": 0.61,
+   "load_time": 0.6,
    "https": true,
    "words": 75,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Next.js",
     "Tailwind"
@@ -33708,17 +33707,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-10",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "tickets.gostanford.com"
    ],
    "lang": "en",
-   "load_time": 0.82,
+   "load_time": 0.83,
    "https": true,
    "words": 351,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Tailwind",
     "Hand-coded"
@@ -33760,17 +33759,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-11",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "gaycenter.org"
    ],
    "lang": "en",
-   "load_time": 0.21,
+   "load_time": 0.17,
    "https": true,
-   "words": 638,
+   "words": 716,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "WordPress",
     "jQuery"
@@ -33783,7 +33782,7 @@
     0.3,
     0.1,
     0.1,
-    0.413,
+    0.439,
     0.5,
     0.05,
     0.15,
@@ -33812,17 +33811,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-11",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "fontlab.com"
    ],
    "lang": "en",
-   "load_time": 0.48,
+   "load_time": 0.34,
    "https": true,
    "words": 279,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Webflow",
     "jQuery"
@@ -33865,17 +33864,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-11",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "hr.wisc.edu"
    ],
    "lang": "en",
-   "load_time": 1.06,
+   "load_time": 0.94,
    "https": true,
    "words": 649,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "WordPress",
     "Vue",
@@ -33916,17 +33915,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-11",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "developer.chrome.com"
    ],
    "lang": "en",
-   "load_time": 0.55,
+   "load_time": 0.3,
    "https": true,
    "words": 360,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -33967,17 +33966,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-11",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "frosh101.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.34,
+   "load_time": 0.26,
    "https": true,
    "words": 158,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -34020,17 +34019,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-11",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "uss.ucsd.edu"
    ],
    "lang": "en",
-   "load_time": 0.53,
+   "load_time": 0.57,
    "https": true,
    "words": 373,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -34073,17 +34072,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-11",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "globalscholarships.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.41,
+   "load_time": 0.33,
    "https": true,
    "words": 228,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -34126,17 +34125,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-11",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "bosp.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.07,
+   "load_time": 0.44,
    "https": true,
    "words": 366,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -34178,17 +34177,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-11",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "ways.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.27,
+   "load_time": 0.37,
    "https": true,
    "words": 263,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -34231,17 +34230,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-11",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "college.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.33,
    "https": true,
    "words": 307,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -34284,17 +34283,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-11",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "svrc.ucsd.edu"
    ],
    "lang": "en",
-   "load_time": 0.45,
+   "load_time": 0.65,
    "https": true,
    "words": 409,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -34337,17 +34336,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-11",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "introsems.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.37,
+   "load_time": 0.28,
    "https": true,
    "words": 176,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -34391,17 +34390,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-11",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "summerbridge.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.36,
+   "load_time": 0.11,
    "https": true,
    "words": 244,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -34445,17 +34444,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-11",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "september.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.25,
+   "load_time": 0.34,
    "https": true,
    "words": 329,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -34499,17 +34498,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-11",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "pwr.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.35,
+   "load_time": 0.42,
    "https": true,
    "words": 730,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -34553,17 +34552,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-11",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "sis.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.08,
+   "load_time": 0.34,
    "https": true,
    "words": 463,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -34607,17 +34606,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-12",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "theatre.ucsd.edu"
    ],
    "lang": "en",
-   "load_time": 0.47,
+   "load_time": 0.63,
    "https": true,
    "words": 259,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -34662,17 +34661,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-13",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "publicaffairs.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.35,
+   "load_time": 0.48,
    "https": true,
    "words": 864,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -34714,17 +34713,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-13",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "uuac.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.25,
+   "load_time": 0.31,
    "https": true,
    "words": 342,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -34766,17 +34765,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-13",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "anthro.utah.edu"
    ],
    "lang": "en",
-   "load_time": 2.08,
+   "load_time": 2.44,
    "https": true,
-   "words": 443,
+   "words": 445,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -34821,8 +34820,8 @@
    "status": "dead",
    "review": "unreviewed",
    "added": "2026-12-13",
-   "checked": "2026-12-19",
-   "fails": 3,
+   "checked": "2026-12-20",
+   "fails": 4,
    "aliases": [
     "ctlm.wisc.edu"
    ],
@@ -34866,7 +34865,7 @@
    "archive_checked": "2026-12-13",
    "first_seen": 2021,
    "screenshot_file": "b8213df5c972fc7c9592.jpg",
-   "robot_note": "http 202 (2026-12-19)"
+   "robot_note": "http 202 (2026-12-20)"
   },
   {
    "url": "https://employeedisabilities.wisc.edu",
@@ -34874,17 +34873,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-13",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "employeedisabilities.wisc.edu"
    ],
    "lang": "en",
-   "load_time": 0.71,
+   "load_time": 0.77,
    "https": true,
    "words": 317,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "WordPress",
     "Vue",
@@ -34925,17 +34924,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-13",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "onwisconsin.uwalumni.com"
    ],
    "lang": "en",
-   "load_time": 0.27,
+   "load_time": 0.22,
    "https": true,
    "words": 636,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "WordPress",
     "jQuery"
@@ -34975,17 +34974,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-13",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "today.wisc.edu"
    ],
    "lang": "en",
-   "load_time": 0.24,
+   "load_time": 0.16,
    "https": true,
-   "words": 393,
+   "words": 404,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -34997,7 +34996,7 @@
     0.1,
     0.1,
     0.1,
-    0.331,
+    0.335,
     0.5,
     0.05,
     0.3,
@@ -35031,17 +35030,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-14",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "cpsd.vcu.edu"
    ],
    "lang": "en",
-   "load_time": 0.41,
+   "load_time": 0.15,
    "https": true,
    "words": 322,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -35083,17 +35082,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-15",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "resed.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.34,
+   "load_time": 0.33,
    "https": true,
    "words": 117,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -35137,17 +35136,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-16",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "approaching.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.1,
+   "load_time": 0.37,
    "https": true,
    "words": 673,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -35190,17 +35189,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-16",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "military.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.27,
+   "load_time": 0.35,
    "https": true,
    "words": 256,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -35243,17 +35242,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-16",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "fsl.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.3,
+   "load_time": 0.57,
    "https": true,
    "words": 222,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -35296,17 +35295,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-16",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "community.vcu.edu"
    ],
    "lang": "en",
-   "load_time": 0.51,
+   "load_time": 0.12,
    "https": true,
    "words": 237,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -35352,17 +35351,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-16",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "mpa.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.2,
+   "load_time": 0.36,
    "https": true,
    "words": 652,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -35403,17 +35402,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-16",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "mpp.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.31,
+   "load_time": 0.5,
    "https": true,
    "words": 321,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -35455,17 +35454,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-16",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "kb4con.com"
    ],
    "lang": "en",
-   "load_time": 0.11,
+   "load_time": 0.1,
    "https": true,
    "words": 550,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -35509,17 +35508,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-16",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "taiwan.ucsd.edu"
    ],
    "lang": "en",
-   "load_time": 0.39,
+   "load_time": 0.56,
    "https": true,
    "words": 270,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -35563,17 +35562,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-16",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "visarts.ucsd.edu"
    ],
    "lang": "en",
-   "load_time": 0.5,
+   "load_time": 0.57,
    "https": true,
    "words": 525,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -35618,17 +35617,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "chgsd.com"
    ],
    "lang": "en",
-   "load_time": 0.5,
+   "load_time": 0.62,
    "https": true,
    "words": 762,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Tailwind",
@@ -35672,17 +35671,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "calnonprofits.org"
    ],
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.16,
    "https": true,
    "words": 451,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "WordPress",
     "jQuery",
@@ -35725,17 +35724,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "ranchomesa.com"
    ],
    "lang": "en",
-   "load_time": 0.44,
+   "load_time": 0.23,
    "https": true,
    "words": 1722,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Squarespace"
    ],
@@ -35776,17 +35775,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "lpadesignstudios.com"
    ],
    "lang": "en",
-   "load_time": 0.34,
+   "load_time": 0.45,
    "https": true,
    "words": 249,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -35829,17 +35828,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "redcap.vcu.edu"
    ],
    "lang": "en",
-   "load_time": 0.34,
+   "load_time": 0.08,
    "https": true,
    "words": 152,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Bootstrap",
     "Hand-coded"
@@ -35882,17 +35881,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "bechtel.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.12,
+   "load_time": 0.16,
    "https": true,
    "words": 181,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -35937,17 +35936,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "ctsi.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.35,
+   "load_time": 0.52,
    "https": true,
    "words": 222,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -35993,17 +35992,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "glo.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.27,
+   "load_time": 0.36,
    "https": true,
    "words": 241,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -36047,17 +36046,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "service2school.org"
    ],
    "lang": "en",
-   "load_time": 0.22,
+   "load_time": 0.2,
    "https": true,
    "words": 801,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Squarespace"
    ],
@@ -36096,17 +36095,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "graddiversity.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.26,
+   "load_time": 0.27,
    "https": true,
    "words": 115,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -36150,17 +36149,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "colorado.edu"
    ],
    "lang": "en",
-   "load_time": 0.31,
+   "load_time": 0.16,
    "https": true,
    "words": 396,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -36205,17 +36204,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "asexuality.org"
    ],
    "lang": "?",
-   "load_time": 0.16,
+   "load_time": 0.13,
    "https": true,
    "words": 365,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -36255,11 +36254,11 @@
   {
    "url": "https://uclgbtia.org",
    "source": "link from out.ucr.edu",
-   "status": "ok",
+   "status": "warn",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
-   "fails": 0,
+   "checked": "2026-12-20",
+   "fails": 1,
    "aliases": [
     "uclgbtia.org"
    ],
@@ -36303,7 +36302,8 @@
    ],
    "archive_checked": "2026-12-17",
    "first_seen": 2003,
-   "screenshot_file": "79c5d40bb9fbf80a3a40.jpg"
+   "screenshot_file": "79c5d40bb9fbf80a3a40.jpg",
+   "robot_note": "unreachable (2026-12-20)"
   },
   {
    "url": "https://freesoft.net",
@@ -36311,17 +36311,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "freesoft.net"
    ],
    "lang": "en",
-   "load_time": 0.85,
+   "load_time": 0.48,
    "https": true,
    "words": 504,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -36363,17 +36363,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "mike.works"
    ],
    "lang": "?",
-   "load_time": 0.43,
+   "load_time": 0.38,
    "https": true,
    "words": 146,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -36415,17 +36415,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "ucr.edu"
    ],
    "lang": "en",
-   "load_time": 0.58,
+   "load_time": 0.51,
    "https": true,
    "words": 500,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -36468,17 +36468,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "usp.ucr.edu"
    ],
    "lang": "en",
-   "load_time": 0.21,
+   "load_time": 0.17,
    "https": true,
    "words": 473,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -36519,17 +36519,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "campusstatus.ucr.edu"
    ],
    "lang": "en",
-   "load_time": 0.23,
+   "load_time": 0.16,
    "https": true,
    "words": 365,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -36570,17 +36570,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "advocate.com"
    ],
    "lang": "en",
-   "load_time": 0.39,
+   "load_time": 0.22,
    "https": true,
    "words": 831,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -36623,17 +36623,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "cordova.apache.org"
    ],
    "lang": "en",
-   "load_time": 0.21,
+   "load_time": 0.1,
    "https": true,
    "words": 246,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -36677,17 +36677,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "housing.ucr.edu"
    ],
    "lang": "en",
-   "load_time": 0.42,
+   "load_time": 0.11,
    "https": true,
    "words": 102,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -36730,17 +36730,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "guides.lib.ucr.edu"
    ],
    "lang": "en",
-   "load_time": 0.35,
+   "load_time": 0.22,
    "https": true,
    "words": 107,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -36784,17 +36784,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "nasp.ucr.edu"
    ],
    "lang": "en",
-   "load_time": 0.27,
+   "load_time": 0.2,
    "https": true,
    "words": 367,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -36836,17 +36836,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "gsst.ucr.edu"
    ],
    "lang": "en",
-   "load_time": 0.2,
+   "load_time": 0.28,
    "https": true,
    "words": 611,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -36888,17 +36888,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-17",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "wrc.ucr.edu"
    ],
    "lang": "en",
-   "load_time": 0.15,
+   "load_time": 0.14,
    "https": true,
    "words": 133,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -36943,17 +36943,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-18",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "jacobsschool.ucsd.edu"
    ],
    "lang": "en",
-   "load_time": 1.42,
+   "load_time": 0.99,
    "https": true,
    "words": 780,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Bootstrap",
     "Hand-coded"
@@ -36999,17 +36999,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-18",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "vexy.art"
    ],
    "lang": "en",
-   "load_time": 0.35,
+   "load_time": 0.37,
    "https": true,
    "words": 516,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Webflow",
     "jQuery"
@@ -37052,17 +37052,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-18",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "icf.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.27,
+   "load_time": 0.29,
    "https": true,
    "words": 314,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -37103,17 +37103,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-18",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "haas.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.25,
+   "load_time": 0.17,
    "https": true,
    "words": 541,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -37156,17 +37156,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-18",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "stanforddaily.com"
    ],
    "lang": "en",
-   "load_time": 0.22,
+   "load_time": 0.12,
    "https": true,
-   "words": 750,
+   "words": 763,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "WordPress"
    ],
@@ -37178,7 +37178,7 @@
     0.8,
     0.1,
     0.1,
-    0.45,
+    0.454,
     0.5,
     0.05,
     0.15,
@@ -37191,10 +37191,8 @@
    "title": "The Stanford Daily",
    "description": "The Stanford Daily is the independent, student-run newspaper of Stanford University. Covering breaking news, sports, the arts, and more.",
    "category": "News",
-   "confidence": 0.63,
-   "tags": [
-    "Education"
-   ],
+   "confidence": 0.67,
+   "tags": [],
    "fingerprint": "thestanforddailythestanforddailyistheindependentstudentrunnewspaperofstanfordunivers",
    "vibes": [
     "retro"
@@ -37209,8 +37207,8 @@
    "status": "warn",
    "review": "unreviewed",
    "added": "2026-12-18",
-   "checked": "2026-12-19",
-   "fails": 1,
+   "checked": "2026-12-20",
+   "fails": 2,
    "aliases": [
     "parent.wisc.edu"
    ],
@@ -37255,7 +37253,7 @@
    "archive_checked": "2026-12-18",
    "first_seen": 2007,
    "screenshot_file": "0bde3a1cb02c78d83bf7.jpg",
-   "robot_note": "http 202 (2026-12-19)"
+   "robot_note": "http 202 (2026-12-20)"
   },
   {
    "url": "https://aha.org",
@@ -37263,7 +37261,7 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-18",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "aha.org"
@@ -37271,9 +37269,9 @@
    "lang": "en",
    "load_time": 0.31,
    "https": true,
-   "words": 1061,
+   "words": 1057,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -37286,7 +37284,7 @@
     0.8,
     0.1,
     0.1,
-    0.554,
+    0.552,
     0.85,
     0.17,
     0.15,
@@ -37318,17 +37316,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-18",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "home.cern"
    ],
    "lang": "en",
-   "load_time": 1.47,
+   "load_time": 1.37,
    "https": true,
    "words": 590,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "WordPress",
     "React",
@@ -37373,17 +37371,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-18",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "mesc.ucr.edu"
    ],
    "lang": "en",
-   "load_time": 0.24,
+   "load_time": 0.15,
    "https": true,
    "words": 218,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -37425,17 +37423,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-18",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "apsp.ucr.edu"
    ],
    "lang": "en",
-   "load_time": 0.28,
+   "load_time": 0.13,
    "https": true,
    "words": 206,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -37478,17 +37476,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-18",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "asp.ucr.edu"
    ],
    "lang": "en",
-   "load_time": 0.17,
+   "load_time": 0.16,
    "https": true,
    "words": 547,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -37530,17 +37528,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-18",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "positivityblog.com"
    ],
    "lang": "en",
-   "load_time": 0.52,
+   "load_time": 0.19,
    "https": true,
    "words": 886,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "WordPress"
    ],
@@ -37583,17 +37581,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-18",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "vpge.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.22,
+   "load_time": 0.1,
    "https": true,
    "words": 272,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -37637,17 +37635,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-18",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "diversity.ucr.edu"
    ],
    "lang": "en",
-   "load_time": 0.1,
+   "load_time": 0.14,
    "https": true,
    "words": 488,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -37689,17 +37687,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-18",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "auxiliary.ucr.edu"
    ],
    "lang": "en",
-   "load_time": 0.18,
+   "load_time": 0.2,
    "https": true,
    "words": 424,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -37740,17 +37738,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-18",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "it.wisc.edu"
    ],
    "lang": "en",
-   "load_time": 0.42,
+   "load_time": 0.5,
    "https": true,
    "words": 514,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "WordPress",
     "jQuery"
@@ -37793,17 +37791,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-18",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "earth.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.37,
+   "load_time": 0.5,
    "https": true,
-   "words": 525,
+   "words": 527,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -37815,7 +37813,7 @@
     0.7,
     0.1,
     0.1,
-    0.375,
+    0.376,
     0.5,
     0.05,
     0.15,
@@ -37847,17 +37845,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-19",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "qumulo.com"
    ],
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.19,
    "https": true,
    "words": 1165,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Next.js",
     "Tailwind"
@@ -37899,17 +37897,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-19",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "tlcs.ets.org"
    ],
    "lang": "en",
-   "load_time": 0.77,
+   "load_time": 0.28,
    "https": true,
    "words": 137,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -37953,17 +37951,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-19",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "vpuefacstaff.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.36,
+   "load_time": 0.32,
    "https": true,
    "words": 208,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -38006,17 +38004,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-19",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "hongkong.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.31,
+   "load_time": 0.29,
    "https": true,
    "words": 221,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -38059,17 +38057,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-19",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "admit.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.17,
+   "load_time": 0.51,
    "https": true,
    "words": 179,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -38100,7 +38098,8 @@
    "fingerprint": "admittedundergradstudentsreadytoenrollacceptyouradmissionofferonlinethroughyourstanfordportal",
    "vibes": [
     "handmade",
-    "minimal"
+    "minimal",
+    "retro"
    ],
    "archive_checked": "2026-12-19",
    "first_seen": 1999,
@@ -38112,17 +38111,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-19",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "florence.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.26,
+   "load_time": 0.07,
    "https": true,
    "words": 349,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -38164,17 +38163,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-19",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "eeu.utah.edu"
    ],
    "lang": "en",
-   "load_time": 0.19,
+   "load_time": 0.33,
    "https": true,
    "words": 514,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -38217,17 +38216,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-19",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "santiago.stanford.edu"
    ],
    "lang": "en",
-   "load_time": 0.29,
+   "load_time": 0.28,
    "https": true,
    "words": 633,
    "embed": false,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -38258,7 +38257,8 @@
    "fingerprint": "stanfordinsantiagostanfordinsantiagoandstanfordglobalstudiesaredevelopinginternshipoppor",
    "vibes": [
     "nerdy",
-    "handmade"
+    "handmade",
+    "retro"
    ],
    "archive_checked": "2026-12-19",
    "first_seen": 2001,
@@ -38270,17 +38270,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-19",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "caepnet.org"
    ],
    "lang": "en",
-   "load_time": 0.27,
+   "load_time": 0.14,
    "https": true,
    "words": 648,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "WordPress",
     "jQuery"
@@ -38320,17 +38320,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-19",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "skowheganart.org"
    ],
    "lang": "en",
-   "load_time": 0.31,
+   "load_time": 0.14,
    "https": true,
    "words": 177,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "WordPress",
     "Tailwind"
@@ -38361,7 +38361,8 @@
    "fingerprint": "skowheganskowheganisanartschoolthatpromotestheexchangeofknowledgeskillsand",
    "vibes": [
     "artsy",
-    "minimal"
+    "minimal",
+    "retro"
    ],
    "archive_checked": "2026-12-19",
    "first_seen": 1999,
@@ -38370,11 +38371,11 @@
   {
    "url": "https://uwtheme.brand.wisc.edu",
    "source": "link from impact.wisc.edu",
-   "status": "ok",
+   "status": "warn",
    "review": "unreviewed",
    "added": "2026-12-19",
-   "checked": "2026-12-19",
-   "fails": 0,
+   "checked": "2026-12-20",
+   "fails": 1,
    "aliases": [
     "uwtheme.brand.wisc.edu"
    ],
@@ -38416,7 +38417,8 @@
    ],
    "archive_checked": "2026-12-19",
    "first_seen": 2025,
-   "screenshot_file": "d7b883aaf541141fdb47.jpg"
+   "screenshot_file": "d7b883aaf541141fdb47.jpg",
+   "robot_note": "http 202 (2026-12-20)"
   },
   {
    "url": "https://app.phonegap.com",
@@ -38424,17 +38426,17 @@
    "status": "ok",
    "review": "unreviewed",
    "added": "2026-12-19",
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "fails": 0,
    "aliases": [
     "app.phonegap.com"
    ],
    "lang": "en",
-   "load_time": 0.87,
+   "load_time": 0.65,
    "https": true,
    "words": 957,
    "embed": true,
-   "safety_checked": "2026-12-19",
+   "safety_checked": "2026-12-20",
    "tech": [
     "Hand-coded"
    ],
@@ -38842,6 +38844,61 @@
    "archive_checked": "2026-12-20",
    "first_seen": 2023,
    "screenshot_file": "107ae54defbd941d5af6.jpg"
+  },
+  {
+   "url": "https://searchworks.stanford.edu",
+   "source": "link from library.stanford.edu",
+   "status": "ok",
+   "review": "unreviewed",
+   "added": "2026-12-20",
+   "checked": "2026-12-20",
+   "fails": 0,
+   "aliases": [
+    "searchworks.stanford.edu"
+   ],
+   "lang": "en",
+   "load_time": 1.1,
+   "https": true,
+   "words": 287,
+   "embed": false,
+   "safety_checked": "2026-12-20",
+   "tech": [
+    "Tailwind",
+    "Hand-coded"
+   ],
+   "vector": [
+    0.34,
+    0.05,
+    0.0,
+    0.7,
+    0.3,
+    0.1,
+    0.1,
+    0.296,
+    0.2,
+    0.05,
+    0.3,
+    0.85,
+    0.0,
+    0.5,
+    0.0,
+    0.85
+   ],
+   "title": "SearchWorks catalog",
+   "description": "Stanford Libraries' official online search tool for books, media, journals, databases, government documents and more.",
+   "category": "Art",
+   "confidence": 0.6,
+   "tags": [
+    "Personal"
+   ],
+   "fingerprint": "searchworkscatalogstanfordlibrariesofficialonlinesearchtoolforbooksmediajournalsdata",
+   "vibes": [
+    "handmade",
+    "minimal"
+   ],
+   "archive_checked": "2026-12-20",
+   "first_seen": 2009,
+   "screenshot_file": "7571bcc173ec0e433749.jpg"
   }
  ]
 }
