@@ -1,10 +1,10 @@
 {
- "total": 705,
- "dead": 11,
+ "total": 706,
+ "dead": 13,
  "flagged": 12,
- "runs": 139,
- "last_run": "2026-12-19T22:08:04Z",
- "found_last_run": 4,
+ "runs": 140,
+ "last_run": "2026-12-20T00:58:33Z",
+ "found_last_run": 3,
  "beta": false,
  "categories": {
   "Games": 33,
@@ -16,10 +16,10 @@
   "Technology": 12,
   "Communities": 44,
   "Developer": 105,
-  "Education": 339,
+  "Education": 341,
   "Random": 10,
   "Personal": 10,
-  "Science": 23,
+  "Science": 22,
   "Business": 19,
   "News": 13
  },
@@ -719,9 +719,40 @@
    "date": "2026-12-19",
    "added": 4,
    "total": 705
+  },
+  {
+   "date": "2026-12-20",
+   "added": 3,
+   "total": 706
   }
  ],
  "runs_log": [
+  {
+   "started": "2026-12-20T00:58:33Z",
+   "rejected": {
+    "duplicate": 32,
+    "bot challenge": 2,
+    "lazy title": 15,
+    "unreachable": 16,
+    "unsure category": 37,
+    "empty javascript shell": 14,
+    "too few words": 6,
+    "weak description": 12,
+    "cookie wall": 1,
+    "not html": 2
+   },
+   "duplicates_removed": 0,
+   "sources": {},
+   "candidates": 140,
+   "deep_links": 187,
+   "added": 3,
+   "rechecked": 200,
+   "stale_rechecked": 0,
+   "newly_dead": 2,
+   "flagged": 1,
+   "malware_list": 0,
+   "archive_years": 3
+  },
   {
    "started": "2026-12-19T22:08:04Z",
    "rejected": {
@@ -1593,37 +1624,6 @@
    "flagged": 0,
    "malware_list": 0,
    "archive_years": 6
-  },
-  {
-   "started": "2026-12-07T21:53:12Z",
-   "rejected": {
-    "duplicate": 12,
-    "too few words": 9,
-    "empty javascript shell": 23,
-    "unsafe": 3,
-    "unsure category": 30,
-    "lazy title": 24,
-    "unreachable": 10,
-    "weak description": 8,
-    "big platform": 2,
-    "parked": 2,
-    "login gate": 2,
-    "cookie wall": 2,
-    "bot challenge": 6,
-    "link farm": 1,
-    "http 202": 3
-   },
-   "duplicates_removed": 0,
-   "sources": {},
-   "candidates": 140,
-   "deep_links": 218,
-   "added": 3,
-   "rechecked": 200,
-   "stale_rechecked": 0,
-   "newly_dead": 0,
-   "flagged": 4,
-   "malware_list": 0,
-   "archive_years": 3
   }
  ],
  "reset": "2026-10-26",
