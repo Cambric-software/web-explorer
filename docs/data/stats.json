@@ -1,25 +1,25 @@
 {
- "total": 738,
- "dead": 16,
- "flagged": 13,
- "runs": 154,
- "last_run": "2026-12-23T13:37:47Z",
- "found_last_run": 0,
+ "total": 737,
+ "dead": 18,
+ "flagged": 14,
+ "runs": 155,
+ "last_run": "2026-12-23T17:16:21Z",
+ "found_last_run": 2,
  "beta": false,
  "categories": {
   "Games": 34,
   "Creative": 8,
   "Tools": 33,
-  "Art": 27,
+  "Art": 26,
   "Retro": 21,
   "Curiosities": 11,
   "Technology": 13,
-  "Communities": 49,
+  "Communities": 50,
   "Developer": 105,
-  "Education": 369,
+  "Education": 366,
   "Random": 9,
-  "Personal": 10,
-  "Science": 20,
+  "Personal": 11,
+  "Science": 21,
   "Business": 17,
   "News": 12
  },
@@ -794,9 +794,45 @@
    "date": "2026-12-23",
    "added": 0,
    "total": 738
+  },
+  {
+   "date": "2026-12-23",
+   "added": 2,
+   "total": 737
   }
  ],
  "runs_log": [
+  {
+   "started": "2026-12-23T17:16:21Z",
+   "rejected": {
+    "duplicate": 17,
+    "empty javascript shell": 17,
+    "lazy title": 13,
+    "unreachable": 19,
+    "unsure category": 37,
+    "too few words": 7,
+    "bot challenge": 2,
+    "weak description": 15,
+    "http 202": 2,
+    "cookie wall": 2,
+    "unsafe": 1,
+    "link farm": 1,
+    "login gate": 3,
+    "ai slop": 1,
+    "not html": 1
+   },
+   "duplicates_removed": 0,
+   "sources": {},
+   "candidates": 140,
+   "deep_links": 172,
+   "added": 2,
+   "rechecked": 200,
+   "stale_rechecked": 0,
+   "newly_dead": 2,
+   "flagged": 1,
+   "malware_list": 0,
+   "archive_years": 2
+  },
   {
    "started": "2026-12-23T13:37:47Z",
    "rejected": {
@@ -1667,35 +1703,6 @@
    "flagged": 1,
    "malware_list": 0,
    "archive_years": 7
-  },
-  {
-   "started": "2026-12-16T21:43:50Z",
-   "rejected": {
-    "duplicate": 10,
-    "bot challenge": 6,
-    "unreachable": 27,
-    "lazy title": 20,
-    "weak description": 11,
-    "empty javascript shell": 19,
-    "unsure category": 34,
-    "flipped": 1,
-    "unsafe": 2,
-    "too few words": 5,
-    "cookie wall": 1,
-    "login gate": 3,
-    "parked": 1
-   },
-   "duplicates_removed": 2,
-   "sources": {},
-   "candidates": 140,
-   "deep_links": 206,
-   "added": 0,
-   "rechecked": 200,
-   "stale_rechecked": 0,
-   "newly_dead": 1,
-   "flagged": 1,
-   "malware_list": 0,
-   "archive_years": 0
   }
  ],
  "reset": "2026-10-26",
