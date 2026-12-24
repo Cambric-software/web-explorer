@@ -1,4 +1,4 @@
-# Website Explorer
+# WeBsIte Explorer
 
 [![Discovery engine](https://github.com/Cambric-software/web-explorer/actions/workflows/discover.yml/badge.svg)](https://github.com/Cambric-software/web-explorer/actions/workflows/discover.yml)
 
