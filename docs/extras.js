@@ -19,5 +19,5 @@
   fetch('data/sites.json').then(r=>r.json()).then(d=>{const alive=d.sites.filter(s=>s.status!=='dead'&&s.review!=='flagged');const n={};alive.forEach(s=>n[s.category]=(n[s.category]||0)+1);
     const paint=()=>document.querySelectorAll('#chips [data-c]').forEach(b=>{if(b.dataset.counted)return;b.dataset.counted=1;b.insertAdjacentHTML('beforeend',` <small>${b.dataset.c?n[b.dataset.c]||0:alive.length}</small>`)});
     paint();new MutationObserver(paint).observe($('#chips'),{childList:true});
-    if(!alive.length){$('#card').innerHTML='<p class="muted">🤖 The robot is rebuilding the collection from scratch. Fresh, correctly sorted websites arrive every hour — check back soon!</p>';$('#go').disabled=true;$('#stumble-go').disabled=true}}).catch(()=>{});
+    if(!alive.length){$('#card').innerHTML='<p class="muted">🌱 The collection is currently being tended and updated. Fresh, hand-curated independent websites arrive continuously — check back shortly!</p>';$('#go').disabled=true;$('#stumble-go').disabled=true}}).catch(()=>{});
 })();

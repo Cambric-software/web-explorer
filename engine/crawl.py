@@ -22,6 +22,19 @@ from html.parser import HTMLParser
 from concurrent.futures import ThreadPoolExecutor
 
 DB = "docs/data/sites.json"; STATS = "docs/data/stats.json"
+def safe_save_json(path, data, min_entries=50, key="sites"):
+    """Atomically writes JSON to disk. Guarantees zero file corruption or accidental wipes."""
+    if min_entries and key:
+        items = data.get(key, []) if isinstance(data, dict) else data
+        if isinstance(items, (list, dict)) and len(items) < min_entries:
+            raise RuntimeError(f"Safety guard: {path} would shrink below safe threshold ({len(items)} < {min_entries})")
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=1, ensure_ascii=False)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(tmp, path)
+
 
 # Permanent domain blocklist loaded from docs/data/blocked.json
 BLOCKED_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs", "data", "blocked.json")
@@ -204,9 +217,13 @@ PLATFORM_ROOTS = {"wordpress.com","neocities.org","github.io","bearblog.dev","bl
 def allowed(u):
     h = host(u)
     if not h or h in PLATFORM_ROOTS: return False
-    if BLOCKED_DOMAINS and (h in BLOCKED_DOMAINS or key(u) in BLOCKED_DOMAINS or any(h.endswith("." + b) for b in BLOCKED_DOMAINS)): return False
+    if BLOCKED_DOMAINS and (
+        h in BLOCKED_DOMAINS or 
+        key(u) in BLOCKED_DOMAINS or 
+        any(h.endswith("." + b) for b in BLOCKED_DOMAINS if b not in PLATFORM_ROOTS)
+    ): return False
     if h.endswith(BAD_TLDS) or ".gov." in h or ".mil." in h: return False
-    if any(h == b or h.endswith("." + b) and b not in ("bearblog.dev",) for b in BIG): return False
+    if any(h == b or (h.endswith("." + b) and b not in PLATFORM_ROOTS) for b in BIG): return False
     if h in ("phys.org", "johndcook.com"): return False
     return True
 
@@ -218,16 +235,32 @@ def embeddable(headers):
     if m and not re.search(r"(^|\s)(\*|https:)(\s|$)", m.group(1).strip()): return False
     return True
 
+PRIVATE_IPS = ("127.", "10.", "172.16.", "172.17.", "172.18.", "172.19.", "172.20.", "172.21.", "172.22.", "172.23.", "172.24.", "172.25.", "172.26.", "172.27.", "172.28.", "172.29.", "172.30.", "172.31.", "192.168.", "169.254.", "0.0.0.0", "localhost")
+
+def is_safe_target(url):
+    try:
+        p = urllib.parse.urlparse(url)
+        if p.scheme not in ("http", "https"): return False
+        h = (p.hostname or "").lower()
+        if not h or any(h == ip or h.startswith(ip) for ip in PRIVATE_IPS) or h.endswith(".local") or h.endswith(".internal"):
+            return False
+        return True
+    except Exception:
+        return False
+
 def get(url, timeout=8, limit=600_000):
+    if not is_safe_target(url): return 400, url, "", "text/plain", 0.0, {}
     req = urllib.request.Request(url, headers=UA)
     t = time.time()
     with urllib.request.urlopen(req, timeout=timeout) as r:
+        final_url = r.geturl()
+        if not is_safe_target(final_url): return 400, final_url, "", "text/plain", 0.0, {}
         body = r.read(limit)
         ctype = r.headers.get("Content-Type", "")
         charset = (re.search(r"charset=([\w-]+)", ctype) or [None, "utf-8"])[1]
         try: text = body.decode(charset, "ignore")
         except LookupError: text = body.decode("utf-8", "ignore")
-        return r.status, r.geturl(), text, ctype, round(time.time() - t, 2), r.headers
+        return r.status, final_url, text, ctype, round(time.time() - t, 2), r.headers
 
 # ---------------------------------------------------------------- reading pages
 class Page(HTMLParser):
@@ -677,7 +710,7 @@ def deep_check_subpages(base_url, anchors):
     targets = list(dict.fromkeys(targets))[:3]
     for sub in targets:
         try:
-            status, final_sub, sub_body, _ = get(sub, timeout=5, limit=500_000)
+            status, final_sub, sub_body, *_ = get(sub, timeout=5, limit=500_000)
             if status < 400 and sub_body:
                 sub_p = Parser(sub_body)
                 sub_vis = " ".join(sub_p.words[:1500])
@@ -1097,7 +1130,7 @@ def main():
               candidates_checked=len(cand), categories=cats, bot_version=4)
     st["history"] = (st.get("history", []) + [{"date": TODAY, "added": added, "total": len(visible)}])[-240:]
     st["runs_log"] = ([log] + st.get("runs_log", []))[:30]
-    json.dump(db, open(DB, "w"), indent=1, ensure_ascii=False); json.dump(st, open(STATS, "w"), indent=1, ensure_ascii=False)
+    safe_save_json(DB, db, min_entries=50, key="sites"); safe_save_json(STATS, st, min_entries=0, key=None)
     print(json.dumps(log, indent=1))
 
 if __name__ == "__main__": main()
