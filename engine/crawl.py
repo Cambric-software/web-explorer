@@ -50,7 +50,7 @@ BIG = {"google.com","youtube.com","youtu.be","facebook.com","twitter.com","//x.c
        "nytimes.com","bbc.co.uk","bbc.com","theguardian.com","cnn.com","bloomberg.com","substack.com","imgur.com",
        "discord.gg","discord.com","t.me","whatsapp.com","pinterest.com","goo.gl","play.google.com","wiby.me","bearblog.dev",
        "web.archive.org","mastodon.social","bsky.app","threads.net","linktr.ee","patreon.com","ko-fi.com","buymeacoffee.com"}
-BAD_TLDS = (".zip", ".mov", ".xyz.ru", ".gov", ".mil")
+BAD_TLDS = (".zip", ".mov", ".xyz.ru", ".gov", ".mil", ".edu", ".ac.uk", ".edu.au")
 PARKED = ["domain for sale","buy this domain","this domain is for sale","domain is parked","parked free","parkingcrew",
           "sedoparking","account suspended","coming soon","under construction","website is under construction",
           "default web site page","welcome to nginx","apache2 ubuntu default page","it works!","index of /",
@@ -129,10 +129,18 @@ ADULT_RE = re.compile(r"(?<![a-z0-9])(18\+|r-18|r18|nsfw|mature (content|themes?
 PROFANITY_RE = re.compile(r"(?<![a-z])(ass|asses|asshole|f+u+c+k+\w*|fck|wtf|s+h+i+t+\w*|bullshit|b+i+t+c+h+\w*|dick|dicks|cock|cocks|"
                           r"pussy|cunt\w*|bastard\w*|hellhole|damn|bs|stfu|motherf\w*|whore\w*|slut\w*)(?![a-z])", re.I)
 
+CONTENT_SAFETY_RE = re.compile(
+    r"\b(lgbt|lgbtq|lgbtq\+|queer|gay|transgender|non-binary|pride\s*month|pride\s*flag|"
+    r"intersex|asexual|asexuality|folx|homosexual|dyke|fag|faggot|"
+    r"fuck\w*|shit\w*|bitch\w*|asshole\w*|cunt\w*|dick\w*|pussy\w*|whore\w*|slut\w*|"
+    r"porn\w*|xxx|erotic\w*|nsfw|escort\w*|viagra)\b",
+    re.I
+)
+
 def unsafe_text(*parts):
-    """Zero tolerance: adult / explicit / gambling words or profanity anywhere in the given text."""
+    """Zero tolerance: adult / explicit / gambling words, profanity, or restricted topics anywhere in the given text."""
     s = " ".join(x or "" for x in parts)
-    return bool(ADULT_RE.search(s) or PROFANITY_RE.search(s) or VULGARITY_AND_NSFW_RE.search(s))
+    return bool(ADULT_RE.search(s) or PROFANITY_RE.search(s) or VULGARITY_AND_NSFW_RE.search(s) or CONTENT_SAFETY_RE.search(s))
 
 
 UNSAFE = ["casino","betting","porn","xxx","escort","viagra","crypto giveaway","free bitcoin","loan approval","hack account"]
@@ -176,7 +184,7 @@ PLATFORM_ROOTS = {"wordpress.com","neocities.org","github.io","bearblog.dev","bl
 def allowed(u):
     h = host(u)
     if not h or h in PLATFORM_ROOTS: return False
-    if BLOCKED_DOMAINS and (h in BLOCKED_DOMAINS or key(u) in BLOCKED_DOMAINS): return False
+    if BLOCKED_DOMAINS and (h in BLOCKED_DOMAINS or key(u) in BLOCKED_DOMAINS or any(h.endswith("." + b) for b in BLOCKED_DOMAINS)): return False
     if h.endswith(BAD_TLDS) or ".gov." in h or ".mil." in h: return False
     if any(h == b or h.endswith("." + b) and b not in ("bearblog.dev",) for b in BIG): return False
     if h in ("phys.org", "johndcook.com"): return False
@@ -435,7 +443,16 @@ def junk_reason(p, html, title="", h=""):
     "staff-level engineer available for", "hire our agency", "our consulting practice"]  
     slop = ai_slop_reason(p, html, title, h)
     if slop: return slop
-    if any(w in vlow[:8000] for w in B2B_CONSULTING): return "corporate consulting"   
+    if any(w in vlow[:8000] for w in B2B_CONSULTING): return "corporate consulting"
+    BORING_OR_DEV_RESUME = [
+        "my resume", "my cv", "curriculum vitae", "senior software engineer", "full-stack engineer",
+        "frontend engineer", "backend engineer", "hire me", "hiring me", "looking for new opportunities",
+        "software engineering consulting", "essay writing service", "write my essay", "essayshark",
+        "undergraduate advising", "student affairs", "admissions office", "office of the registrar",
+        "financial aid and scholarships", "university health", "code coverage", "api reference",
+        "developer documentation", "code reference", "test framework", "h1b salary", "entry level jobs"
+    ]
+    if any(w in vlow[:10000] for w in BORING_OR_DEV_RESUME): return "boring dev resume / institutional / essay mill"   
     if any(w in ptitle or w in first for w in CHALLENGE) or re.search(r"cf-turnstile|challenge-platform|cf_chl_", low_html): return "bot challenge"
     if any(w in ptitle or w in vlow[:6000] or w in low_html[:20000] for w in PARKED): return "parked"
     if any(w in ptitle or w in vlow[:6000] for w in TEMPLATE) or any(heads.startswith(w) or (" " + w) in (" " + ptitle) for w in TEMPLATE_HEAD):
