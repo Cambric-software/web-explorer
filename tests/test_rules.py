@@ -227,6 +227,14 @@ class Sourcing(unittest.TestCase):
         c = crawl.source_hubs_for_run("2026-12-25", 300)
         self.assertEqual(a, b)
         self.assertNotEqual(a, c)
+    def test_source_health_fails_closed_when_registry_is_unavailable(self):
+        crawl.SOURCE_HEALTH.clear()
+        crawl.SOURCE_HEALTH.update({f"https://source-{i}.example": i < 19 for i in range(300)})
+        self.assertIsNotNone(crawl.source_health_reason())
+        crawl.SOURCE_HEALTH.clear()
+        crawl.SOURCE_HEALTH.update({f"https://source-{i}.example": i < 20 for i in range(300)})
+        self.assertIsNone(crawl.source_health_reason())
+        crawl.SOURCE_HEALTH.clear()
 
 class CatalogCuration(unittest.TestCase):
     def test_prune_removes_non_fun_blog_and_unsafe_entries(self):

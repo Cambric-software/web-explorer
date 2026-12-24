@@ -87,6 +87,7 @@ PARKED = ["domain for sale","buy this domain","this domain is for sale","domain 
 BLOCKED = ["just a moment","attention required","access denied","verify you are human","enable javascript and cookies",
            "403 forbidden","404 not found","page not found","site not found","error 404","bad gateway","forbidden"]
 MAX_NEW = 35           # newly accepted websites per run (fast growth, every one still passes the quality gates)
+MIN_SOURCE_SUCCESS = 20
 FUN_CATS = {"Games", "Art", "Retro", "Tools", "Creative", "Curiosities", "Technology", "Developer"}
 CATALOG_RECLASSIFY = {
     "National Communication Museum": "Art",
@@ -954,6 +955,13 @@ def source_hubs_for_run(run_date=TODAY, limit=300):
     rng = random.Random(seed)
     return rng.sample(DISCOVERY_HUBS, min(limit, len(DISCOVERY_HUBS)))
 
+def source_health_reason(min_success=MIN_SOURCE_SUCCESS):
+    """Fail closed when the rotating source registry is effectively unavailable."""
+    ok = sum(bool(value) for value in SOURCE_HEALTH.values())
+    if ok < min_success:
+        return f"source outage: only {ok}/{len(SOURCE_HEALTH)} source pages succeeded"
+    return None
+
 def sources(known):
     """Harvest candidate URLs across 100+ indie directories, webrings, and creative tech hubs."""
     found = {}
@@ -1230,6 +1238,9 @@ def main():
     for _, src in found.values(): log["sources"][src] = log["sources"].get(src, 0) + 1
     log["source_health"] = {"pages": len(SOURCE_HEALTH), "ok": sum(SOURCE_HEALTH.values()),
                             "failed": sum(not v for v in SOURCE_HEALTH.values())}
+    health_reason = source_health_reason()
+    if health_reason:
+        raise RuntimeError(health_reason)
     cand = list(found.values()); random.shuffle(cand)
 
     # Deep crawl: outbound links + blogroll/link pages of random known websites
