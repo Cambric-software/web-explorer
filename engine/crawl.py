@@ -132,7 +132,7 @@ PROFANITY_RE = re.compile(r"(?<![a-z])(ass|asses|asshole|f+u+c+k+\w*|fck|wtf|s+h
 CONTENT_SAFETY_RE = re.compile(
     r"\b(lgbt|lgbtq|lgbtq\+|queer|gay|transgender|non-binary|pride\s*month|pride\s*flag|"
     r"intersex|asexual|asexuality|folx|homosexual|dyke|fag|faggot|"
-    r"fuck\w*|shit\w*|bitch\w*|asshole\w*|cunt\w*|dick\w*|pussy\w*|whore\w*|slut\w*|"
+    r"fuck\w*|shit\w*|bitch\w*|asshole\w*|cunt\w*|dicks?\b|dickhead\w*|pussy\w*|whore\w*|slut\w*|"
     r"porn\w*|xxx|erotic\w*|nsfw|escort\w*|viagra)\b",
     re.I
 )
