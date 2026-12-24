@@ -1,5 +1,5 @@
 {
- "total": 94,
+ "total": 200,
  "dead": 0,
  "flagged": 0,
  "runs": 156,
@@ -7,12 +7,13 @@
  "found_last_run": 9,
  "beta": false,
  "categories": {
-  "Art": 17,
-  "Creative": 6,
-  "Curiosities": 11,
-  "Games": 25,
-  "Retro": 22,
-  "Tools": 13
+  "Art": 25,
+  "Creative": 12,
+  "Curiosities": 15,
+  "Developer": 2,
+  "Games": 52,
+  "Retro": 68,
+  "Tools": 26
  },
  "bot_version": 4,
  "history": [
@@ -794,7 +795,7 @@
   {
    "date": "2026-12-24",
    "added": 9,
-   "total": 94
+   "total": 200
   }
  ],
  "runs_log": [

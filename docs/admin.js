@@ -1,6 +1,6 @@
 // Control Room Pro: visual moderation queue for the website database with Brick, Block, & Bot Schedule controls.
 const REPO='Cambric-software/web-explorer',PATH='docs/data/sites.json',BLOCKED_PATH='docs/data/blocked.json',BOT_CFG_PATH='docs/data/bot-config.json',BRICK_PATH='docs/data/brick.json',$=s=>document.querySelector(s);
-const CATS=['Art','Business','Communities','Developer','Education','Games','News','Personal','Retro','Science','Technology','Tools','Random'];
+const CATS=['Art','Creative','Curiosities','Developer','Games','Retro','Technology','Tools'];
 const REVIEW={unreviewed:'Unreviewed',verified:'Verified safe',flagged:'Flagged'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const PASS_HASH='dccf9ce19cd40e7d364d73482805b53667d1e494d2078c3952bda34a5a84e7c4',VAULT='data/admin-key.json';
@@ -42,7 +42,7 @@ async function save(){
     try{
       const bricked=next.sites.filter(s=>s.brick===true).map(s=>({url:s.url,title:s.title,category:s.category,added:s.added}));
       const oldBrick=await gh(`/repos/${REPO}/contents/${BRICK_PATH}?ref=main`).catch(()=>null);
-      await gh(`/repos/${REPO}/contents/${BRICK_PATH}`,{method:'PUT',body:JSON.stringify({message:'Control room: sync brick immunity registry',content:enc(JSON.stringify({updated:new Date().toISOString().slice(0,10),total_bricked:bricked.length,sites:bricked},null,2)),branch:'main',...(oldBrick?{sha:oldBrick.sha}:{})})});
+      await gh(`/repos/${REPO}/contents/${BRICK_PATH}`,{method:'PUT',body:JSON.stringify({message:'Control room: sync brick immunity registry',content:enc(JSON.stringify({updated:new Date().toISOString().slice(0,10),total_bricked:bricked.length,urls:bricked.map(x=>x.url),sites:bricked},null,2)),branch:'main',...(oldBrick?{sha:oldBrick.sha}:{})})});
     }catch(err){console.warn('Could not sync brick.json:',err)}
 
     // If any domains were permanently blocked, update blocked.json
@@ -115,16 +115,20 @@ function change(s,fields,lock=true){Object.assign(s,fields);if(lock&&!('locked'i
   const a=added.find(x=>x.url===s.url);if(a)Object.assign(a,s)}
 
 function remove(s){
+  if(s.brick===true){msg('Brick websites cannot be deleted. Unbrick it first.');return false}
   db.sites=db.sites.filter(x=>x!==s);
   if(added.includes(s))added=added.filter(x=>x!==s);
   else deleted.add(s.url);
   delete edits[s.url];selected.delete(s.url);
+  return true
 }
 
 function block(s){
+  if(s.brick===true){msg('Brick websites cannot be blocked or deleted. Unbrick it first.');return false}
   const h=hostKey(s.url);
   if(h)pendingBlocks.add(h);
   remove(s);
+  return true
 }
 
 const rev=s=>s.review||'unreviewed';

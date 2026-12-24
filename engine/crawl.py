@@ -17,11 +17,14 @@ a real name, a real description and a confident category). At most MAX_NEW are a
 Websites edited by hand in the control room are "locked": the robot never changes their
 name, description, category, review flag or status.
 """
-import json, os, random, re, time, datetime, html as htmllib, urllib.request, urllib.parse
+import json, os, random, re, time, datetime, html as htmllib, urllib.request, urllib.parse, hashlib
+from difflib import SequenceMatcher
 from html.parser import HTMLParser
 from concurrent.futures import ThreadPoolExecutor
 
 DB = "docs/data/sites.json"; STATS = "docs/data/stats.json"
+FOUNDATION_PATH = "docs/data/manual-sites.json"
+BRICK_PATH = "docs/data/brick.json"
 def safe_save_json(path, data, min_entries=50, key="sites"):
     """Atomically writes JSON to disk. Guarantees zero file corruption or accidental wipes."""
     if min_entries and key:
@@ -53,6 +56,15 @@ try:
         BLOCKED_DOMAINS = set()
 except Exception:
     BLOCKED_DOMAINS = set()
+
+try:
+    _raw_brick = json.load(open(BRICK_PATH, "r", encoding="utf-8"))
+    if isinstance(_raw_brick, dict):
+        BRICKED_URLS = set(_raw_brick.get("urls", [])) | {x.get("url") for x in _raw_brick.get("sites", []) if isinstance(x, dict)}
+    else:
+        BRICKED_URLS = set()
+except Exception:
+    BRICKED_URLS = set()
 UA = {"User-Agent": "Mozilla/5.0 (compatible; WebsiteExplorerBot/3.0; +https://cambric-software.github.io/web-explorer/)",
       "Accept": "text/html,application/xhtml+xml", "Accept-Language": "en;q=0.9,*;q=0.5"}
 TODAY = datetime.date.today().isoformat()
@@ -159,6 +171,13 @@ ADULT_RE = re.compile(r"(?<![a-z0-9])(18\+|r-18|r18|nsfw|mature (content|themes?
 PROFANITY_RE = re.compile(r"(?<![a-z])(ass|asses|asshole|f+u+c+k+\w*|fck|wtf|s+h+i+t+\w*|bullshit|b+i+t+c+h+\w*|dick|dicks|cock|cocks|"
                           r"pussy|cunt\w*|bastard\w*|hellhole|damn|bs|stfu|motherf\w*|whore\w*|slut\w*)(?![a-z])", re.I)
 
+ALL_AGES_RE = re.compile(
+    r"(?<![a-z])(drug|drugs|cocaine|meth|marijuana|weed|alcohol|beer|wine|vodka|tobacco|smoking|vape|"
+    r"weapon|weapons|gun|guns|knife|knives|suicide|self[- ]harm|terror|terrorist|bomb|bombs|"
+    r"hate|racist|racism|nazi|antisemit\w*|murder|kill|killing|blood|gore|sexual|sex)(?![a-z])",
+    re.I
+)
+
 CONTENT_SAFETY_RE = re.compile(
     r"\b(fuck\w*|shit\w*|bitch\w*|asshole\w*|cunt\w*|dicks?\b|dickhead\w*|pussy\w*|whore\w*|slut\w*|"
     r"porn\w*|xxx|erotic\w*|nsfw|escort\w*|viagra)\b",
@@ -168,7 +187,8 @@ CONTENT_SAFETY_RE = re.compile(
 def unsafe_text(*parts):
     """Zero tolerance: adult / explicit / gambling words, profanity, or restricted topics anywhere in the given text."""
     s = " ".join(x or "" for x in parts)
-    return bool(ADULT_RE.search(s) or PROFANITY_RE.search(s) or VULGARITY_AND_NSFW_RE.search(s) or CONTENT_SAFETY_RE.search(s))
+    return bool(ADULT_RE.search(s) or PROFANITY_RE.search(s) or ALL_AGES_RE.search(s)
+                or VULGARITY_AND_NSFW_RE.search(s) or CONTENT_SAFETY_RE.search(s))
 
 def disallowed_fun_text(*parts):
     """Reject blog, education, and news-oriented pages from the fun-only catalog."""
@@ -247,6 +267,10 @@ def allowed(u):
     if any(h == b or (h.endswith("." + b) and b not in PLATFORM_ROOTS) for b in BIG): return False
     if h in ("phys.org", "johndcook.com"): return False
     return True
+
+def is_brick(s):
+    u = s.get("url", "") if isinstance(s, dict) else s
+    return bool(isinstance(s, dict) and s.get("brick")) or u in BRICKED_URLS or key(u) in BRICKED_URLS
 
 def embeddable(headers):
     """Can the website be shown inside our Stumble Bar frame?"""
@@ -446,6 +470,39 @@ def bad_name(t):
                           r"^the (web ?site|website|home ?page) of\b|^web ?site of\b|"
                           r"^my (web ?site|website)\b|^home of\b|^page of\b",
                           low))
+
+def context_words(text):
+    words = re.findall(r"[^\W\d_]{4,}", clean(text).lower(), re.UNICODE)
+    stop = {"about","after","again","also","another","because","before","being","between","every","from","have",
+            "into","more","most","other","their","there","these","they","this","through","under","where","which",
+            "while","with","your","website","online","browser","digital","page","home","visit","click","learn"}
+    return {w for w in words if w not in stop}
+
+def title_context_reason(p, title, h):
+    """A name must be supported by the page title, social title, or visible heading."""
+    if not title:
+        return "missing name"
+    candidates = [p.title, p.meta.get("og:title", ""), p.meta.get("twitter:title", ""),
+                  p.meta.get("og:site_name", "")] + p.heads[:3]
+    target = re.sub(r"[^a-z0-9]+", "", title.lower())
+    if not target:
+        return "name out of context"
+    for candidate in candidates:
+        raw = re.sub(r"[^a-z0-9]+", "", clean(candidate).lower())
+        if raw and (target == raw or target in raw or raw in target):
+            return ""
+    return "name out of context"
+
+def description_context_reason(p, title, desc):
+    """A description must share meaningful context with the name or visible page text."""
+    if not desc:
+        return "missing description"
+    desc_words = context_words(desc)
+    context = context_words(" ".join([title] + p.heads[:3] + p.words[:1000]))
+    overlap = desc_words & context
+    if len(desc_words) >= 4 and not overlap:
+        return "description out of context"
+    return ""
 
 def good_description(d):
     """At least MIN_DESC characters of real, capitalised sentences with a natural mix of vowels."""
@@ -823,11 +880,13 @@ def verify(url, strict=True):
         why = junk_reason(p, html, title, h)
         if why: return None, why
         if lazy_title(page_title(p, h), h): return None, "lazy title"
+        if title_context_reason(p, title, h): return None, "name out of context"
     elif len(p.words) < 40: return None, "too little content"
     desc = best_description(p, title)
     play = strict and playful(p, html, title, h)
     if strict and not (good_description(desc) or (play and play_description(desc))): return None, "weak description"
     if unsafe_text(desc): return None, "unsafe"
+    if strict and description_context_reason(p, title, desc): return None, "description out of context"
     if deep_check_subpages(final, p.anchors): return None, "unsafe subpage"
     body = " ".join(p.heads + p.paras)
     if strict:
@@ -867,6 +926,13 @@ DISCOVERY_TAGS = [
     "sandbox","shader","ascii","8-bit","doodle","poetry","collage","visualizer","sound","radio","space","map",
     "weather","globe","clock","typing","maze","platformer","rpg","card","board","simulation","creative coding",
     "generative","experiments","mini game","browser game","sound toy","digital art","web toy","pixel art","indie game",
+    "strategy","board games","card games","word games","logic","memory","rhythm","music maker","beat maker","synthesizer",
+    "color","palette","font","typeface","typography","3d art","vr","virtual reality","motion","motion graphics",
+    "stop motion","comic","manga","illustration","photo","camera","film","video","virtual museum","virtual gallery",
+    "telescope","astronomy","planet","stars","constellation","weather map","wind map","ocean","earth","geography",
+    "calendar","timer","counter","randomizer","name generator","pattern","fractal","mandala","particle",
+    "fluid","gravity","physics lab","light","optics","keyboard","code art","terminal","command line",
+    "juego","jeu","spiel","jogo","gioco","игра","游戏","ゲーム","게임","لعبة","موسيقى","فن","لعب",
 ]
 DISCOVERY_HUBS = (
     [(f"https://neocities.org/browse?tag={urllib.parse.quote_plus(t)}&sort_by=random", f"neocities {t}") for t in DISCOVERY_TAGS]
@@ -874,11 +940,24 @@ DISCOVERY_HUBS = (
     + [(f"https://itch.io/games/free/platform-web?genre={urllib.parse.quote_plus(t)}", f"itch {t}") for t in DISCOVERY_TAGS]
     + [(f"https://codepen.io/search/pens?q={urllib.parse.quote_plus(t)}", f"codepen {t}") for t in DISCOVERY_TAGS]
     + [(f"https://openprocessing.org/browse/?q={urllib.parse.quote_plus(t)}", f"openprocessing {t}") for t in DISCOVERY_TAGS]
+    + [(f"https://www.kongregate.com/search?q={urllib.parse.quote_plus(t)}", f"kongregate {t}") for t in DISCOVERY_TAGS]
+    + [(f"https://www.crazygames.com/search?query={urllib.parse.quote_plus(t)}", f"crazygames {t}") for t in DISCOVERY_TAGS]
+    + [(f"https://www.y8.com/search?q={urllib.parse.quote_plus(t)}", f"y8 {t}") for t in DISCOVERY_TAGS]
+    + [(f"https://www.poki.com/en/search?q={urllib.parse.quote_plus(t)}", f"poki {t}") for t in DISCOVERY_TAGS]
+    + [(f"https://www.addictinggames.com/search?q={urllib.parse.quote_plus(t)}", f"addicting games {t}") for t in DISCOVERY_TAGS]
 )
+SOURCE_HEALTH = {}
+
+def source_hubs_for_run(run_date=TODAY, limit=300):
+    """Rotate a broad source registry so every run explores a fresh but repeatable slice."""
+    seed = int(hashlib.sha256(run_date.encode()).hexdigest()[:12], 16)
+    rng = random.Random(seed)
+    return rng.sample(DISCOVERY_HUBS, min(limit, len(DISCOVERY_HUBS)))
 
 def sources(known):
     """Harvest candidate URLs across 100+ indie directories, webrings, and creative tech hubs."""
     found = {}
+    SOURCE_HEALTH.clear()
     url_pat = re.compile(r"https?://[a-z0-9.-]+\.[a-z]{2,}(?:/[^\s\"'<>)]*)?", re.I)
 
     def add(u, src):
@@ -943,11 +1022,13 @@ def sources(known):
         url, src = item
         try:
             body = get(url, timeout=6, limit=2_000_000)[2]
+            SOURCE_HEALTH[url] = bool(body)
             return src, url_pat.findall(body)[:150]
         except Exception:
+            SOURCE_HEALTH[url] = False
             return src, []
     with ThreadPoolExecutor(16) as ex:
-        for src, urls in ex.map(fetch_hub, DISCOVERY_HUBS):
+        for src, urls in ex.map(fetch_hub, source_hubs_for_run()):
             for u in urls: add(u, src)
 
     # 5. Wiby Small-Web Random Jumps
@@ -1012,8 +1093,20 @@ def first_archive_year(url):
 # ---------------------------------------------------------------- database rules
 def better(s, o):
     """Which of two copies of the same website to keep: hand-edited, then alive, then oldest."""
-    rank = lambda x: (bool(x.get("locked")), x.get("status") != "dead", x.get("review") == "verified", -int((x.get("added") or "9999").replace("-", "") or 0))
+    rank = lambda x: (is_brick(x), bool(x.get("locked")), x.get("status") != "dead", x.get("review") == "verified", -int((x.get("added") or "9999").replace("-", "") or 0))
     return rank(s) > rank(o)
+
+def normalized_text(text):
+    return re.sub(r"[^a-z0-9]+", " ", clean(text).lower()).strip()
+
+def same_site(a, b):
+    ta, tb = normalized_text(a.get("title", "")), normalized_text(b.get("title", ""))
+    da, db = normalized_text(a.get("description", "")), normalized_text(b.get("description", ""))
+    if ta and ta == tb and da and db:
+        return SequenceMatcher(None, da, db).ratio() >= 0.72
+    if da and da == db and ta and tb:
+        return SequenceMatcher(None, ta, tb).ratio() >= 0.72
+    return False
 
 def dedupe(sites):
     """Keep one entry per domain (strict normalization) and per identical name + description."""
@@ -1026,7 +1119,16 @@ def dedupe(sites):
         fp = s.get("fingerprint") or fingerprint(s.get("title", ""), s.get("description", ""))
         k = fp or key(s["url"]); o = out.get(k)
         if not o or better(s, o): out[k] = s
-    return list(out.values())
+    values = list(out.values())
+    unique = []
+    for s in values:
+        match = next((x for x in unique if same_site(s, x)), None)
+        if match:
+            if better(s, match):
+                unique.remove(match); unique.append(s)
+        else:
+            unique.append(s)
+    return unique
 
 def catalog_prune(sites):
     """Remove old catalog entries that are dead, unsafe, disallowed, or not fun-focused."""
@@ -1036,7 +1138,8 @@ def catalog_prune(sites):
         h = host(u)
         cat = CATALOG_RECLASSIFY.get(s.get("title", ""), s.get("category"))
         text = " ".join([s.get("title", ""), s.get("description", "")])
-        if cat not in FUN_CATS or s.get("status") in ("dead", "warn") or s.get("review") == "flagged":
+        brick = is_brick(s)
+        if cat not in FUN_CATS or (not brick and (s.get("status") in ("dead", "warn") or s.get("review") == "flagged")):
             continue
         if not allowed(u) or (h in BLOCKED_DOMAINS or key(u) in BLOCKED_DOMAINS):
             continue
@@ -1053,7 +1156,7 @@ def apply(site, r):
     site["safety_checked"] = TODAY
     if "tech" in r: site["tech"] = r["tech"]
     if "vector" in r: site["vector"] = r["vector"]
-    if not site.get("locked"):
+    if not site.get("locked") and not is_brick(site):
         for f in ("title", "description", "category", "confidence", "tags", "fingerprint"): site[f] = r[f]
         if "vibes" in r:
             v = [x for x in r["vibes"] if x != "retro"]
@@ -1065,6 +1168,34 @@ def days_since(d):
     except Exception: return 9999
 
 def count(log, why): log["rejected"][why] = log["rejected"].get(why, 0) + 1
+
+def merge_foundation(sites):
+    try:
+        foundation = json.load(open(FOUNDATION_PATH, "r", encoding="utf-8"))
+        entries = foundation.get("sites", []) if isinstance(foundation, dict) else foundation
+    except Exception:
+        return sites
+    by_key = {key(s["url"]): s for s in sites}
+    for s in entries:
+        if not isinstance(s, dict) or not s.get("url"):
+            continue
+        k = key(s["url"])
+        if k in by_key:
+            existing = by_key[k]
+            existing["brick"] = True
+            existing["locked"] = True
+            continue
+        entry = dict(s)
+        entry["brick"] = True
+        entry["locked"] = True
+        entry["review"] = "verified"
+        entry["status"] = "ok"
+        entry["confidence"] = 1
+        entry["fails"] = 0
+        entry["source"] = "manual foundation"
+        sites.append(entry)
+        by_key[k] = entry
+    return sites
 
 def main():
     try:
@@ -1088,7 +1219,8 @@ def main():
         print("[BOT CONFIG WARNING]", e)
     db = json.load(open(DB)); st = json.load(open(STATS))
     log = {"started": datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), "rejected": {}}
-    before = len(db["sites"]); sites = catalog_prune(db["sites"]); log["catalog_pruned"] = before - len(sites)
+    before = len(db["sites"]); sites = merge_foundation(db["sites"]); log["foundation_restored"] = len(sites) - before
+    before = len(sites); sites = catalog_prune(sites); log["catalog_pruned"] = before - len(sites)
     before_dedupe = len(sites); sites = dedupe(sites); log["duplicates_removed"] = before_dedupe - len(sites)
     known = {key(s["url"]) for s in sites} | {a for s in sites for a in s.get("aliases", [])}
     fps = {s.get("fingerprint") for s in sites if s.get("fingerprint")}
@@ -1096,6 +1228,8 @@ def main():
     limit = 180 if beta else 140
     found = sources(known); log["sources"] = {}
     for _, src in found.values(): log["sources"][src] = log["sources"].get(src, 0) + 1
+    log["source_health"] = {"pages": len(SOURCE_HEALTH), "ok": sum(SOURCE_HEALTH.values()),
+                            "failed": sum(not v for v in SOURCE_HEALTH.values())}
     cand = list(found.values()); random.shuffle(cand)
 
     # Deep crawl: outbound links + blogroll/link pages of random known websites

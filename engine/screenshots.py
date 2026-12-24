@@ -7,12 +7,16 @@ Tiers:
 5. Local synthetic retro card generator (zero-missing guarantee)
 """
 
-import concurrent.futures, hashlib, json, time, urllib.parse, urllib.request, re, sys
+import concurrent.futures, hashlib, io, json, re, shutil, subprocess, time, urllib.parse, urllib.request
+from PIL import Image, ImageDraw, ImageFont, ImageStat
 from pathlib import Path
 
 DIR = Path("docs/screenshots")
 MAX_NEW = 150
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 WebExplorer/4.0"
+BLOCKED_SCREEN_TEXT = ("cloudflare", "just a moment", "verify you are human", "access denied", "403 forbidden",
+                       "forbidden", "blocked", "captcha", "enable javascript", "page not found", "404 not found",
+                       "sign in", "log in", "login", "please login", "cookie consent", "accept cookies")
 
 def name(url):
     return hashlib.sha256(url.encode()).hexdigest()[:20] + ".jpg"
@@ -20,13 +24,57 @@ def name(url):
 def is_valid_image(data: bytes) -> bool:
     if not data or len(data) < 3500:
         return False
-    if data.startswith(b"\xff\xd8"):  # JPEG
+    if data.startswith(b"\xff\xd8"):
         return True
-    if data.startswith(b"\x89PNG\r\n\x1a\n"):  # PNG
+    if data.startswith(b"\x89PNG\r\n\x1a\n"):
         return True
-    if data[:4] == b"RIFF" and data[8:12] == b"WEBP":  # WebP
+    if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
         return True
     return False
+
+def screenshot_text(data: bytes) -> str:
+    if not shutil.which("tesseract"):
+        return ""
+    try:
+        proc = subprocess.run(["tesseract", "stdin", "stdout", "--psm", "6"],
+                              input=data, capture_output=True, timeout=12)
+        return proc.stdout.decode("utf-8", errors="ignore") if proc.returncode == 0 else ""
+    except Exception:
+        return ""
+
+def screenshot_reason(data: bytes, site: dict) -> str:
+    try:
+        image = Image.open(io.BytesIO(data))
+        image.load()
+        if image.width < 640 or image.height < 360:
+            return "too small"
+        rgb = image.convert("RGB")
+        variance = sum(ImageStat.Stat(rgb).var) / 3
+        if variance < 2:
+            return "low visual variance"
+        colors = rgb.resize((160, 100)).getcolors(maxcolors=160 * 100)
+        if colors is None or len(colors) < 50:
+            return "low visual detail"
+    except Exception:
+        return "invalid image"
+    text = screenshot_text(data).lower()
+    if any(marker in text for marker in BLOCKED_SCREEN_TEXT):
+        return "blocked or login screen"
+    if len(text) >= 30:
+        title = re.sub(r"[^a-z0-9]+", " ", (site.get("title") or "").lower())
+        domain = re.sub(r"[^a-z0-9]+", " ", urllib.parse.urlparse(site.get("url", "")).hostname or "")
+        desc = re.sub(r"[^a-z0-9]+", " ", (site.get("description") or "").lower())
+        context = set((title + " " + domain + " " + desc).split())
+        words = set(re.findall(r"[a-z0-9]{4,}", text))
+        if context and not (context & words):
+            return "unrelated screenshot"
+    return ""
+
+def file_screenshot_reason(path: Path, site: dict) -> str:
+    try:
+        return screenshot_reason(path.read_bytes(), site)
+    except Exception:
+        return "unreadable"
 
 def fetch_mshots(url: str):
     mshots_url = "https://s.wordpress.com/mshots/v1/" + urllib.parse.quote(url, safe="") + "?w=720"
@@ -91,48 +139,61 @@ def synthesize_local_fallback(site: dict, dest: Path):
     title = (site.get("title") or domain)[:32]
     cat = (site.get("category") or "indie").upper()
     vibes = " · ".join((site.get("vibes") or [])[:2]).upper() or "AUTHENTIC WEB ARTIFACT"
-    
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#140f24"/>
-      <stop offset="100%" stop-color="#07040a"/>
-    </linearGradient>
-    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
-    </pattern>
-  </defs>
-  <rect width="800" height="500" fill="url(#bg)"/>
-  <rect width="800" height="500" fill="url(#g)"/>
-  <rect x="24" y="24" width="752" height="452" rx="10" fill="none" stroke="rgba(168,85,247,0.35)" stroke-width="1.5"/>
-  <circle cx="50" cy="46" r="6" fill="#ef4444"/>
-  <circle cx="70" cy="46" r="6" fill="#f59e0b"/>
-  <circle cx="90" cy="46" r="6" fill="#10b981"/>
-  <text x="115" y="51" fill="rgba(255,255,255,0.7)" font-family="monospace" font-size="13" font-weight="bold">⚡ {domain}</text>
-  <text x="400" y="210" text-anchor="middle" fill="#a855f7" font-family="sans-serif" font-size="14" font-weight="bold" letter-spacing="3">[{cat}]</text>
-  <text x="400" y="260" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="30" font-weight="bold">{title}</text>
-  <text x="400" y="300" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="sans-serif" font-size="14">{vibes}</text>
-  <text x="400" y="440" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-family="monospace" font-size="11">WEB EXPLORER ARCHIVE ARTIFACT █</text>
-</svg>"""
-    dest.write_text(svg, encoding="utf-8")
+
+    image = Image.new("RGB", (800, 500), "#07040a")
+    pixels = image.load()
+    for y in range(500):
+        for x in range(800):
+            ratio = (x + y) / 1299
+            pixels[x, y] = (
+                int(20 + 12 * ratio),
+                int(15 + 5 * ratio),
+                int(36 + 18 * ratio),
+            )
+    draw = ImageDraw.Draw(image)
+    for x in range(0, 800, 40):
+        draw.line((x, 0, x, 499), fill=(45, 40, 50))
+    for y in range(0, 500, 40):
+        draw.line((0, y, 799, y), fill=(45, 40, 50))
+    draw.rectangle((24, 24, 775, 475), outline=(168, 85, 247), width=2)
+    draw.ellipse((44, 40, 56, 52), fill=(239, 68, 68))
+    draw.ellipse((64, 40, 76, 52), fill=(245, 158, 11))
+    draw.ellipse((84, 40, 96, 52), fill=(16, 185, 129))
+
+    font = ImageFont.load_default()
+    draw.text((115, 40), domain, fill=(220, 220, 220), font=font)
+    draw.text((400, 205), f"[{cat}]", fill=(168, 85, 247), anchor="mt", font=font)
+    draw.text((400, 250), title, fill=(255, 255, 255), anchor="mt", font=font)
+    draw.text((400, 295), vibes, fill=(180, 180, 180), anchor="mt", font=font)
+    draw.text((400, 435), "WEB EXPLORER ARCHIVE ARTIFACT", fill=(130, 130, 130), anchor="mt", font=font)
+    image.save(dest, format="JPEG", quality=90)
 
 def capture(site: dict):
     dest = DIR / name(site["url"])
-    if dest.exists() and dest.stat().st_size > 3500:
-        return "cached"
+    if dest.exists():
+        try:
+            data = dest.read_bytes()
+            if not screenshot_reason(data, site):
+                return "cached"
+            dest.unlink()
+        except Exception:
+            try:
+                dest.unlink()
+            except Exception:
+                pass
 
     data = fetch_mshots(site["url"])
-    if data:
+    if data and not screenshot_reason(data, site):
         dest.write_bytes(data)
         return "mshots"
 
     data = fetch_backup_proxy(site["url"])
-    if data:
+    if data and not screenshot_reason(data, site):
         dest.write_bytes(data)
         return "proxy"
 
     data = fetch_og_image(site["url"])
-    if data:
+    if data and not screenshot_reason(data, site):
         dest.write_bytes(data)
         return "og_image"
 
@@ -152,7 +213,9 @@ def main():
             except Exception:
                 pass
 
-    todo = [s for s in sites if s.get("status") != "dead" and s.get("review") != "flagged" and not (DIR / name(s["url"])).exists()][:MAX_NEW]
+    todo = [s for s in sites if s.get("status") != "dead" and s.get("review") != "flagged"
+            and (not (DIR / name(s["url"])).exists()
+                 or file_screenshot_reason(DIR / name(s["url"]), s))][:MAX_NEW]
     
     results = {"cached": 0, "mshots": 0, "proxy": 0, "og_image": 0, "synthesized": 0}
     with concurrent.futures.ThreadPoolExecutor(6) as pool:

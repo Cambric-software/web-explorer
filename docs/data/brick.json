@@ -1,106 +1,1408 @@
 {
-  "updated": "2026-11-08",
-  "total_bricked": 100,
-  "urls": [
-    "https://neal.fun",
-    "https://sandspiel.club",
-    "https://slowroads.io",
-    "https://adarkroom.doublespeakgames.com",
-    "https://gridland.doublespeakgames.com",
-    "https://orteil.dashnet.org/cookieclicker",
-    "https://decisionproblem.com/paperclips",
-    "https://linerider.com",
-    "https://oskarstalberg.com/Townscaper",
-    "https://pointerpointer.com",
-    "https://quickdraw.withgoogle.com",
-    "https://littlealchemy2.com",
-    "https://ncase.me/wbwwb",
-    "https://ncase.me/trust",
-    "https://madebyevan.com/webgl-water",
-    "https://koalastothemax.com",
-    "https://dan-ball.jp/en/javagame/dust",
-    "https://geo-fs.com",
-    "https://jstris.jezevec10.com",
-    "https://alt.org/nethack",
-    "https://habitica.com",
-    "https://bongocat.com",
-    "https://catbounce.com",
-    "https://pumpkin.dance",
-    "https://eieio.games",
-    "https://ransei.neocities.org",
-    "https://stopeatingbugs.neocities.org",
-    "https://mek.gallery",
-    "https://radio.garden",
-    "https://poolsuite.net",
-    "https://musiclab.chromeexperiments.com",
-    "https://patatap.com",
-    "https://typatone.com",
-    "https://beepbox.co",
-    "https://onlinesequencer.net",
-    "https://plaza.one",
-    "https://mynoise.net",
-    "https://radiooooo.com",
-    "https://everynoise.com",
-    "https://asoftmurmur.com",
-    "https://weavesilk.com",
-    "https://bomomo.com",
-    "https://shadertoy.com",
-    "https://dwitter.net",
-    "https://thisissand.com",
-    "https://zoomquilt.org",
-    "https://16colo.rs",
-    "https://asciiart.eu",
-    "https://stellarium-web.org",
-    "https://inconvergent.net",
-    "https://cameronsworld.net",
-    "https://melonking.net",
-    "https://fauux.neocities.org",
-    "https://britains-disk.pages.dev",
-    "https://windows93.net",
-    "https://windows96.net",
-    "https://pcjs.org",
-    "https://oldweb.today",
-    "https://webdesignmuseum.org",
-    "https://textfiles.com",
-    "https://spacejam.com/1996",
-    "https://fogcam.org",
-    "https://milliondollarhomepage.com",
-    "https://virtuallyfun.com",
-    "https://textures.neocities.org",
-    "https://kuroi.neocities.org",
-    "https://magicwords.neocities.org",
-    "https://koroblin.neocities.org",
-    "https://classiccountrylegendsradio.neocities.org",
-    "https://gchq.github.io/CyberChef",
-    "https://photopea.com",
-    "https://excalidraw.com",
-    "https://asciiflow.com",
-    "https://monkeytype.com",
-    "https://typelit.io",
-    "https://sadgrl.online",
-    "https://kayserifserif.place",
-    "https://scripted.neocities.org",
-    "https://dizzt3942.neocities.org",
-    "https://spencer.place",
-    "https://jcw87.github.io",
-    "https://ciechanow.ski",
-    "https://earth.nullschool.net",
-    "https://ventusky.com",
-    "https://lightningmaps.org",
-    "https://dinosaurpictures.org/ancient-earth",
-    "https://window-swap.com",
-    "https://savethesounds.info",
-    "https://libraryofbabel.info",
-    "https://noclip.website",
-    "https://htwins.net/scale2",
-    "https://neal.fun/deep-sea",
-    "https://wiby.me",
-    "https://marginalia-search.com",
-    "https://curlie.org",
-    "https://ourspacevibes.com",
-    "https://tilde.green",
-    "https://antiqueradios.org",
-    "https://jvns.ca",
-    "https://danluu.com"
-  ]
+ "updated": "2026-12-24",
+ "total_bricked": 200,
+ "urls": [
+  "https://dinosaurpictures.org/ancient-earth",
+  "https://arbiturvy.neocities.org",
+  "https://radiooidar.neocities.org",
+  "https://jono.fyi",
+  "https://alserkal.online",
+  "https://bomomo.com",
+  "https://britains-disk.pages.dev",
+  "https://freddiemeter.withyoutube.com",
+  "https://abcdinamo.com",
+  "https://dwitter.net",
+  "https://experiments.withgoogle.com",
+  "https://realfavicongenerator.net",
+  "https://inconvergent.net",
+  "https://kergthefrog.neocities.org",
+  "https://melonking.net",
+  "https://ncm.org.au",
+  "https://vexy.art",
+  "https://lain.studioqs45.com",
+  "https://sdlatinofilm.com",
+  "https://weavesilk.com",
+  "https://thisissand.com",
+  "https://wakeci.dev",
+  "https://wimate.org",
+  "https://madebyevan.com/webgl-water",
+  "https://zoomquilt.org",
+  "https://audiotool.com",
+  "https://everynoise.com",
+  "https://fatberrydsp.neocities.org",
+  "https://generativeart.io",
+  "https://genuary.art",
+  "https://plaza.one",
+  "https://p5js.org",
+  "https://patatap.com",
+  "https://radio.garden",
+  "https://radiooooo.com",
+  "https://thebookofshaders.com",
+  "https://typatone.com",
+  "https://earth.nullschool.net",
+  "https://koroblin.neocities.org",
+  "https://joshworth.com/dev/pixelspace/pixelspace_solarsystem.html",
+  "https://libraryofbabel.info",
+  "https://lightningmaps.org",
+  "https://mapcrunch.com",
+  "https://mingei.org",
+  "https://savethesounds.info",
+  "https://noclip.website",
+  "https://openstreetmap.org",
+  "https://solarsystemscope.com",
+  "https://stellarium-web.org",
+  "https://htwins.net/scale2",
+  "https://ventusky.com",
+  "https://window-swap.com",
+  "https://cdn.usefathom.com",
+  "https://futhark-lang.org",
+  "https://0hh1.com",
+  "https://0hn0.com",
+  "https://7k7k.com",
+  "https://adarkroom.doublespeakgames.com",
+  "https://bongocat.com",
+  "https://blox-hills.neocities.org",
+  "https://catbounce.com",
+  "https://musiclab.chromeexperiments.com",
+  "https://orteil.dashnet.org/cookieclicker",
+  "https://coolmathgames.com",
+  "https://crazygames.com",
+  "https://stopeatingbugs.neocities.org",
+  "https://about.dos-age.com",
+  "https://empanadagame.neocities.org",
+  "https://img.y8.com",
+  "https://passandplaygames.neocities.org",
+  "https://geo-fs.com",
+  "https://habitica.com",
+  "https://hexgl.bkcore.com",
+  "https://jcw87.github.io",
+  "https://jeux.fr",
+  "https://jigsawplanet.com",
+  "https://jstris.jezevec10.com",
+  "https://juegos.com",
+  "https://koalastothemax.com",
+  "https://lagged.com",
+  "https://lichess.org",
+  "https://linerider.com",
+  "https://littlealchemy2.com",
+  "https://eieio.games",
+  "https://dreamheartnarin.neocities.org",
+  "https://minesweeper.online",
+  "https://neal.fun",
+  "https://alt.org/nethack",
+  "https://playpainttheplanet.com",
+  "https://pointerpointer.com",
+  "https://dan-ball.jp/en/javagame/dust",
+  "https://pumpkin.dance",
+  "https://ransei.neocities.org",
+  "https://sandspiel.club",
+  "https://playslice.neocities.org",
+  "https://slitherlink.neocities.org",
+  "https://slowroads.io",
+  "https://squaredle.app",
+  "https://sudoku.com",
+  "https://tetris.com",
+  "https://oskarstalberg.com/Townscaper",
+  "https://triviaplaza.com",
+  "https://decisionproblem.com/paperclips",
+  "https://y8.com",
+  "https://boardgames.run",
+  "https://yerc0nlinelabs.neocities.org",
+  "https://90sarchive.com",
+  "https://baroquelogic.neocities.org",
+  "https://alextchi.neocities.org",
+  "https://asciiart.eu",
+  "https://kittengame.neocities.org",
+  "https://backstreet.neocities.org",
+  "https://bearalphastatus.neocities.org",
+  "https://readbeyondthestars.neocities.org",
+  "https://janedoe1003.neocities.org",
+  "https://canaanbrown.neocities.org",
+  "https://classicreload.com",
+  "https://conecards.neocities.org",
+  "https://classiccountrylegendsradio.neocities.org",
+  "https://dizzt3942.neocities.org",
+  "https://dosbox.com",
+  "https://scavhunt.neocities.org",
+  "https://soundmastersinc.neocities.org",
+  "https://emulatorjs.org",
+  "https://fauux.neocities.org",
+  "https://g4b3.neocities.org",
+  "https://danyel8gamer.neocities.org",
+  "https://heroquestelf.neocities.org",
+  "https://hanover.neocities.org",
+  "https://hihijihi.neocities.org",
+  "https://luvlover.neocities.org",
+  "https://katanddogwaffles.neocities.org",
+  "https://sokuants.neocities.org",
+  "https://kuroi.neocities.org",
+  "https://lidlifyer.neocities.org",
+  "https://2044.neocities.org",
+  "https://bevweb.neocities.org",
+  "https://malcriada.neocities.org",
+  "https://terranox.neocities.org",
+  "https://eatabigsalad.neocities.org",
+  "https://afortuna13.neocities.org",
+  "https://not-rosey.neocities.org",
+  "https://myabandonware.com",
+  "https://tairin.neocities.org",
+  "https://oldweb.today",
+  "https://di-pastena-lab07.neocities.org",
+  "https://pancontinental.neocities.org",
+  "https://pcjs.org",
+  "https://einsteinphysics.neocities.org",
+  "https://xpiskvorky.neocities.org",
+  "https://redspringslifesim.neocities.org",
+  "https://therwx.neocities.org",
+  "https://willascool.neocities.org",
+  "https://magicwords.neocities.org",
+  "https://scripted.neocities.org",
+  "https://the-dolope.neocities.org",
+  "https://16colo.rs",
+  "https://spacejam.com/1996",
+  "https://textures.neocities.org",
+  "https://apocalypsegame.neocities.org",
+  "https://boxofwhat.neocities.org",
+  "https://thoughtexperiment.neocities.org",
+  "https://coswitte.neocities.org",
+  "https://vimm.net",
+  "https://virtuallyfun.com",
+  "https://rivasperezmx6aing.neocities.org",
+  "https://saturn95.neocities.org",
+  "https://webdesignmuseum.org",
+  "https://windows93.net",
+  "https://windows96.net",
+  "https://xpnethub.neocities.org",
+  "https://ratkingrules.neocities.org",
+  "https://hiperlink.neocities.org",
+  "https://codexgruitcurtensis.neocities.org",
+  "https://jdan.github.io/98.css",
+  "https://asoftmurmur.com",
+  "https://aggie.io",
+  "https://asciiflow.com",
+  "https://base64.guru",
+  "https://beepbox.co",
+  "https://coolors.co",
+  "https://cssgradient.io",
+  "https://drawdb.app",
+  "https://excalidraw.com",
+  "https://remix-tools.com",
+  "https://geogebra.org",
+  "https://bellard.org/jslinux",
+  "https://jsoncrack.com",
+  "https://monkeytype.com",
+  "https://morsecode.world",
+  "https://mynoise.net",
+  "https://photopea.com",
+  "https://piskelapp.com",
+  "https://celebrate.rss.io",
+  "https://qrcode-monkey.com",
+  "https://sadgrl.online",
+  "https://sketch.io",
+  "https://jakearchibald.github.io/svgomg",
+  "https://typelit.io",
+  "https://wiby.me"
+ ],
+ "sites": [
+  {
+   "url": "https://dinosaurpictures.org/ancient-earth",
+   "title": "Ancient Earth Globe",
+   "category": "Art",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://arbiturvy.neocities.org",
+   "title": "ArbiTurvy Broadcast",
+   "category": "Art",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://radiooidar.neocities.org",
+   "title": "Artem Nesterov",
+   "category": "Art",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://jono.fyi",
+   "title": "Artistic & Studio Work of Jono",
+   "category": "Art",
+   "added": "2026-11-16"
+  },
+  {
+   "url": "https://alserkal.online",
+   "title": "Be Inspired At Alserkal Avenue",
+   "category": "Art",
+   "added": "2026-11-26"
+  },
+  {
+   "url": "https://bomomo.com",
+   "title": "Bomomo",
+   "category": "Art",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://britains-disk.pages.dev",
+   "title": "Britain's Disk",
+   "category": "Art",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://freddiemeter.withyoutube.com",
+   "title": "Can you sing like Freddie?",
+   "category": "Art",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://abcdinamo.com",
+   "title": "Dinamo Typefaces",
+   "category": "Art",
+   "added": "2026-12-06"
+  },
+  {
+   "url": "https://dwitter.net",
+   "title": "Dwitter",
+   "category": "Art",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://experiments.withgoogle.com",
+   "title": "Experiments with Google",
+   "category": "Art",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://realfavicongenerator.net",
+   "title": "Favicon Generator for perfect icons on all browsers",
+   "category": "Art",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://inconvergent.net",
+   "title": "Inconvergent Generative Systems",
+   "category": "Art",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://kergthefrog.neocities.org",
+   "title": "Kerg's little corner of the internet",
+   "category": "Art",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://melonking.net",
+   "title": "Melonking's Oasis",
+   "category": "Art",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://ncm.org.au",
+   "title": "National Communication Museum",
+   "category": "Art",
+   "added": "2026-11-14"
+  },
+  {
+   "url": "https://vexy.art",
+   "title": "Pixels become lines.Lines become art.",
+   "category": "Art",
+   "added": "2026-12-18"
+  },
+  {
+   "url": "https://lain.studioqs45.com",
+   "title": "re: serial experiments",
+   "category": "Art",
+   "added": "2026-11-14"
+  },
+  {
+   "url": "https://sdlatinofilm.com",
+   "title": "SDLFF - San Diego Latino Film Festival",
+   "category": "Art",
+   "added": "2026-11-22"
+  },
+  {
+   "url": "https://weavesilk.com",
+   "title": "Silk Generative Art",
+   "category": "Art",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://thisissand.com",
+   "title": "This Is Sand",
+   "category": "Art",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://wakeci.dev",
+   "title": "Wake",
+   "category": "Art",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://wimate.org",
+   "title": "Walter Mora-Flores",
+   "category": "Art",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://madebyevan.com/webgl-water",
+   "title": "WebGL Water",
+   "category": "Art",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://zoomquilt.org",
+   "title": "Zoomquilt",
+   "category": "Art",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://audiotool.com",
+   "title": "Audiotool",
+   "category": "Creative",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://everynoise.com",
+   "title": "Every Noise at Once",
+   "category": "Creative",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://fatberrydsp.neocities.org",
+   "title": "Fat Berry DSP, audio plug-ins from Birmingham",
+   "category": "Creative",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://generativeart.io",
+   "title": "Generative Art",
+   "category": "Creative",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://genuary.art",
+   "title": "Genuary",
+   "category": "Creative",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://plaza.one",
+   "title": "Nightwave Plaza",
+   "category": "Creative",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://p5js.org",
+   "title": "p5.js",
+   "category": "Creative",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://patatap.com",
+   "title": "Patatap",
+   "category": "Creative",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://radio.garden",
+   "title": "Radio Garden",
+   "category": "Creative",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://radiooooo.com",
+   "title": "Radiooooo",
+   "category": "Creative",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://thebookofshaders.com",
+   "title": "The Book of Shaders",
+   "category": "Creative",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://typatone.com",
+   "title": "Typatone",
+   "category": "Creative",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://earth.nullschool.net",
+   "title": "Earth Nullschool",
+   "category": "Curiosities",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://koroblin.neocities.org",
+   "title": "Eradun World",
+   "category": "Curiosities",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://joshworth.com/dev/pixelspace/pixelspace_solarsystem.html",
+   "title": "If the Moon Were Only 1 Pixel",
+   "category": "Curiosities",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://libraryofbabel.info",
+   "title": "Library of Babel",
+   "category": "Curiosities",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://lightningmaps.org",
+   "title": "LightningMaps",
+   "category": "Curiosities",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://mapcrunch.com",
+   "title": "MapCrunch",
+   "category": "Curiosities",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://mingei.org",
+   "title": "Mingei International Museum",
+   "category": "Curiosities",
+   "added": "2026-11-22"
+  },
+  {
+   "url": "https://savethesounds.info",
+   "title": "Museum of Endangered Sounds",
+   "category": "Curiosities",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://noclip.website",
+   "title": "Noclip Video Game Museum",
+   "category": "Curiosities",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://openstreetmap.org",
+   "title": "OpenStreetMap",
+   "category": "Curiosities",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://solarsystemscope.com",
+   "title": "Solar System Scope",
+   "category": "Curiosities",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://stellarium-web.org",
+   "title": "Stellarium Web",
+   "category": "Curiosities",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://htwins.net/scale2",
+   "title": "The Scale of the Universe 2",
+   "category": "Curiosities",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://ventusky.com",
+   "title": "Ventusky Weather Map",
+   "category": "Curiosities",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://window-swap.com",
+   "title": "Window Swap",
+   "category": "Curiosities",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://cdn.usefathom.com",
+   "title": "Fathom Analytics",
+   "category": "Developer",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://futhark-lang.org",
+   "title": "Why Futhark?",
+   "category": "Developer",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://0hh1.com",
+   "title": "0h h1",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://0hn0.com",
+   "title": "0h n0",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://7k7k.com",
+   "title": "7k7k",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://adarkroom.doublespeakgames.com",
+   "title": "A Dark Room",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://bongocat.com",
+   "title": "Bongo Cat",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://blox-hills.neocities.org",
+   "title": "Brick Hill",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://catbounce.com",
+   "title": "Cat Bounce",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://musiclab.chromeexperiments.com",
+   "title": "Chrome Music Lab",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://orteil.dashnet.org/cookieclicker",
+   "title": "Cookie Clicker",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://coolmathgames.com",
+   "title": "Coolmath Games",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://crazygames.com",
+   "title": "CrazyGames",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://stopeatingbugs.neocities.org",
+   "title": "CYOA Hub",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://about.dos-age.com",
+   "title": "DOS-AGE",
+   "category": "Games",
+   "added": "2026-12-09"
+  },
+  {
+   "url": "https://empanadagame.neocities.org",
+   "title": "Empanada Game (Empanadas.io)",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://img.y8.com",
+   "title": "Free Online Games",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://passandplaygames.neocities.org",
+   "title": "Game Night on One Phone",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://geo-fs.com",
+   "title": "GeoFS",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://habitica.com",
+   "title": "Habitica",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://hexgl.bkcore.com",
+   "title": "HexGL",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://jcw87.github.io",
+   "title": "JCW87 Web Experiments",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://jeux.fr",
+   "title": "Jeux.fr",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://jigsawplanet.com",
+   "title": "Jigsaw Planet",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://jstris.jezevec10.com",
+   "title": "Jstris",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://juegos.com",
+   "title": "Juegos.com",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://koalastothemax.com",
+   "title": "Koalas to the Max",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://lagged.com",
+   "title": "Lagged",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://lichess.org",
+   "title": "Lichess",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://linerider.com",
+   "title": "Line Rider",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://littlealchemy2.com",
+   "title": "Little Alchemy 2",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://eieio.games",
+   "title": "Meta Controls",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://dreamheartnarin.neocities.org",
+   "title": "Mijn Game Wereld",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://minesweeper.online",
+   "title": "Minesweeper Online",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://neal.fun",
+   "title": "Neal.fun",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://alt.org/nethack",
+   "title": "NetHack Web",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://playpainttheplanet.com",
+   "title": "Paint the Planet",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://pointerpointer.com",
+   "title": "Pointer Pointer",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://dan-ball.jp/en/javagame/dust",
+   "title": "Powder Game",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://pumpkin.dance",
+   "title": "Pumpkin Dance",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://ransei.neocities.org",
+   "title": "Ransei's Void",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://sandspiel.club",
+   "title": "Sandspiel",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://playslice.neocities.org",
+   "title": "Slice Mini",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://slitherlink.neocities.org",
+   "title": "Slitherlink with Integrated Solver",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://slowroads.io",
+   "title": "Slow Roads",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://squaredle.app",
+   "title": "Squaredle",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://sudoku.com",
+   "title": "Sudoku",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://tetris.com",
+   "title": "Tetris",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://oskarstalberg.com/Townscaper",
+   "title": "Townscaper Web",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://triviaplaza.com",
+   "title": "Trivia Plaza",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://decisionproblem.com/paperclips",
+   "title": "Universal Paperclips",
+   "category": "Games",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://y8.com",
+   "title": "Y8",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://boardgames.run",
+   "title": "Yare Yare",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://yerc0nlinelabs.neocities.org",
+   "title": "yerc Online!",
+   "category": "Games",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://90sarchive.com",
+   "title": "90s Archive",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://baroquelogic.neocities.org",
+   "title": "About Rococo",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://alextchi.neocities.org",
+   "title": "Alex Hernandez",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://asciiart.eu",
+   "title": "ASCII Art Archive",
+   "category": "Retro",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://kittengame.neocities.org",
+   "title": "Aya's Night Out",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://backstreet.neocities.org",
+   "title": "Backstreet & Pochi OS",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://bearalphastatus.neocities.org",
+   "title": "BEAR (Alpha) Skin Status",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://readbeyondthestars.neocities.org",
+   "title": "Beyond the Stars [BeyTS]",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://janedoe1003.neocities.org",
+   "title": "Buttons The Bear",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://canaanbrown.neocities.org",
+   "title": "Chapter 1: The Depth of the Ocean",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://classicreload.com",
+   "title": "ClassicReload",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://conecards.neocities.org",
+   "title": "ConeCards Polska",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://classiccountrylegendsradio.neocities.org",
+   "title": "Country Legends Radio",
+   "category": "Retro",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://dizzt3942.neocities.org",
+   "title": "Dizzt's Shoal",
+   "category": "Retro",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://dosbox.com",
+   "title": "DOSBox",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://scavhunt.neocities.org",
+   "title": "DOSember 2024 Scavenger Hunt",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://soundmastersinc.neocities.org",
+   "title": "Earworm",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://emulatorjs.org",
+   "title": "EmulatorJS",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://fauux.neocities.org",
+   "title": "Fauux Wired Sound",
+   "category": "Retro",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://g4b3.neocities.org",
+   "title": "Gabriela Galicio",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://danyel8gamer.neocities.org",
+   "title": "Guilda",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://heroquestelf.neocities.org",
+   "title": "HeroQuest Expansion Pages",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://hanover.neocities.org",
+   "title": "Império de Hanover",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://hihijihi.neocities.org",
+   "title": "jihipedia ⋆☾✩⁺₊✦",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://luvlover.neocities.org",
+   "title": "JOBHUNTING PT-BR",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://katanddogwaffles.neocities.org",
+   "title": "Kat+Dog=Wafles",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://sokuants.neocities.org",
+   "title": "Kuidas Soku-Ants arvas, et ta on maailma parim kondiiter",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://kuroi.neocities.org",
+   "title": "kuroiOS Desktop",
+   "category": "Retro",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://lidlifyer.neocities.org",
+   "title": "LiDL Generator",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://2044.neocities.org",
+   "title": "Log entry #9",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://bevweb.neocities.org",
+   "title": "look mom im a website",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://malcriada.neocities.org",
+   "title": "malcriada's room",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://terranox.neocities.org",
+   "title": "Map Generator",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://eatabigsalad.neocities.org",
+   "title": "maybe a big salad will fix me",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://afortuna13.neocities.org",
+   "title": "MESSY",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://not-rosey.neocities.org",
+   "title": "Mortal Deficit Garden",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://myabandonware.com",
+   "title": "My Abandonware",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://tairin.neocities.org",
+   "title": "my Layout Maker!",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://oldweb.today",
+   "title": "Oldweb.today",
+   "category": "Retro",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://di-pastena-lab07.neocities.org",
+   "title": "One text, many fonts",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://pancontinental.neocities.org",
+   "title": "Pan-Continental Airport",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://pcjs.org",
+   "title": "PCjs Machines",
+   "category": "Retro",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://einsteinphysics.neocities.org",
+   "title": "Physics Lab Welcome",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://xpiskvorky.neocities.org",
+   "title": "Piškovrky",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://redspringslifesim.neocities.org",
+   "title": "Red Springs Life Simulator",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://therwx.neocities.org",
+   "title": "RWX",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://willascool.neocities.org",
+   "title": "Sap",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://magicwords.neocities.org",
+   "title": "Say the Magic Words",
+   "category": "Retro",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://scripted.neocities.org",
+   "title": "Scripted Resources",
+   "category": "Retro",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://the-dolope.neocities.org",
+   "title": "Shaya tonat human",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://16colo.rs",
+   "title": "Sixteen Colors ANSI Archive",
+   "category": "Retro",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://spacejam.com/1996",
+   "title": "Space Jam 1996",
+   "category": "Retro",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://textures.neocities.org",
+   "title": "TextureTown",
+   "category": "Retro",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://apocalypsegame.neocities.org",
+   "title": "The Apocalypse Game",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://boxofwhat.neocities.org",
+   "title": "The start of a random and fun journey?",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://thoughtexperiment.neocities.org",
+   "title": "The Veil.",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://coswitte.neocities.org",
+   "title": "Twenty Thousand Leagues Under The Seas",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://vimm.net",
+   "title": "Vimm's Lair",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://virtuallyfun.com",
+   "title": "Virtually Fun",
+   "category": "Retro",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://rivasperezmx6aing.neocities.org",
+   "title": "Wayne city",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://saturn95.neocities.org",
+   "title": "Web Clásica Retro",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://webdesignmuseum.org",
+   "title": "Web Design Museum",
+   "category": "Retro",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://windows93.net",
+   "title": "Windows 93",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://windows96.net",
+   "title": "Windows 96",
+   "category": "Retro",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://xpnethub.neocities.org",
+   "title": "XP NetCenter",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://ratkingrules.neocities.org",
+   "title": "YOU STAND BEFORE A DOOR PLATED IN DARK LEAD: DO YOU OPEN IT?",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://hiperlink.neocities.org",
+   "title": "~*~*~ pixalina dollz ~*~*~",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://codexgruitcurtensis.neocities.org",
+   "title": "᛭ Codex Gruitcurtensis ᛭ Shrine of the Crypt Manuscript",
+   "category": "Retro",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://jdan.github.io/98.css",
+   "title": "98.css",
+   "category": "Tools",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://asoftmurmur.com",
+   "title": "A Soft Murmur",
+   "category": "Tools",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://aggie.io",
+   "title": "Aggie.io",
+   "category": "Tools",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://asciiflow.com",
+   "title": "ASCII Flow",
+   "category": "Tools",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://base64.guru",
+   "title": "Base64 Guru",
+   "category": "Tools",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://beepbox.co",
+   "title": "BeepBox",
+   "category": "Tools",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://coolors.co",
+   "title": "Coolors",
+   "category": "Tools",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://cssgradient.io",
+   "title": "CSS Gradient",
+   "category": "Tools",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://drawdb.app",
+   "title": "DrawDB",
+   "category": "Tools",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://excalidraw.com",
+   "title": "Excalidraw",
+   "category": "Tools",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://remix-tools.com",
+   "title": "Font Remix Tools",
+   "category": "Tools",
+   "added": "2026-12-06"
+  },
+  {
+   "url": "https://geogebra.org",
+   "title": "GeoGebra",
+   "category": "Tools",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://bellard.org/jslinux",
+   "title": "JSLinux",
+   "category": "Tools",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://jsoncrack.com",
+   "title": "JSON Crack",
+   "category": "Tools",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://monkeytype.com",
+   "title": "Monkeytype",
+   "category": "Tools",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://morsecode.world",
+   "title": "Morse Code World",
+   "category": "Tools",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://mynoise.net",
+   "title": "MyNoise",
+   "category": "Tools",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://photopea.com",
+   "title": "Photopea",
+   "category": "Tools",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://piskelapp.com",
+   "title": "Piskel",
+   "category": "Tools",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://celebrate.rss.io",
+   "title": "Podcast Milestone Card Maker by RSS.com",
+   "category": "Tools",
+   "added": "2026-12-21"
+  },
+  {
+   "url": "https://qrcode-monkey.com",
+   "title": "QR Code Monkey",
+   "category": "Tools",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://sadgrl.online",
+   "title": "Sadgrl Online Tools",
+   "category": "Tools",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://sketch.io",
+   "title": "Sketch.io",
+   "category": "Tools",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://jakearchibald.github.io/svgomg",
+   "title": "SVGOMG",
+   "category": "Tools",
+   "added": "2026-12-24"
+  },
+  {
+   "url": "https://typelit.io",
+   "title": "Typelit.io",
+   "category": "Tools",
+   "added": "2026-11-08"
+  },
+  {
+   "url": "https://wiby.me",
+   "title": "Wiby Search Engine",
+   "category": "Tools",
+   "added": "2026-11-08"
+  }
+ ]
 }

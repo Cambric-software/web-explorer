@@ -1,8 +1,11 @@
 import sys, unittest
+import io
+from PIL import Image
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "engine"))
 import crawl
+import screenshots
 
 def page(html):
     p = crawl.Page(); p.feed(html); return p
@@ -41,6 +44,10 @@ class Titles(unittest.TestCase):
     def test_placeholder_site_phrase_falls_back_to_real_heading(self):
         p = page("<title>The web site of cardservicegifits</title><h1>Cardservicegifits</h1>")
         self.assertEqual(crawl.best_title(p, "cardservicegifits.neocities.org"), "Cardservicegifits")
+    def test_name_must_match_page_context(self):
+        p = page("<title>Pixel Garden</title><h1>Pixel Garden</h1>")
+        self.assertEqual(crawl.title_context_reason(p, "Pixel Garden", "pixel.garden"), "")
+        self.assertEqual(crawl.title_context_reason(p, "Other Website", "pixel.garden"), "name out of context")
 
 class Descriptions(unittest.TestCase):
     def test_cookie_banner_is_not_a_description(self):
@@ -52,6 +59,10 @@ class Descriptions(unittest.TestCase):
     def test_long_text_cut_at_sentence(self):
         d = crawl.shorten("First sentence is long enough to count as a real sentence, really it is. " + "word " * 60)
         self.assertTrue(d.endswith("really it is."))
+    def test_description_must_match_page_context(self):
+        p = page("<title>Pixel Garden</title><h1>Pixel Garden</h1><p>A colorful garden of interactive pixel art.</p>")
+        self.assertEqual(crawl.description_context_reason(p, "Pixel Garden", "A colorful garden of interactive pixel art."), "")
+        self.assertEqual(crawl.description_context_reason(p, "Pixel Garden", "A different bank account and payment service."), "description out of context")
 
 class Categories(unittest.TestCase):
     def test_script_code_does_not_make_a_site_developer(self):
@@ -208,8 +219,14 @@ class Sourcing(unittest.TestCase):
     def test_run_cap_is_small(self):
         self.assertTrue(30 <= crawl.MAX_NEW <= 50)
     def test_discovery_registry_has_hundreds_of_sources(self):
-        self.assertGreaterEqual(len(crawl.DISCOVERY_HUBS), 100)
+        self.assertGreaterEqual(len(crawl.DISCOVERY_HUBS), 1000)
         self.assertEqual(len({u for u, _ in crawl.DISCOVERY_HUBS}), len(crawl.DISCOVERY_HUBS))
+    def test_source_rotation_is_repeatable_and_changes_by_day(self):
+        a = crawl.source_hubs_for_run("2026-12-24", 300)
+        b = crawl.source_hubs_for_run("2026-12-24", 300)
+        c = crawl.source_hubs_for_run("2026-12-25", 300)
+        self.assertEqual(a, b)
+        self.assertNotEqual(a, c)
 
 class CatalogCuration(unittest.TestCase):
     def test_prune_removes_non_fun_blog_and_unsafe_entries(self):
@@ -221,6 +238,20 @@ class CatalogCuration(unittest.TestCase):
         ]
         out = crawl.catalog_prune(sites)
         self.assertEqual([x["url"] for x in out], ["https://fun.example"])
+
+    def test_bricked_site_survives_catalog_pruning(self):
+        site = {"url": "https://brick.example", "title": "Tiny Game", "description": "A playful browser puzzle",
+                "category": "Games", "status": "dead", "review": "flagged", "brick": True}
+        self.assertEqual(crawl.catalog_prune([site]), [site])
+
+    def test_fuzzy_duplicates_are_removed(self):
+        sites = [
+            {"url": "https://a.example", "title": "Pixel Garden", "description": "A playful browser game with colorful pixels.",
+             "status": "ok"},
+            {"url": "https://b.example", "title": "Pixel Garden", "description": "A playful browser game with colorful pixel art.",
+             "status": "ok"},
+        ]
+        self.assertEqual(len(crawl.dedupe(sites)), 1)
 
 import votes
 class HallOfFame(unittest.TestCase):
@@ -266,6 +297,9 @@ class SafetyShield(unittest.TestCase):
     def test_identity_terms_are_not_treated_as_adult_content(self):
         for x in ["A queer art gallery", "A gay pixel art festival", "A transgender game jam"]:
             self.assertFalse(crawl.unsafe_text(x), x)
+    def test_all_age_safety_terms_are_blocked(self):
+        for x in ["A marijuana game", "A gun simulator", "A suicide story", "A terrorist map", "A blood-soaked game"]:
+            self.assertTrue(crawl.unsafe_text(x), x)
     def test_button_copy_not_a_description(self):
         self.assertEqual(crawl.tidy_description("Add my button! (click it to copy the code) for your site", "X"), "")
     def test_landing_is_lazy_title(self):
@@ -311,3 +345,28 @@ class FeedDetector(unittest.TestCase):
     def test_parses_feed_pubdate_and_iso(self):
         self.assertEqual(crawl.parse_feed_date("Mon, 02 Nov 2026 14:00:00 GMT"), "2026-11-02")
         self.assertEqual(crawl.parse_feed_date("2026-10-15T12:00:00Z"), "2026-10-15")
+
+class ScreenshotShield(unittest.TestCase):
+    def image(self, color=(20, 30, 40), size=(720, 480)):
+        out = io.BytesIO()
+        Image.new("RGB", size, color).save(out, format="JPEG")
+        return out.getvalue()
+
+    def noisy_image(self):
+        out = io.BytesIO()
+        Image.effect_noise((720, 480), 80).save(out, format="JPEG")
+        return out.getvalue()
+
+    def test_plain_or_tiny_images_rejected(self):
+        self.assertEqual(screenshots.screenshot_reason(b"bad", {"url": "https://example.com", "title": "Example"}), "invalid image")
+        self.assertEqual(screenshots.screenshot_reason(self.image(size=(100, 100)), {"url": "https://example.com", "title": "Example"}), "too small")
+        self.assertEqual(screenshots.screenshot_reason(self.image(), {"url": "https://example.com", "title": "Example"}), "low visual variance")
+
+    def test_blocked_and_login_text_rejected(self):
+        original = screenshots.screenshot_text
+        try:
+            screenshots.screenshot_text = lambda data: "Cloudflare just a moment verify you are human"
+            reason = screenshots.screenshot_reason(self.noisy_image(), {"url": "https://example.com", "title": "Example"})
+            self.assertEqual(reason, "blocked or login screen")
+        finally:
+            screenshots.screenshot_text = original
