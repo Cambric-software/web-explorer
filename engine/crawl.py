@@ -61,7 +61,7 @@ BIG = {"google.com","youtube.com","youtu.be","facebook.com","twitter.com","//x.c
        "amazon.com","wikipedia.org","linkedin.com","tiktok.com","medium.com","apple.com","microsoft.com","t.co","bit.ly",
        "news.ycombinator.com","lobste.rs","docs.google.com","drive.google.com","sites.google.com","archive.org","arxiv.org",
        "nytimes.com","bbc.co.uk","bbc.com","theguardian.com","cnn.com","bloomberg.com","substack.com","imgur.com",
-       "discord.gg","discord.com","t.me","whatsapp.com","pinterest.com","goo.gl","play.google.com","wiby.me","bearblog.dev",
+       "discord.gg","discord.com","t.me","whatsapp.com","pinterest.com","goo.gl","play.google.com","bearblog.dev",
        "web.archive.org","mastodon.social","bsky.app","threads.net","linktr.ee","patreon.com","ko-fi.com","buymeacoffee.com"}
 BAD_TLDS = (".zip", ".mov", ".xyz.ru", ".gov", ".mil", ".edu", ".ac.uk", ".edu.au")
 PARKED = ["domain for sale","buy this domain","this domain is for sale","domain is parked","parked free","parkingcrew",
@@ -75,6 +75,19 @@ PARKED = ["domain for sale","buy this domain","this domain is for sale","domain 
 BLOCKED = ["just a moment","attention required","access denied","verify you are human","enable javascript and cookies",
            "403 forbidden","404 not found","page not found","site not found","error 404","bad gateway","forbidden"]
 MAX_NEW = 35           # newly accepted websites per run (fast growth, every one still passes the quality gates)
+FUN_CATS = {"Games", "Art", "Retro", "Tools", "Creative", "Curiosities", "Technology", "Developer"}
+CATALOG_RECLASSIFY = {
+    "National Communication Museum": "Art",
+    "Podcast Milestone Card Maker by RSS.com": "Tools",
+}
+BLOG_TERMS = ("blog", "journal", "diary", "newsletter", "essay", "essays", "articles", "posts", "writing",
+              "weblog", "digital garden", "personal notes", "personal blog", "zine", "zines")
+EDUCATION_TERMS = ("education", "course", "tutorial", "lesson", "learn", "teaching", "university", "student",
+                   "school", "curriculum", "textbook", "academy", "lecture", "training", "learning", "beginner guide",
+                   "how to", "explanation", "explainer")
+NEWS_TERMS = ("news", "breaking news", "headlines", "journalism", "latest news")
+CORPORATE_TERMS = ("bank account", "credit card", "payment", "payments", "visa", "bradesco", "google pay",
+                   "nfc enabled", "smartphone with nfc")
 PLAY_MIN_WORDS = 12    # games, toys and interactive art need only a little text
 PLAY_CATS = ("Games", "Art", "Retro")
 PLAY_HTML = re.compile(r"<canvas|webgl|getcontext\(|three(\.min)?\.js|p5(\.min)?\.js|phaser|pixi(\.min)?\.js|kaboom|matter(\.min)?\.js|"
@@ -147,9 +160,7 @@ PROFANITY_RE = re.compile(r"(?<![a-z])(ass|asses|asshole|f+u+c+k+\w*|fck|wtf|s+h
                           r"pussy|cunt\w*|bastard\w*|hellhole|damn|bs|stfu|motherf\w*|whore\w*|slut\w*)(?![a-z])", re.I)
 
 CONTENT_SAFETY_RE = re.compile(
-    r"\b(lgbt|lgbtq|lgbtq\+|queer|gay|transgender|non-binary|pride\s*month|pride\s*flag|"
-    r"intersex|asexual|asexuality|folx|homosexual|dyke|fag|faggot|"
-    r"fuck\w*|shit\w*|bitch\w*|asshole\w*|cunt\w*|dicks?\b|dickhead\w*|pussy\w*|whore\w*|slut\w*|"
+    r"\b(fuck\w*|shit\w*|bitch\w*|asshole\w*|cunt\w*|dicks?\b|dickhead\w*|pussy\w*|whore\w*|slut\w*|"
     r"porn\w*|xxx|erotic\w*|nsfw|escort\w*|viagra)\b",
     re.I
 )
@@ -158,6 +169,16 @@ def unsafe_text(*parts):
     """Zero tolerance: adult / explicit / gambling words, profanity, or restricted topics anywhere in the given text."""
     s = " ".join(x or "" for x in parts)
     return bool(ADULT_RE.search(s) or PROFANITY_RE.search(s) or VULGARITY_AND_NSFW_RE.search(s) or CONTENT_SAFETY_RE.search(s))
+
+def disallowed_fun_text(*parts):
+    """Reject blog, education, and news-oriented pages from the fun-only catalog."""
+    s = " ".join(x or "" for x in parts).lower()
+    return any(re.search(r"(?<![a-z])" + re.escape(term) + r"(?![a-z])", s) for term in BLOG_TERMS + EDUCATION_TERMS + NEWS_TERMS)
+
+def corporate_text(*parts):
+    """Reject financial, commercial, and corporate pages from the fun-only catalog."""
+    s = " ".join(x or "" for x in parts).lower()
+    return any(re.search(r"(?<![a-z])" + re.escape(term) + r"(?![a-z])", s) for term in CORPORATE_TERMS)
 
 
 UNSAFE = ["casino","betting","porn","xxx","escort","viagra","crypto giveaway","free bitcoin","loan approval","hack account"]
@@ -338,7 +359,7 @@ PREFIX = re.compile(r"^(welcome to|welcome|home page of|homepage of|home of|the 
 def good_name(t):
     t = PREFIX.sub("", clean(t)).strip(" -|·:•»")
     low = t.lower()
-    if not (2 <= len(t) <= 80) or low in GENERIC or low in PLATFORM or DOMAINLIKE.fullmatch(low): return ""
+    if not (2 <= len(t) <= 80) or low in GENERIC or low in PLATFORM or DOMAINLIKE.fullmatch(low) or bad_name(t): return ""
     if not re.search(r"[^\W\d_]", t) or any(b in low for b in BLOCKED): return ""
     return t
 
@@ -416,6 +437,15 @@ def lazy_title(t, h=""):
     if h and bare in (re.sub(r"[^a-z0-9]", "", h.lower()), re.sub(r"[^a-z0-9]", "", h.lower().split(".")[0])): return True
     if not re.search(r"[^\W\d_]{3,}", low): return True
     return False
+
+def bad_name(t):
+    """Reject placeholder and UI-label names that are not a real website name."""
+    low = clean(t).lower().strip(" .!")
+    return bool(re.search(r"%%|\{\{|\}\}|^undefined$|^null$|^download$|^feedback$|^status$|^help center$|"
+                          r"^home$|^index$|^blog$|^archive$|^portal$|^sign in$|^login$|^page$|"
+                          r"^the (web ?site|website|home ?page) of\b|^web ?site of\b|"
+                          r"^my (web ?site|website)\b|^home of\b|^page of\b",
+                          low))
 
 def good_description(d):
     """At least MIN_DESC characters of real, capitalised sentences with a natural mix of vowels."""
@@ -496,6 +526,7 @@ def junk_reason(p, html, title="", h=""):
     "staff-level engineer available for", "hire our agency", "our consulting practice"]  
     slop = ai_slop_reason(p, html, title, h)
     if slop: return slop
+    if corporate_text(title, clean(p.title), " ".join(p.heads[:8]), visible[:6000]): return "corporate / financial"
     if any(w in vlow[:8000] for w in B2B_CONSULTING): return "corporate consulting"
     BORING_OR_DEV_RESUME = [
         "my resume", "my cv", "curriculum vitae", "senior software engineer", "full-stack engineer",
@@ -511,6 +542,7 @@ def junk_reason(p, html, title="", h=""):
     if any(w in ptitle or w in vlow[:6000] for w in TEMPLATE) or any(heads.startswith(w) or (" " + w) in (" " + ptitle) for w in TEMPLATE_HEAD):
         return "starter template"
     desc = " ".join([p.meta.get("description", ""), p.meta.get("og:description", "")]).lower()
+    if disallowed_fun_text(title, clean(p.title), " ".join(p.heads[:8]), desc): return "not fun content"
     if any(w in first or w in desc for w in COOKIE): return "cookie wall"
     if any(w in first or w in ptitle for w in LOGIN) or (p.passwords and len(p.words) < 400): return "login gate"
     play = playful(p, html, title, h)
@@ -542,7 +574,7 @@ def play_description(d):
 def strict_category(title, desc, heads, body, h):
     """(category, confidence, tags) only when one category clearly wins, else None. Never "Random"."""
     cat, conf, tags, score = _categorize(title, desc, heads, body, h)
-    if cat == "Random" or score < CAT_MIN_SCORE or conf < CAT_MIN_CONF: return None
+    if cat not in FUN_CATS or cat == "Random" or score < CAT_MIN_SCORE or conf < CAT_MIN_CONF: return None
     return cat, conf, tags
 
 def priority(u):
@@ -577,27 +609,17 @@ CATS = {
          "~art","~music","~band","~design","~portfolio","~comics"],
  "Retro": ["retro","90s","1990s","geocities","old web","ascii art","vintage","nostalgia","8-bit","pixel art","web 1.0","neocities",
            "webring","guestbook","amiga","commodore","ms-dos","floppy","classic computing","small web","~dos","~crt"],
- "Education": ["learn","learning","online course","tutorial","tutorials","lesson","lessons","beginner","beginners","teach","teaching",
-               "university","students","curriculum","how to","introduction to","handbook","textbook","academy","literacy","children's books","reading program","~course","~school","~guide","~books"],
- "Science": ["science","scientific","physics","astronomy","astrophysics","nasa","mathematics","biology","chemistry","research",
-             "experiment","climate","geology","quantum","telescope","neuroscience","ecology","~math","~space","~planet","~paper"],
- "Business": ["business","startup","pricing","customers","saas","enterprise","marketing","sales team","invoice","invoicing",
-              "finance","investors","agency","consulting","ecommerce","e-commerce","buy now","our clients","b2b","free trial",
-              "book a demo","~company","~shop","~store","~team"],
  "Technology": ["technology","hardware","electronics","gadget","gadgets","robotics","3d printing","arduino","raspberry pi",
                 "artificial intelligence","machine learning","llm","cybersecurity","malware","semiconductor","gpu","cloud computing",
                 "engineering","maker","~tech","~ai","~robot","~security","~chip","~battery","~cloud"],
- "News": ["news","breaking news","latest news","headlines","journalism","journalist","newsroom","reporting","editorial",
-          "politics","magazine","~daily","~weekly","~stories"],
- "Communities": ["forum","forums","community","club","members","join us","discussion","meetup","mailing list","fan site",
-                 "society","collective","volunteers","~discord","~group","~chat","~board"],
- "Personal": ["my name is","about me","personal website","personal site","personal blog","essays","journal","diary","i write",
-              "i'm a","i am a","i'm an","i am an","my blog","writing about","digital garden","newsletter","weblog","homepage of",
-              "hi, i'm","hello, i'm","hey, i'm","i'm ","welcome to my","my notes","my projects","i collect","i make","i build",
-              "~blog","~notes","~thoughts","~posts","~writing"],
  "Tools": ["online tool","generator","converter","calculator","free app","utility","browser extension","plugin","productivity",
            "template","templates","checker","viewer","dashboard","tracker","planner","timer","in your browser","app for",
            "mac app","macos app","windows app","screenshot tool","pdf","~tool","~tools","~editor","~app","~builder","~windows"],
+ "Creative": ["creative coding","generative art","digital art","synth","sequencer","instrument","visual music","doodle","draw",
+              "paint","animation","collage","shader","canvas","sound toy","music toy","interactive music","~creative","~music",
+              "~visual","~audio","~artistic"],
+ "Curiosities": ["museum","archive","oddity","strange","curious","interactive map","visualization","planetarium","weather",
+                 "globe","universe","space","collection","database","encyclopedia","weird","~map","~museum","~odd","~world"],
 }
 DOMAIN_HINTS = [(r"\.edu$|\.ac\.[a-z]+$", "Education", 6), (r"neocities\.org$|tripod|angelfire", "Retro", 6),
                 (r"itch\.io$", "Games", 6), (r"\.art$", "Art", 4), (r"\.news$", "News", 4),
@@ -839,6 +861,21 @@ def fingerprint(title, desc):
     return re.sub(r"[^a-z0-9]", "", (title + "|" + desc[:80]).lower())
 
 # ---------------------------------------------------------------- candidate sources
+DISCOVERY_TAGS = [
+    "games","art","interactive","tools","retro","pixel","animation","music","synth","audio","drawing","generator",
+    "puzzle","arcade","weird","toys","canvas","webgl","3d","comics","photography","design","fun","quiz","physics",
+    "sandbox","shader","ascii","8-bit","doodle","poetry","collage","visualizer","sound","radio","space","map",
+    "weather","globe","clock","typing","maze","platformer","rpg","card","board","simulation","creative coding",
+    "generative","experiments","mini game","browser game","sound toy","digital art","web toy","pixel art","indie game",
+]
+DISCOVERY_HUBS = (
+    [(f"https://neocities.org/browse?tag={urllib.parse.quote_plus(t)}&sort_by=random", f"neocities {t}") for t in DISCOVERY_TAGS]
+    + [(f"https://nekoweb.org/explore?tag={urllib.parse.quote_plus(t)}", f"nekoweb {t}") for t in DISCOVERY_TAGS]
+    + [(f"https://itch.io/games/free/platform-web?genre={urllib.parse.quote_plus(t)}", f"itch {t}") for t in DISCOVERY_TAGS]
+    + [(f"https://codepen.io/search/pens?q={urllib.parse.quote_plus(t)}", f"codepen {t}") for t in DISCOVERY_TAGS]
+    + [(f"https://openprocessing.org/browse/?q={urllib.parse.quote_plus(t)}", f"openprocessing {t}") for t in DISCOVERY_TAGS]
+)
+
 def sources(known):
     """Harvest candidate URLs across 100+ indie directories, webrings, and creative tech hubs."""
     found = {}
@@ -901,25 +938,17 @@ def sources(known):
             for u in re.findall(pat, b)[:80]: add(u, src)
         except Exception: pass
 
-    # 4. Neocities & Nekoweb Curated Tag Feeds
-    tag_sources = [
-        ("https://neocities.org/browse?sort_by=random", r'href="(https?://[a-z0-9-]+\.neocities\.org)/?"', "neocities random"),
-        ("https://neocities.org/browse?sort_by=last_updated", r'href="(https?://[a-z0-9-]+\.neocities\.org)/?"', "neocities fresh"),
-        ("https://neocities.org/browse?tag=games&sort_by=random", r'href="(https?://[a-z0-9-]+\.neocities\.org)/?"', "neocities games"),
-        ("https://neocities.org/browse?tag=art&sort_by=random", r'href="(https?://[a-z0-9-]+\.neocities\.org)/?"', "neocities art"),
-        ("https://neocities.org/browse?tag=interactive&sort_by=random", r'href="(https?://[a-z0-9-]+\.neocities\.org)/?"', "neocities interactive"),
-        ("https://neocities.org/browse?tag=tools&sort_by=random", r'href="(https?://[a-z0-9-]+\.neocities\.org)/?"', "neocities tools"),
-        ("https://neocities.org/browse?tag=retro&sort_by=random", r'href="(https?://[a-z0-9-]+\.neocities\.org)/?"', "neocities retro"),
-        ("https://nekoweb.org/explore?sort=lastupd", r'href="(https?://[a-z0-9-]+\.nekoweb\.org)/?"', "nekoweb fresh"),
-        ("https://nekoweb.org/explore?sort=followers", r'href="(https?://[a-z0-9-]+\.nekoweb\.org)/?"', "nekoweb top"),
-        ("https://nekoweb.org/explore?tag=games", r'href="(https?://[a-z0-9-]+\.nekoweb\.org)/?"', "nekoweb games"),
-        ("https://nekoweb.org/explore?tag=art", r'href="(https?://[a-z0-9-]+\.nekoweb\.org)/?"', "nekoweb art"),
-    ]
-    for url, pat, src in tag_sources:
+    # 4. Hundreds of fun-focused tag, genre, and search source pages
+    def fetch_hub(item):
+        url, src = item
         try:
-            b = get(url, limit=2_000_000)[2]
-            for u in re.findall(pat, b)[:60]: add(u, src)
-        except Exception: pass
+            body = get(url, timeout=6, limit=2_000_000)[2]
+            return src, url_pat.findall(body)[:150]
+        except Exception:
+            return src, []
+    with ThreadPoolExecutor(16) as ex:
+        for src, urls in ex.map(fetch_hub, DISCOVERY_HUBS):
+            for u in urls: add(u, src)
 
     # 5. Wiby Small-Web Random Jumps
     for _ in range(30):
@@ -999,6 +1028,25 @@ def dedupe(sites):
         if not o or better(s, o): out[k] = s
     return list(out.values())
 
+def catalog_prune(sites):
+    """Remove old catalog entries that are dead, unsafe, disallowed, or not fun-focused."""
+    out = []
+    for s in sites:
+        u = s.get("url", "")
+        h = host(u)
+        cat = CATALOG_RECLASSIFY.get(s.get("title", ""), s.get("category"))
+        text = " ".join([s.get("title", ""), s.get("description", "")])
+        if cat not in FUN_CATS or s.get("status") in ("dead", "warn") or s.get("review") == "flagged":
+            continue
+        if not allowed(u) or (h in BLOCKED_DOMAINS or key(u) in BLOCKED_DOMAINS):
+            continue
+        if bad_name(s.get("title", "")) or unsafe_text(text) or disallowed_fun_text(text) or corporate_text(text):
+            continue
+        s = dict(s)
+        s["category"] = cat
+        out.append(s)
+    return out
+
 def apply(site, r):
     """Copy fresh details onto a stored site unless the admin locked it."""
     for f in ("lang", "load_time", "https", "words", "embed"): site[f] = r[f]
@@ -1040,7 +1088,8 @@ def main():
         print("[BOT CONFIG WARNING]", e)
     db = json.load(open(DB)); st = json.load(open(STATS))
     log = {"started": datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), "rejected": {}}
-    before = len(db["sites"]); sites = dedupe(db["sites"]); log["duplicates_removed"] = before - len(sites)
+    before = len(db["sites"]); sites = catalog_prune(db["sites"]); log["catalog_pruned"] = before - len(sites)
+    before_dedupe = len(sites); sites = dedupe(sites); log["duplicates_removed"] = before_dedupe - len(sites)
     known = {key(s["url"]) for s in sites} | {a for s in sites for a in s.get("aliases", [])}
     fps = {s.get("fingerprint") for s in sites if s.get("fingerprint")}
     beta = days_since(db.get("beta_start", TODAY)) < 10

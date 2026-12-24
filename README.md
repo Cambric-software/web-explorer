@@ -116,10 +116,10 @@ Actions usage is free for standard GitHub-hosted runners. Each run does six jobs
 1. **Clean** — merges duplicates. One website per domain, whatever the
    `http`/`https`, `www`/`m.`, port, page path, or tracking tags. Two domains
    with the same name and description count as one website.
-2. **Discover** — gathers candidates from Hacker News, Lobsters, Wiby's random
-   small-web sites, Bear Blog, and visitor submissions (GitHub issues labelled
-   `submit`). It checks 100 candidates per run during the 10-day beta and 60
-   after.
+2. **Discover** — gathers candidates from hundreds of tag, genre, search,
+   creative-coding, indie, and small-web source pages, plus visitor submissions.
+   It rejects blogs, education pages, news, corporate sites, adult or profane
+   content, and pages with generic or placeholder names.
 3. **Deep crawl** — visits 25 known websites and their link pages, blogrolls,
    and webrings to find more of the independent web.
 4. **Recheck** — revisits every website not checked in 30 days (then the
@@ -157,8 +157,9 @@ A candidate is stored only if it passes all of these:
 
 ## Categories
 
-Art, Business, Communities, Developer, Education, Games, News, Personal,
-Retro, Science, Technology, Tools, and Random.
+Games, Art, Retro, Tools, Creative, Curiosities, Technology, and Developer.
+The crawler no longer adds blogs, education, news, communities, personal,
+business, science, or random-category pages.
 
 The robot reads only what a visitor sees: the title, the description,
 headings, and visible text, never code, scripts, menus, or footers. Words with

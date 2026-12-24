@@ -38,6 +38,9 @@ class Titles(unittest.TestCase):
         self.assertEqual(crawl.best_title(page("<title>Welcome to Moss Hollow</title>"), "mosshollow.net"), "Moss Hollow")
     def test_fallback_is_readable_domain(self):
         self.assertEqual(crawl.best_title(page("<title>Untitled</title>"), "entropic-thoughts.com"), "Entropic Thoughts")
+    def test_placeholder_site_phrase_falls_back_to_real_heading(self):
+        p = page("<title>The web site of cardservicegifits</title><h1>Cardservicegifits</h1>")
+        self.assertEqual(crawl.best_title(p, "cardservicegifits.neocities.org"), "Cardservicegifits")
 
 class Descriptions(unittest.TestCase):
     def test_cookie_banner_is_not_a_description(self):
@@ -90,7 +93,7 @@ class VibesAndTech(unittest.TestCase):
 
 GOOD_TEXT = ("I grow tomatoes, beans and far too many herbs on a tiny city balcony, and this journal is where I write down "
              "what worked, what failed and what the pigeons stole this week. ") * 8
-def good_html(title="Balcony Tomato Journal", desc="A slow, hand-written journal about growing tomatoes and herbs on a tiny city balcony.", body=GOOD_TEXT, extra=""):
+def good_html(title="Balcony Tomato Garden", desc="A slow, hand-written garden about growing tomatoes and herbs on a tiny city balcony.", body=GOOD_TEXT, extra=""):
     return (f'<html lang="en"><head><title>{title}</title><meta name="description" content="{desc}"></head><body>'
             f'<h1>{title}</h1><p>{body}</p>{extra}</body></html>')
 
@@ -139,6 +142,10 @@ class QualityGates(unittest.TestCase):
     def test_parked_domain_rejected(self):
         h = good_html(extra="<p>This domain is for sale. Powered by sedoparking.</p>")
         self.assertEqual(crawl.junk_reason(page(h), h), "parked")
+    def test_corporate_financial_page_rejected(self):
+        h = good_html(title="Google Pay", desc="A payment service for bank account holders.",
+                      body="Visa credit card holders can use a smartphone with NFC enabled to make payments.")
+        self.assertEqual(crawl.junk_reason(page(h), h), "corporate / financial")
 
 class LazyTitles(unittest.TestCase):
     def test_generic_titles_rejected(self):
@@ -171,6 +178,9 @@ class StrictCategories(unittest.TestCase):
     def test_clear_category_accepted(self):
         r = crawl.strict_category("Pixel Garden", "A gallery of paintings and illustration by an artist", ["Illustration gallery"], "painting drawing", "pixel.garden")
         self.assertEqual(r[0], "Art")
+    def test_fun_only_categories_rejected(self):
+        self.assertIsNone(crawl.strict_category("My Blog", "A personal journal about education and essays", ["Journal"], "education", "blog.example"))
+        self.assertEqual(crawl.strict_category("Creative Synth", "A playful browser instrument for making sound", ["Synth"], "canvas", "synth.example")[0], "Creative")
 
 class SelfHealing(unittest.TestCase):
     def test_casino_takeover_detected(self):
@@ -197,6 +207,20 @@ class Sourcing(unittest.TestCase):
         self.assertIn("https://me.net/blogroll", pages); self.assertNotIn("https://me.net/shop", pages)
     def test_run_cap_is_small(self):
         self.assertTrue(30 <= crawl.MAX_NEW <= 50)
+    def test_discovery_registry_has_hundreds_of_sources(self):
+        self.assertGreaterEqual(len(crawl.DISCOVERY_HUBS), 100)
+        self.assertEqual(len({u for u, _ in crawl.DISCOVERY_HUBS}), len(crawl.DISCOVERY_HUBS))
+
+class CatalogCuration(unittest.TestCase):
+    def test_prune_removes_non_fun_blog_and_unsafe_entries(self):
+        sites = [
+            {"url": "https://fun.example", "title": "Tiny Game", "description": "A playful browser puzzle", "category": "Games", "status": "ok"},
+            {"url": "https://blog.example", "title": "My Blog", "description": "A personal journal and essays", "category": "Developer", "status": "ok"},
+            {"url": "https://school.example", "title": "Online Course", "description": "A university tutorial", "category": "Technology", "status": "ok"},
+            {"url": "https://adult.example", "title": "Adult Art", "description": "NSFW art", "category": "Art", "status": "ok"},
+        ]
+        out = crawl.catalog_prune(sites)
+        self.assertEqual([x["url"] for x in out], ["https://fun.example"])
 
 import votes
 class HallOfFame(unittest.TestCase):
@@ -238,6 +262,9 @@ class SafetyShield(unittest.TestCase):
 
     def test_clean_words_pass(self):
         for x in ["A class on assembly and passwords", "Pixel art gallery of cute cats", "Dickens novels archive", "Classic arcade games"]:
+            self.assertFalse(crawl.unsafe_text(x), x)
+    def test_identity_terms_are_not_treated_as_adult_content(self):
+        for x in ["A queer art gallery", "A gay pixel art festival", "A transgender game jam"]:
             self.assertFalse(crawl.unsafe_text(x), x)
     def test_button_copy_not_a_description(self):
         self.assertEqual(crawl.tidy_description("Add my button! (click it to copy the code) for your site", "X"), "")
