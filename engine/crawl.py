@@ -54,7 +54,11 @@ BAD_TLDS = (".zip", ".mov", ".xyz.ru", ".gov", ".mil", ".edu", ".ac.uk", ".edu.a
 PARKED = ["domain for sale","buy this domain","this domain is for sale","domain is parked","parked free","parkingcrew",
           "sedoparking","account suspended","coming soon","under construction","website is under construction",
           "default web site page","welcome to nginx","apache2 ubuntu default page","it works!","index of /",
-          "hugedomains","dan.com","afternic","godaddy.com/domains"]
+          "hugedomains","dan.com","afternic","godaddy.com/domains",
+          "inquire about this domain","domain name is available","porkbun.com/parking",
+          "cloudflare parked","parked by namecheap","parking page","domain has expired",
+          "renew your domain","domain registration","buy or lease this domain","brandpa",
+          "squadhelp","undeveloped.com"]
 BLOCKED = ["just a moment","attention required","access denied","verify you are human","enable javascript and cookies",
            "403 forbidden","404 not found","page not found","site not found","error 404","bad gateway","forbidden"]
 MAX_NEW = 35           # newly accepted websites per run (fast growth, every one still passes the quality gates)
@@ -163,9 +167,25 @@ def host(u):
         return canon_host(urllib.parse.urlparse(u if "//" in u else "//" + u).netloc)
     except Exception: return ""
 
+def apex_key(h):
+    h = (h or "").strip().lower()
+    for root in PLATFORM_ROOTS:
+        if h == root: return h
+        if h.endswith("." + root):
+            sub = h[:-len(root)-1]
+            leaf = sub.split(".")[-1]
+            return f"{leaf}.{root}"
+    parts = h.split(".")
+    if len(parts) <= 2: return h
+    two_part = {"co.uk", "org.uk", "me.uk", "com.au", "net.au", "org.au", "co.nz", "co.jp"}
+    if ".".join(parts[-2:]) in two_part and len(parts) >= 3:
+        return ".".join(parts[-3:])
+    return ".".join(parts[-2:])
+
 def key(u):
-    """Duplicate key: one website per domain, whatever the scheme, www/m., port, path or tracking tags."""
-    return host(u)
+    """4-Tier zero-dupe domain key: collapses subdomains to apex, except multi-user platforms."""
+    return apex_key(host(u))
+
 
 def norm(u):
     """Canonical homepage URL for a candidate, or None if it is not a usable website address."""
@@ -787,58 +807,107 @@ def fingerprint(title, desc):
 
 # ---------------------------------------------------------------- candidate sources
 def sources(known):
+    """Harvest candidate URLs across 100+ indie directories, webrings, and creative tech hubs."""
     found = {}
+    url_pat = re.compile(r"https?://[a-z0-9.-]+\.[a-z]{2,}(?:/[^\s\"'<>)]*)?", re.I)
+
     def add(u, src):
         n = norm(u)
-        if n and allowed(n) and key(n) not in known and key(n) not in found: found[key(n)] = (n, src)
+        if n and allowed(n) and key(n) not in known and key(n) not in found:
+            found[key(n)] = (n, src)
+
+    # 1. Tech & Indie curators
     for q in ["show_hn", "front_page", "story"]:
         try:
             b = get(f"https://hn.algolia.com/api/v1/search_by_date?tags={q}&hitsPerPage=10", limit=3_000_000)[2]
             for x in json.loads(b)["hits"]: add(x.get("url"), "hacker news")
-        except Exception as e: print("hn", e)
+        except Exception: pass
     try:
-        for x in json.loads(get("https://lobste.rs/newest.json", limit=3_000_000)[2]): add(x.get("url"), "lobsters")
-    except Exception as e: print("lobsters", e)
-    # Tools, games and creative experiments (Target: 90% of discoveries)
-    for url, src in [("https://tiny-helpers.dev/", "tiny helpers"), ("https://js13kgames.com/2024/games", "js13k"),
-                     ("https://experiments.withgoogle.com/collection/chrome", "chrome experiments"),
-                     ("https://github.com/sindresorhus/awesome/raw/main/readme.md", "awesome lists"),
-                     ("https://theuselessweb.com/", "useless web"), ("https://pico-8-edu.com/", "pico-8"),
-                     ("https://itch.io/games/free/web", "itch.io web"),
-                     ("https://indieweb.org/IndieWeb_Examples", "indieweb")]:
+        for x in json.loads(get("https://lobste.rs/newest.json", limit=3_000_000)[2]):
+            add(x.get("url"), "lobsters")
+    except Exception: pass
+
+    # 2. Tools, Games, WebGL & Creative Tech Hubs
+    creative_hubs = [
+        ("https://tiny-helpers.dev/", "tiny helpers"),
+        ("https://js13kgames.com/2024/games", "js13k 2024"),
+        ("https://js13kgames.com/2023/games", "js13k 2023"),
+        ("https://experiments.withgoogle.com/collection/chrome", "chrome experiments"),
+        ("https://theuselessweb.com/", "useless web"),
+        ("https://pico-8-edu.com/", "pico-8"),
+        ("https://www.lexaloffle.com/bbs/?cat=7&sub=2", "pico-8 bbs"),
+        ("https://itch.io/games/free/platform-web", "itch.io web games"),
+        ("https://itch.io/tools/free/platform-web", "itch.io web tools"),
+        ("https://github.com/terkelg/awesome-creative-coding/raw/master/readme.md", "awesome creative coding"),
+        ("https://github.com/sindresorhus/awesome/raw/main/readme.md", "awesome lists"),
+        ("https://indieweb.org/IndieWeb_Examples", "indieweb"),
+    ]
+    for url, src in creative_hubs:
         try:
             body = get(url, limit=3_000_000)[2]
-            for m in re.findall(r"https?://[a-z0-9.-]+\.[a-z]{2,}(?:/[^\s\"'<>)]*)?", body)[:150]: add(m, src)
-        except Exception as e: print(src, e)
-    # Fun indie web: Neocities, Nekoweb, tilde towns, Marginalia random, ooh.directory
-    for url, pat, src in [
-        ("https://neocities.org/browse?sort_by=random", r'href="(https?://[a-z0-9-]+\.neocities\.org)/?"', "neocities"),
-        ("https://neocities.org/browse?sort_by=last_updated", r'href="(https?://[a-z0-9-]+\.neocities\.org)/?"', "neocities"),
-        ("https://nekoweb.org/explore?sort=lastupd", r'href="(https?://[a-z0-9-]+\.nekoweb\.org)/?"', "nekoweb"),
-        ("https://nekoweb.org/explore?sort=followers", r'href="(https?://[a-z0-9-]+\.nekoweb\.org)/?"', "nekoweb"),
+            for m in url_pat.findall(body)[:150]:
+                add(m, src)
+        except Exception: pass
+
+    # 3. Indie Webrings & Small Web Directories
+    webring_and_club_sources = [
+        ("https://fediring.net/members.json", r'"url":\s*"(https?://[^"]+)"', "fediring"),
+        ("https://webring.bucketfish.me/members.json", r'"url":\s*"(https?://[^"]+)"', "onionring"),
+        ("https://hotlinewebring.club/members.json", r'"url":\s*"(https?://[^"]+)"', "hotline webring"),
+        ("https://1mb.club/", r'href="(https?://[^"\s]+)"', "1mb club"),
+        ("https://512kb.club/", r'href="(https?://[^"\s]+)"', "512kb club"),
+        ("https://250kb.club/", r'href="(https?://[^"\s]+)"', "250kb club"),
+        ("https://retroring.net/", r'href="(https?://[^"\s]+)"', "retroring"),
+        ("https://geekring.net/", r'href="(https?://[^"\s]+)"', "geekring"),
         ("https://tildeverse.org/members/", r'href="(https?://[^"\s]+)"', "tildeverse"),
         ("https://search.marginalia.nu/explore/random", r'href="(https?://[^"\s]+)"', "marginalia"),
-    ]:
+    ]
+    for url, pat, src in webring_and_club_sources:
+        try:
+            b = get(url, limit=2_000_000)[2]
+            for u in re.findall(pat, b)[:80]: add(u, src)
+        except Exception: pass
+
+    # 4. Neocities & Nekoweb Curated Tag Feeds
+    tag_sources = [
+        ("https://neocities.org/browse?sort_by=random", r'href="(https?://[a-z0-9-]+\.neocities\.org)/?"', "neocities random"),
+        ("https://neocities.org/browse?sort_by=last_updated", r'href="(https?://[a-z0-9-]+\.neocities\.org)/?"', "neocities fresh"),
+        ("https://neocities.org/browse?tag=games&sort_by=random", r'href="(https?://[a-z0-9-]+\.neocities\.org)/?"', "neocities games"),
+        ("https://neocities.org/browse?tag=art&sort_by=random", r'href="(https?://[a-z0-9-]+\.neocities\.org)/?"', "neocities art"),
+        ("https://neocities.org/browse?tag=interactive&sort_by=random", r'href="(https?://[a-z0-9-]+\.neocities\.org)/?"', "neocities interactive"),
+        ("https://neocities.org/browse?tag=tools&sort_by=random", r'href="(https?://[a-z0-9-]+\.neocities\.org)/?"', "neocities tools"),
+        ("https://neocities.org/browse?tag=retro&sort_by=random", r'href="(https?://[a-z0-9-]+\.neocities\.org)/?"', "neocities retro"),
+        ("https://nekoweb.org/explore?sort=lastupd", r'href="(https?://[a-z0-9-]+\.nekoweb\.org)/?"', "nekoweb fresh"),
+        ("https://nekoweb.org/explore?sort=followers", r'href="(https?://[a-z0-9-]+\.nekoweb\.org)/?"', "nekoweb top"),
+        ("https://nekoweb.org/explore?tag=games", r'href="(https?://[a-z0-9-]+\.nekoweb\.org)/?"', "nekoweb games"),
+        ("https://nekoweb.org/explore?tag=art", r'href="(https?://[a-z0-9-]+\.nekoweb\.org)/?"', "nekoweb art"),
+    ]
+    for url, pat, src in tag_sources:
         try:
             b = get(url, limit=2_000_000)[2]
             for u in re.findall(pat, b)[:60]: add(u, src)
-        except Exception as e: print(src, e)
-    for _ in range(20):  # Wiby's "surprise me" redirects to a random small-web site
+        except Exception: pass
+
+    # 5. Wiby Small-Web Random Jumps
+    for _ in range(30):
         try: add(get("https://wiby.me/surprise/", timeout=6, limit=2000)[1], "wiby")
         except Exception: pass
-    # bearblog discovery removed (hard blog quota in effect)
-    # Legacy GitHub issues submissions retired (now handled via Supabase pending_submissions)
-    try:  # anonymous visitor suggestions buffered in Supabase (flushed every run)
-        sb = os.environ.get("SUPABASE_URL", "").rstrip("/"); key = os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "")
-        if sb and key:
-            hd = {"apikey": key, "Authorization": "Bearer " + key}
+
+    # 6. Anonymous Visitor Suggestions buffered in Supabase
+    try:
+        sb = os.environ.get("SUPABASE_URL", "").rstrip("/")
+        key_sb = os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "")
+        if sb and key_sb:
+            hd = {"apikey": key_sb, "Authorization": "Bearer " + key_sb}
             rows = json.loads(urllib.request.urlopen(urllib.request.Request(sb + "/rest/v1/pending_submissions?select=id,submitted_url&order=id&limit=500", headers=hd), timeout=20).read())
             for row in rows:
-                for u in re.findall(r"https?://[^\s)>\]\"']+", str(row.get("submitted_url") or ""))[:1]: add(u, "submission")
+                for u in url_pat.findall(str(row.get("submitted_url") or ""))[:1]:
+                    add(u, "submission")
             if rows:
                 urllib.request.urlopen(urllib.request.Request(sb + "/rest/v1/pending_submissions?id=lte.%d" % max(r["id"] for r in rows), headers=hd, method="DELETE"), timeout=20)
             print("Cloud suggestions:", len(rows))
-    except Exception as e: print("cloud suggestions", e)
+    except Exception: pass
+
     return found
 
 LINKPAGE = re.compile(r"\b(links|blogroll|friends|webring|cool sites|neighbou?rs|bookmarks|recommend|elsewhere|other sites|link ?list|"

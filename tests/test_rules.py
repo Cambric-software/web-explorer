@@ -229,6 +229,13 @@ class SafetyShield(unittest.TestCase):
     def test_profanity_blocked(self):
         for x in ["Cool ass website", "this hellhole rollercoaster", "what the fuck"]:
             self.assertTrue(crawl.unsafe_text(x), x)
+    def test_apex_key_collapses_subdomains_except_platforms(self):
+        self.assertEqual(crawl.key("https://blog.example.com"), "example.com")
+        self.assertEqual(crawl.key("https://www.example.com"), "example.com")
+        self.assertEqual(crawl.key("https://alice.neocities.org"), "alice.neocities.org")
+        self.assertEqual(crawl.key("https://bob.neocities.org"), "bob.neocities.org")
+        self.assertEqual(crawl.key("https://mygame.nekoweb.org"), "mygame.nekoweb.org")
+
     def test_clean_words_pass(self):
         for x in ["A class on assembly and passwords", "Pixel art gallery of cute cats", "Dickens novels archive", "Classic arcade games"]:
             self.assertFalse(crawl.unsafe_text(x), x)
