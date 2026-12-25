@@ -30,6 +30,15 @@ def tally(issues, known):
                 s = score.setdefault(known[url], {"score": 0, "voters": 0}); s["score"] += n; s["voters"] += 1
     return score, len(per_user)
 
+def prune_ledger(ledger, known):
+    """Keep only valid votes for websites still present in the catalog."""
+    clean = {}
+    for device, votes in ledger.items():
+        if not isinstance(votes, dict): continue
+        current = {url: n for url, n in votes.items() if url in known and n in ALLOWED}
+        if current: clean[device] = current
+    return clean
+
 LEDGER = Path("docs/data/cloud_ledger.json")
 
 def cloud(path, method="GET"):
@@ -43,6 +52,7 @@ def cloud_votes(known):
     """Pull the buffered anonymous votes, fold them into the ledger (one vote per device per site), then empty the buffer."""
     import hashlib
     ledger = json.loads(LEDGER.read_text()) if LEDGER.exists() else {}
+    ledger = prune_ledger(ledger, known)
     try: rows = cloud("pending_votes?select=id,explorer_id,site_url,vote&order=id&limit=5000") or []
     except Exception as e: print("cloud votes", e); rows = []
     for r in rows:
@@ -70,6 +80,7 @@ def main():
     for votes in cloud_votes(known).values():
         voters += 1
         for url, n in votes.items():
+            if url not in known: continue
             s = score.setdefault(known[url], {"score": 0, "voters": 0})
             s["score"] += n
             s["voters"] += 1

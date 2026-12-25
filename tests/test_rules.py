@@ -272,6 +272,13 @@ class HallOfFame(unittest.TestCase):
         self.assertEqual((score["https://a.com"]["score"], voters), (6, 2))
     def test_made_up_vote_values_ignored(self):
         self.assertEqual(votes.parse("+100 https://a.com"), {})
+    def test_removed_site_votes_are_pruned_from_cloud_ledger(self):
+        known = {"https://kept.example": "https://kept.example"}
+        ledger = {"device-a": {"https://tilde.green": 3, "https://kept.example": 1},
+                  "device-b": {"https://tilde.green": 1},
+                  "device-c": None}
+        self.assertEqual(votes.prune_ledger(ledger, known),
+                         {"device-a": {"https://kept.example": 1}})
 
 
 class PlayfulSites(unittest.TestCase):
