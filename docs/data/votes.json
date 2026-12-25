@@ -1,11 +1,7 @@
 {
- "voters": 2,
+ "voters": 1,
  "sites": {
   "https://wiby.me": {
-   "score": 1,
-   "voters": 1
-  },
-  "https://tilde.green": {
    "score": 1,
    "voters": 1
   }
