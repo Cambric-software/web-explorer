@@ -14,13 +14,13 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: python -m unittest discover -s tests
-      - run: node --test tests/*.test.cjs
       - name: Install screenshot quality tools
         run: |
           sudo apt-get update
           sudo apt-get install -y tesseract-ocr
           python -m pip install Pillow
+      - run: python -m unittest discover -s tests
+      - run: node --test tests/*.test.cjs
       - run: python engine/crawl.py
         env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}", SUPABASE_URL: "https://wcqoaxkbyeavqjbyxdsg.supabase.co", SUPABASE_SERVICE_ROLE_KEY: "${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}"}
       - run: python engine/votes.py
