@@ -10,7 +10,7 @@
     $('#warp').value=y;$('#warp-label').textContent=eraName(y);
     const n=SITES.filter(s=>!window.WARP||(Number(s.first_seen)>0&&Number(s.first_seen)<=window.WARP)).length;
     $('#warp-count').textContent=window.WARP?`${n} websites already existed in ${y}`:'';
-    if(save)store.set('warp',y);seen.clear()}
+    if(save)store.set('warp',y);seen.clear();if(location.hash==='#browse')browse()}
   $('#warp').oninput=e=>setWarp(e.target.value);
   $('#warp-reset').onclick=()=>setWarp(NOW);
   // ---------------- Vibe Journeys

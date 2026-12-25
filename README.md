@@ -69,7 +69,8 @@ Built by **Cambric Software & Hardware Studios**. Founder: Asser Karim.
 
 **Browsing**
 - Search by name, description, and address; filter by category (with
-  counts), language, and era; sort by newest, A–Z, or oldest archived.
+  counts), language, era, vibe, technology, feed availability, and tending
+  freshness; sort by newest, A–Z, or oldest archived.
 - A real preview picture and an "online since" year from the Internet Archive.
 - A graveyard of websites that stopped working.
 - **Stumble Bar**: preview a website inside the page with Next, Gem, and
