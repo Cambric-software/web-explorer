@@ -12096,59 +12096,6 @@
    "screenshot_file": "6e2e0d22794f4d5f20c6.jpg"
   },
   {
-   "url": "https://v-ger.neocities.org",
-   "source": "neocities audio",
-   "status": "ok",
-   "review": "unreviewed",
-   "added": "2026-12-27",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "v-ger.neocities.org"
-   ],
-   "lang": "en",
-   "load_time": 0.07,
-   "https": true,
-   "words": 3037,
-   "embed": true,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "Neocities",
-    "Hand-coded"
-   ],
-   "vector": [
-    0.1,
-    0.05,
-    0,
-    0.05,
-    0.3,
-    0.3,
-    0.1,
-    1,
-    0.55,
-    0.77,
-    0.15,
-    0.85,
-    1,
-    0.75,
-    0,
-    0.85
-   ],
-   "title": "V.GER's corner",
-   "description": "You thought it would be a list of things that I like to do? Okay, here we go:",
-   "category": "Retro",
-   "confidence": 0.8,
-   "tags": [],
-   "fingerprint": "vgerscorneryouthoughtitwouldbealistofthingsthatiliketodookayherewego",
-   "vibes": [
-    "deep read",
-    "retro"
-   ],
-   "archive_checked": "2026-12-27",
-   "first_seen": 2026,
-   "screenshot_file": "1e2c5eccb6858a5e40c9.jpg"
-  },
-  {
    "url": "https://lumpbrain.neocities.org",
    "source": "neocities rpg",
    "status": "ok",
