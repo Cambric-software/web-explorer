@@ -34,7 +34,7 @@
    "vector": [
     0.22,
     0.3,
-    0,
+    0.0,
     0.3,
     0.2,
     0.1,
@@ -44,14 +44,14 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "first_seen": 2018,
    "lang": "?",
-   "load_time": 0.39,
+   "load_time": 0.22,
    "safety_checked": "2026-12-28"
   },
   {
@@ -70,7 +70,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "4670bacbdcc51b4eaaaf.jpg",
-   "load_time": 0.14,
+   "load_time": 0.07,
    "https": true,
    "words": 348,
    "embed": true,
@@ -92,9 +92,9 @@
     0.15,
     0.3,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -127,7 +127,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.7,
     0.1,
     0.3,
@@ -137,9 +137,9 @@
     0.15,
     0.3,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -152,12 +152,12 @@
    "review": "verified",
    "added": "2026-11-16",
    "checked": "2026-12-28",
-   "fails": 1,
+   "fails": 0,
    "aliases": [
     "jono.fyi"
    ],
    "lang": "en",
-   "load_time": 0.44,
+   "load_time": 3.08,
    "https": true,
    "words": 95,
    "embed": true,
@@ -168,7 +168,7 @@
    "vector": [
     0.1,
     0.3,
-    0,
+    0.0,
     0.95,
     0.1,
     0.1,
@@ -178,9 +178,9 @@
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "title": "Artistic & Studio Work of Jono",
@@ -217,7 +217,7 @@
     "alserkal.online"
    ],
    "lang": "en",
-   "load_time": 0.11,
+   "load_time": 0.22,
    "https": true,
    "words": 89,
    "embed": true,
@@ -229,7 +229,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.7,
     0.1,
     0.1,
@@ -239,9 +239,9 @@
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.4,
-    0,
+    0.0,
     0.85
    ],
    "title": "Be Inspired At Alserkal Avenue",
@@ -292,7 +292,7 @@
    "vector": [
     0.1,
     0.3,
-    0,
+    0.0,
     0.2,
     0.1,
     0.1,
@@ -302,14 +302,14 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "first_seen": 2008,
    "lang": "en",
-   "load_time": 0.59,
+   "load_time": 0.47,
    "safety_checked": "2026-12-28"
   },
   {
@@ -345,7 +345,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -355,14 +355,14 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "first_seen": 2023,
    "lang": "en",
-   "load_time": 0.22,
+   "load_time": 0.1,
    "safety_checked": "2026-12-28"
   },
   {
@@ -381,7 +381,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "65292fd87733d7e971af.jpg",
-   "load_time": 0.14,
+   "load_time": 0.11,
    "https": true,
    "words": 187,
    "embed": true,
@@ -392,7 +392,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -402,9 +402,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.4,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25",
@@ -422,7 +422,7 @@
     "abcdinamo.com"
    ],
    "lang": "en",
-   "load_time": 1.27,
+   "load_time": 1.16,
    "https": true,
    "words": 549,
    "embed": false,
@@ -433,7 +433,7 @@
    "vector": [
     0.22,
     0.05,
-    0,
+    0.0,
     0.8,
     0.2,
     0.1,
@@ -443,9 +443,9 @@
     0.05,
     0.3,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "title": "Dinamo Typefaces",
@@ -475,7 +475,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 6,
+   "fails": 7,
    "https": true,
    "words": 293,
    "embed": false,
@@ -535,7 +535,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "1850cf80c40d12871cc9.jpg",
-   "load_time": 0.25,
+   "load_time": 0.29,
    "https": true,
    "words": 621,
    "embed": false,
@@ -547,7 +547,7 @@
    "vector": [
     0.1,
     0.42,
-    0,
+    0.0,
     0.3,
     0.3,
     0.1,
@@ -557,9 +557,9 @@
     0.05,
     0.15,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25",
@@ -581,7 +581,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "93eac631a2469a7866fd.jpg",
-   "load_time": 0.43,
+   "load_time": 0.33,
    "https": true,
    "words": 734,
    "embed": true,
@@ -593,7 +593,7 @@
    "vector": [
     0.84,
     0.05,
-    0,
+    0.0,
     0.25,
     0.3,
     0.1,
@@ -603,9 +603,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.4,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -644,7 +644,7 @@
    "vector": [
     0.1,
     0.17,
-    0,
+    0.0,
     0.8,
     0.1,
     0.1,
@@ -654,16 +654,16 @@
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "first_seen": 2015,
    "feed_url": "https://inconvergent.net/atom.xml",
    "last_tended": "2025-07-18",
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.22,
    "safety_checked": "2026-12-28"
   },
   {
@@ -682,7 +682,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "92689b01e95551538001.jpg",
-   "load_time": 0.1,
+   "load_time": 0.12,
    "https": true,
    "words": 1134,
    "embed": true,
@@ -694,7 +694,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.7,
     0.4,
     0.3,
@@ -704,9 +704,9 @@
     0.15,
     0.3,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -721,7 +721,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 86,
+   "fails": 87,
    "https": true,
    "words": 150,
    "embed": true,
@@ -777,7 +777,7 @@
     "ncm.org.au"
    ],
    "lang": "en",
-   "load_time": 0.29,
+   "load_time": 0.24,
    "https": true,
    "words": 366,
    "embed": true,
@@ -789,7 +789,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.15,
     0.2,
     0.1,
@@ -799,9 +799,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.4,
-    0,
+    0.0,
     0.7
    ],
    "title": "National Communication Museum",
@@ -830,7 +830,7 @@
     "vexy.art"
    ],
    "lang": "en",
-   "load_time": 0.19,
+   "load_time": 0.28,
    "https": true,
    "words": 516,
    "embed": true,
@@ -842,7 +842,7 @@
    "vector": [
     0.1,
     0.17,
-    0,
+    0.0,
     0.8,
     0.1,
     0.1,
@@ -852,9 +852,9 @@
     0.05,
     0.45,
     0.85,
-    1,
+    1.0,
     0.4,
-    0,
+    0.0,
     0.85
    ],
    "title": "Pixels become lines.Lines become art.",
@@ -886,7 +886,7 @@
     "studioqs45.com"
    ],
    "lang": "en",
-   "load_time": 0.78,
+   "load_time": 0.65,
    "https": true,
    "words": 148,
    "embed": true,
@@ -907,9 +907,9 @@
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "title": "re: serial experiments",
@@ -944,7 +944,7 @@
     "sdlatinofilm.com"
    ],
    "lang": "en",
-   "load_time": 0.77,
+   "load_time": 0.54,
    "https": true,
    "words": 200,
    "embed": true,
@@ -957,7 +957,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.8,
     0.1,
     0.1,
@@ -967,9 +967,9 @@
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.4,
-    0,
+    0.0,
     0.85
    ],
    "title": "SDLFF - San Diego Latino Film Festival",
@@ -1000,7 +1000,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -1019,7 +1019,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 88,
+   "fails": 89,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1096,7 +1096,7 @@
    "vector": [
     0.1,
     0.3,
-    0,
+    0.0,
     0.2,
     0.1,
     0.1,
@@ -1106,15 +1106,15 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "first_seen": 2011,
    "robot_note": "unreachable (2026-12-20)",
    "lang": "?",
-   "load_time": 0.69,
+   "load_time": 0.46,
    "safety_checked": "2026-12-28"
   },
   {
@@ -1150,7 +1150,7 @@
    "vector": [
     0.1,
     0.3,
-    0,
+    0.0,
     0.85,
     0.1,
     0.1,
@@ -1160,9 +1160,9 @@
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "first_seen": 2004,
@@ -1186,7 +1186,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "26b595bb3ac561977831.jpg",
-   "load_time": 0.51,
+   "load_time": 0.75,
    "https": true,
    "words": 1515,
    "embed": true,
@@ -1207,9 +1207,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.4,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25",
@@ -1248,7 +1248,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.3,
     0.1,
@@ -1258,14 +1258,14 @@
     0.05,
     0.15,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "first_seen": 2013,
    "lang": "?",
-   "load_time": 0.31,
+   "load_time": 0.29,
    "safety_checked": "2026-12-28"
   },
   {
@@ -1284,7 +1284,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "4f97e6442a1952d0f7a8.jpg",
-   "load_time": 0.24,
+   "load_time": 0.08,
    "https": true,
    "words": 3012,
    "embed": true,
@@ -1302,14 +1302,14 @@
     0.3,
     0.3,
     0.1,
-    1,
+    1.0,
     0.2,
     0.15,
     0.15,
     0.85,
-    1,
+    1.0,
     0.75,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25"
@@ -1330,7 +1330,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "7817a718da77de155b5a.jpg",
-   "load_time": 0.44,
+   "load_time": 0.15,
    "https": true,
    "words": 1018,
    "embed": true,
@@ -1341,7 +1341,7 @@
    "vector": [
     0.1,
     0.3,
-    0,
+    0.0,
     0.95,
     0.3,
     0.1,
@@ -1351,9 +1351,9 @@
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -1375,7 +1375,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "ac6fd947e58c5bb72fac.jpg",
-   "load_time": 0.24,
+   "load_time": 0.18,
    "https": true,
    "words": 343,
    "embed": true,
@@ -1386,7 +1386,7 @@
    "vector": [
     0.6,
     0.05,
-    0,
+    0.0,
     0.15,
     0.6,
     0.1,
@@ -1396,9 +1396,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25",
@@ -1414,7 +1414,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 91,
+   "fails": 92,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1474,7 +1474,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "e3968c0ccc254017fe67.jpg",
-   "load_time": 0.12,
+   "load_time": 0.19,
    "https": true,
    "words": 68,
    "embed": true,
@@ -1486,7 +1486,7 @@
    "vector": [
     0.1,
     0.3,
-    0,
+    0.0,
     0.2,
     0.2,
     0.1,
@@ -1496,9 +1496,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.4,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25",
@@ -1520,7 +1520,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "6f869f3cfe117b6aafdb.jpg",
-   "load_time": 0.14,
+   "load_time": 0.2,
    "https": true,
    "words": 65,
    "embed": true,
@@ -1541,9 +1541,9 @@
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -1560,7 +1560,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -1579,7 +1579,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 91,
+   "fails": 92,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1639,7 +1639,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "4e15e2fc0ffa67c3e452.jpg",
-   "load_time": 0.29,
+   "load_time": 0.31,
    "https": true,
    "words": 558,
    "embed": true,
@@ -1650,7 +1650,7 @@
    "vector": [
     0.1,
     0.3,
-    0,
+    0.0,
     0.4,
     0.3,
     0.1,
@@ -1660,9 +1660,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25",
@@ -1680,13 +1680,13 @@
    "checked": "2026-12-28",
    "fails": 0,
    "https": true,
-   "words": 57,
+   "words": 84,
    "embed": true,
    "locked": true,
    "brick": true,
    "tech": [
-    "Hand-coded",
-    "No JavaScript"
+    "jQuery",
+    "Hand-coded"
    ],
    "vibes": [
     "relaxing",
@@ -1702,24 +1702,24 @@
    "vector": [
     0.1,
     0.05,
-    0,
-    0.05,
+    0.15,
+    0.7,
     0.1,
     0.1,
-    0.1,
-    0.219,
+    0.2,
+    0.228,
     0.2,
     0.05,
-    0.15,
+    0.3,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
-    0.7
+    0.0,
+    0.85
    ],
    "first_seen": 2015,
-   "lang": "?",
-   "load_time": 0.17,
+   "lang": "en",
+   "load_time": 0.2,
    "safety_checked": "2026-12-28"
   },
   {
@@ -1755,7 +1755,7 @@
    "vector": [
     0.1,
     0.54,
-    0,
+    0.0,
     0.3,
     0.1,
     0.1,
@@ -1765,9 +1765,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "first_seen": 2013,
@@ -1810,7 +1810,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -1820,14 +1820,14 @@
     0.15,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.7
    ],
    "first_seen": 2021,
    "lang": "en",
-   "load_time": 0.06,
+   "load_time": 0.08,
    "safety_checked": "2026-12-28"
   },
   {
@@ -1846,7 +1846,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "c385c5da8e32f9e0de79.jpg",
-   "load_time": 0.41,
+   "load_time": 0.34,
    "https": true,
    "words": 1314,
    "embed": true,
@@ -1858,7 +1858,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.15,
     0.3,
     0.1,
@@ -1868,9 +1868,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25",
@@ -1886,7 +1886,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 82,
+   "fails": 83,
    "https": true,
    "words": 150,
    "embed": true,
@@ -1964,7 +1964,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -1974,14 +1974,14 @@
     0.05,
     0.15,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "first_seen": 2012,
    "lang": "en",
-   "load_time": 1.74,
+   "load_time": 2.16,
    "safety_checked": "2026-12-28"
   },
   {
@@ -2000,7 +2000,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "6fe75aa7a39b314e939b.jpg",
-   "load_time": 0.53,
+   "load_time": 0.34,
    "https": true,
    "words": 125,
    "embed": true,
@@ -2012,7 +2012,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -2022,9 +2022,9 @@
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25",
@@ -2042,7 +2042,7 @@
     "mingei.org"
    ],
    "lang": "en",
-   "load_time": 0.7,
+   "load_time": 0.73,
    "https": true,
    "words": 295,
    "embed": false,
@@ -2053,7 +2053,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.25,
     0.1,
     0.1,
@@ -2063,9 +2063,9 @@
     0.05,
     0.15,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "title": "Mingei International Museum",
@@ -2098,7 +2098,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 82,
+   "fails": 83,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2152,7 +2152,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 81,
+   "fails": 82,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2212,7 +2212,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "35e69e5cd59b22717d01.jpg",
-   "load_time": 0.41,
+   "load_time": 0.45,
    "https": true,
    "words": 70,
    "embed": false,
@@ -2223,7 +2223,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -2233,9 +2233,9 @@
     0.05,
     0.15,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25",
@@ -2252,14 +2252,14 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 1,
+   "fails": 0,
    "locked": true,
    "brick": true,
    "confidence": 1,
    "screenshot_file": "bf6386ec7584858c5ad4.jpg",
-   "load_time": 0.4,
+   "load_time": 0.25,
    "https": true,
-   "words": 658,
+   "words": 650,
    "embed": true,
    "safety_checked": "2026-12-28",
    "tech": [
@@ -2270,19 +2270,19 @@
    "vector": [
     0.1,
     0.3,
-    0,
+    0.0,
     0.2,
     0.3,
     0.1,
     0.45,
-    0.419,
+    0.417,
     0.5,
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25",
@@ -2304,7 +2304,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "d72d1f4f16c0997638b7.jpg",
-   "load_time": 0.4,
+   "load_time": 0.31,
    "https": true,
    "words": 91,
    "embed": true,
@@ -2315,7 +2315,7 @@
    "vector": [
     0.1,
     0.3,
-    0,
+    0.0,
     0.2,
     0.1,
     0.1,
@@ -2325,9 +2325,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25"
@@ -2365,7 +2365,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.2,
     0.1,
@@ -2375,14 +2375,14 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "first_seen": 2012,
    "lang": "?",
-   "load_time": 0.55,
+   "load_time": 0.47,
    "safety_checked": "2026-12-28"
   },
   {
@@ -2395,7 +2395,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 82,
+   "fails": 83,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2449,7 +2449,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 82,
+   "fails": 83,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2509,7 +2509,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "d8e5f37b27e724d4a585.jpg",
-   "load_time": 0.61,
+   "load_time": 0.57,
    "https": true,
    "words": 389,
    "embed": true,
@@ -2521,7 +2521,7 @@
    "vector": [
     0.6,
     0.05,
-    0,
+    0.0,
     0.05,
     0.6,
     0.1,
@@ -2531,9 +2531,9 @@
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25",
@@ -2555,7 +2555,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "039016862fa99d6cbe5a.jpg",
-   "load_time": 0.17,
+   "load_time": 0.18,
    "https": true,
    "words": 210,
    "embed": true,
@@ -2567,7 +2567,7 @@
    "vector": [
     0.1,
     0.89,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -2577,9 +2577,9 @@
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -2600,7 +2600,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "8865f15d7c78c65ea15c.jpg",
-   "load_time": 0.17,
+   "load_time": 0.11,
    "https": true,
    "words": 194,
    "embed": true,
@@ -2612,7 +2612,7 @@
    "vector": [
     0.1,
     0.89,
-    0,
+    0.0,
     0.15,
     0.1,
     0.1,
@@ -2622,9 +2622,9 @@
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -2645,7 +2645,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "3b9476d83722387c9991.jpg",
-   "load_time": 1.57,
+   "load_time": 1.25,
    "https": true,
    "words": 1055,
    "embed": true,
@@ -2656,7 +2656,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.3,
     0.1,
@@ -2666,9 +2666,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25"
@@ -2683,7 +2683,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 94,
+   "fails": 95,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2737,7 +2737,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 93,
+   "fails": 94,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2797,7 +2797,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "71e6c6fa1f3a800b6926.jpg",
-   "load_time": 0.19,
+   "load_time": 0.04,
    "https": true,
    "words": 91,
    "embed": true,
@@ -2809,7 +2809,7 @@
    "vector": [
     0.1,
     0.89,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -2819,9 +2819,9 @@
     0.15,
     0.3,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -2836,7 +2836,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 93,
+   "fails": 94,
    "https": true,
    "words": 150,
    "embed": true,
@@ -2896,7 +2896,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "b58f1eb2c2f3c2445fc5.jpg",
-   "load_time": 0.15,
+   "load_time": 0.19,
    "https": true,
    "words": 214,
    "embed": true,
@@ -2917,9 +2917,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25"
@@ -2957,7 +2957,7 @@
    "vector": [
     0.1,
     0.3,
-    0,
+    0.0,
     0.2,
     0.1,
     0.1,
@@ -2967,14 +2967,14 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "first_seen": 2013,
    "lang": "?",
-   "load_time": 0.16,
+   "load_time": 0.13,
    "safety_checked": "2026-12-28"
   },
   {
@@ -2993,7 +2993,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "ac4c92848390b755448c.jpg",
-   "load_time": 0.23,
+   "load_time": 0.15,
    "https": true,
    "words": 1060,
    "embed": true,
@@ -3005,7 +3005,7 @@
    "vector": [
     0.1,
     0.89,
-    0,
+    0.0,
     0.05,
     0.3,
     0.1,
@@ -3015,9 +3015,9 @@
     0.05,
     0.45,
     0.85,
-    1,
+    1.0,
     0.4,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -3038,7 +3038,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "2ac8618dfd41d4712ddc.jpg",
-   "load_time": 0.21,
+   "load_time": 0.13,
    "https": true,
    "words": 520,
    "embed": false,
@@ -3049,7 +3049,7 @@
    "vector": [
     0.22,
     0.89,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -3059,9 +3059,9 @@
     0.05,
     0.3,
     0.2,
-    0,
+    0.0,
     0.4,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -3101,7 +3101,7 @@
    "vector": [
     0.1,
     0.89,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -3111,14 +3111,14 @@
     0.15,
     0.3,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "first_seen": 2021,
    "lang": "ko",
-   "load_time": 0.23,
+   "load_time": 0.02,
    "safety_checked": "2026-12-28"
   },
   {
@@ -3128,7 +3128,7 @@
    "review": "verified",
    "added": "2026-12-09",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "aliases": [
     "about.dos-age.com"
    ],
@@ -3192,7 +3192,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "ca3a2b3a34e7a6486462.jpg",
-   "load_time": 0.12,
+   "load_time": 0.1,
    "https": true,
    "words": 41,
    "embed": true,
@@ -3214,9 +3214,9 @@
     0.15,
     0.3,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -3237,9 +3237,9 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "351bac50a0f4f63206d1.jpg",
-   "load_time": 0.81,
+   "load_time": 0.83,
    "https": true,
-   "words": 88,
+   "words": 85,
    "embed": false,
    "safety_checked": "2026-12-28",
    "tech": [
@@ -3247,20 +3247,20 @@
    ],
    "vector": [
     0.1,
-    1,
-    0,
+    1.0,
+    0.0,
     0.2,
     0.1,
     0.1,
     0.75,
-    0.529,
+    0.528,
     0.2,
     0.05,
     0.3,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -3282,7 +3282,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "b1f469486c428c29f3a8.jpg",
-   "load_time": 0.12,
+   "load_time": 0.1,
    "https": true,
    "words": 444,
    "embed": true,
@@ -3295,7 +3295,7 @@
    "vector": [
     0.1,
     0.89,
-    0,
+    0.0,
     0.15,
     0.2,
     0.3,
@@ -3305,9 +3305,9 @@
     0.15,
     0.3,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -3344,8 +3344,8 @@
    "screenshot_file": "234cf25e0b59cf5516e6.jpg",
    "vector": [
     0.22,
-    1,
-    0,
+    1.0,
+    0.0,
     0.2,
     0.3,
     0.1,
@@ -3355,15 +3355,15 @@
     0.05,
     0.3,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "first_seen": 2010,
    "robot_note": "unreachable (2026-12-22)",
    "lang": "en",
-   "load_time": 1.74,
+   "load_time": 1.76,
    "safety_checked": "2026-12-28"
   },
   {
@@ -3376,7 +3376,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 93,
+   "fails": 94,
    "https": true,
    "words": 150,
    "embed": true,
@@ -3436,7 +3436,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "859bbcc2dfe7b707f60b.jpg",
-   "load_time": 0.6,
+   "load_time": 0.45,
    "https": true,
    "words": 721,
    "embed": true,
@@ -3447,7 +3447,7 @@
    "vector": [
     0.1,
     0.42,
-    0,
+    0.0,
     0.2,
     0.3,
     0.1,
@@ -3457,9 +3457,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25"
@@ -3474,7 +3474,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 82,
+   "fails": 83,
    "https": true,
    "words": 150,
    "embed": true,
@@ -3529,7 +3529,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -3553,9 +3553,9 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "e7571ca95c8d30092fc8.jpg",
-   "load_time": 0.44,
+   "load_time": 0.46,
    "https": true,
-   "words": 113,
+   "words": 101,
    "embed": false,
    "safety_checked": "2026-12-28",
    "tech": [
@@ -3563,20 +3563,20 @@
    ],
    "vector": [
     0.1,
-    1,
-    0,
+    1.0,
+    0.0,
     0.05,
     0.1,
     0.1,
     0.4,
-    0.538,
+    0.534,
     0.2,
     0.05,
     0.3,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -3613,8 +3613,8 @@
    "screenshot_file": "a748c921c0a68b8bd2e2.jpg",
    "vector": [
     0.1,
-    1,
-    0,
+    1.0,
+    0.0,
     0.2,
     0.1,
     0.1,
@@ -3624,15 +3624,15 @@
     0.05,
     0.3,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "first_seen": 2015,
    "robot_note": "unreachable (2026-12-13)",
    "lang": "en",
-   "load_time": 0.52,
+   "load_time": 0.87,
    "safety_checked": "2026-12-28"
   },
   {
@@ -3646,7 +3646,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -3664,7 +3664,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 94,
+   "fails": 95,
    "https": true,
    "words": 150,
    "embed": true,
@@ -3724,7 +3724,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "b0c24651969d24224826.jpg",
-   "load_time": 0.1,
+   "load_time": 0.07,
    "https": true,
    "words": 437,
    "embed": true,
@@ -3735,7 +3735,7 @@
    "vector": [
     0.1,
     0.89,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -3745,9 +3745,9 @@
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -3770,9 +3770,9 @@
    "screenshot_file": "b749c1861831bd7c365a.jpg",
    "robot_note": "unsafe (2026-12-27)",
    "archive_checked": "2026-12-25",
-   "load_time": 0.16,
+   "load_time": 0.14,
    "https": true,
-   "words": 412,
+   "words": 415,
    "embed": false,
    "safety_checked": "2026-12-28",
    "tech": [
@@ -3781,19 +3781,19 @@
    "vector": [
     0.1,
     0.89,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
     0.4,
-    0.637,
+    0.638,
     0.5,
     0.05,
     0.3,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.85
    ]
   },
@@ -3808,7 +3808,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -3827,7 +3827,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 94,
+   "fails": 95,
    "https": true,
    "words": 150,
    "embed": true,
@@ -3904,7 +3904,7 @@
    "vector": [
     0.1,
     0.77,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -3914,16 +3914,16 @@
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.4,
-    0,
+    0.0,
     0.85
    ],
    "first_seen": 2021,
    "feed_url": "https://eieio.games/feed.xml",
    "last_tended": "2026-11-01",
    "lang": "en",
-   "load_time": 0.4,
+   "load_time": 0.48,
    "safety_checked": "2026-12-28"
   },
   {
@@ -3937,7 +3937,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -3961,7 +3961,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "58545fee0bec8ae9fa45.jpg",
-   "load_time": 0.65,
+   "load_time": 0.53,
    "https": true,
    "words": 420,
    "embed": true,
@@ -3973,7 +3973,7 @@
    "vector": [
     0.1,
     0.89,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -3983,9 +3983,9 @@
     0.05,
     0.45,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -4002,7 +4002,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -4023,7 +4023,7 @@
    "checked": "2026-12-28",
    "fails": 0,
    "https": true,
-   "words": 702,
+   "words": 714,
    "embed": false,
    "locked": true,
    "brick": true,
@@ -4044,24 +4044,24 @@
    "vector": [
     0.1,
     0.89,
-    0,
+    0.0,
     0.05,
     0.3,
     0.1,
     0.4,
-    0.734,
+    0.738,
     0.5,
     0.05,
     0.3,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "first_seen": 2000,
    "lang": "en",
-   "load_time": 0.5,
+   "load_time": 0.42,
    "safety_checked": "2026-12-28"
   },
   {
@@ -4075,7 +4075,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -4094,7 +4094,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 94,
+   "fails": 95,
    "https": true,
    "words": 150,
    "embed": true,
@@ -4148,7 +4148,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "https": true,
    "words": 816,
    "embed": true,
@@ -4224,7 +4224,7 @@
    "screenshot_file": "f569a9c17a4b9551a8e9.jpg",
    "vector": [
     0.1,
-    1,
+    1.0,
     0.3,
     0.3,
     0.1,
@@ -4235,14 +4235,14 @@
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "first_seen": 2015,
    "lang": "en",
-   "load_time": 0.68,
+   "load_time": 0.56,
    "safety_checked": "2026-12-28"
   },
   {
@@ -4255,7 +4255,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 92,
+   "fails": 93,
    "https": true,
    "words": 150,
    "embed": true,
@@ -4309,7 +4309,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 94,
+   "fails": 95,
    "https": true,
    "words": 150,
    "embed": true,
@@ -4364,7 +4364,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -4388,7 +4388,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "ef56a15f2f7496c18cab.jpg",
-   "load_time": 0.1,
+   "load_time": 0.06,
    "https": true,
    "words": 3031,
    "embed": true,
@@ -4399,20 +4399,20 @@
    ],
    "vector": [
     0.22,
-    1,
-    0,
+    1.0,
+    0.0,
     0.2,
     0.3,
     0.3,
     0.75,
-    1,
+    1.0,
     0.2,
     0.15,
     0.3,
     0.85,
-    1,
+    1.0,
     0.75,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -4429,7 +4429,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -4454,7 +4454,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "a09b14892b240f92ad3b.jpg",
-   "load_time": 0.29,
+   "load_time": 0.26,
    "https": true,
    "words": 2374,
    "embed": true,
@@ -4465,19 +4465,19 @@
    "vector": [
     0.1,
     0.89,
-    0,
+    0.0,
     0.05,
     0.3,
     0.1,
     0.5,
-    1,
+    1.0,
     0.2,
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -4499,9 +4499,9 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "5198f07a61b2745bb7c9.jpg",
-   "load_time": 0.21,
+   "load_time": 0.15,
    "https": true,
-   "words": 1186,
+   "words": 1178,
    "embed": false,
    "safety_checked": "2026-12-28",
    "tech": [
@@ -4509,20 +4509,20 @@
    ],
    "vector": [
     0.1,
-    1,
-    0,
+    1.0,
+    0.0,
     0.2,
     0.3,
     0.1,
     0.75,
-    0.895,
+    0.893,
     0.5,
     0.05,
     0.3,
     0.2,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -4544,7 +4544,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "03ce2e0b613c1782f60e.jpg",
-   "load_time": 0.33,
+   "load_time": 0.16,
    "https": true,
    "words": 404,
    "embed": true,
@@ -4555,7 +4555,7 @@
    ],
    "vector": [
     0.1,
-    1,
+    1.0,
     0.3,
     0.2,
     0.1,
@@ -4566,7 +4566,7 @@
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.4,
     0.3,
     0.85
@@ -4584,7 +4584,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 94,
+   "fails": 95,
    "https": true,
    "words": 150,
    "embed": true,
@@ -4644,7 +4644,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "3a0d0bc6a868dcbabc65.jpg",
-   "load_time": 1.37,
+   "load_time": 1.06,
    "https": true,
    "words": 52,
    "embed": true,
@@ -4665,9 +4665,9 @@
     0.05,
     0.3,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -4683,7 +4683,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 94,
+   "fails": 95,
    "https": true,
    "words": 150,
    "embed": true,
@@ -4743,7 +4743,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "09cd8f812e0e9474bbd5.jpg",
-   "load_time": 0.69,
+   "load_time": 0.57,
    "https": true,
    "words": 61,
    "embed": false,
@@ -4754,7 +4754,7 @@
    "vector": [
     0.1,
     0.89,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -4764,9 +4764,9 @@
     0.05,
     0.3,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -4788,7 +4788,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "29f95ac9be36b82fadc7.jpg",
-   "load_time": 0.09,
+   "load_time": 0.12,
    "https": true,
    "words": 70,
    "embed": true,
@@ -4800,7 +4800,7 @@
    "vector": [
     0.1,
     0.89,
-    0,
+    0.0,
     0.15,
     0.1,
     0.3,
@@ -4810,9 +4810,9 @@
     0.27,
     0.3,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -4834,7 +4834,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "7aaf1a7d85d457774ba9.jpg",
-   "load_time": 0.21,
+   "load_time": 0.23,
    "https": true,
    "words": 58,
    "embed": false,
@@ -4845,7 +4845,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -4855,9 +4855,9 @@
     0.05,
     0.15,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25"
@@ -4878,7 +4878,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "2b15e969819b624c43a5.jpg",
-   "load_time": 0.09,
+   "load_time": 0.04,
    "https": true,
    "words": 368,
    "embed": true,
@@ -4891,7 +4891,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.15,
     0.1,
     0.3,
@@ -4901,9 +4901,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -4924,7 +4924,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "561c0d12e0e490a57ea2.jpg",
-   "load_time": 0.18,
+   "load_time": 0.03,
    "https": true,
    "words": 159,
    "embed": true,
@@ -4936,7 +4936,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.15,
     0.1,
     0.3,
@@ -4946,9 +4946,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -4963,7 +4963,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 88,
+   "fails": 89,
    "https": true,
    "words": 150,
    "embed": true,
@@ -5018,7 +5018,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -5043,7 +5043,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "1a950809c952437c8d16.jpg",
-   "load_time": 0.21,
+   "load_time": 0.03,
    "https": true,
    "words": 221,
    "embed": true,
@@ -5055,7 +5055,7 @@
    "vector": [
     0.1,
     0.3,
-    0,
+    0.0,
     0.2,
     0.1,
     0.3,
@@ -5065,9 +5065,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -5083,7 +5083,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -5107,7 +5107,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "914a7ba58895b0ed6258.jpg",
-   "load_time": 0.05,
+   "load_time": 0.04,
    "https": true,
    "words": 152,
    "embed": true,
@@ -5120,7 +5120,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -5130,9 +5130,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -5148,7 +5148,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -5172,7 +5172,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "2952c79a3f7db624ca6c.jpg",
-   "load_time": 0.1,
+   "load_time": 0.02,
    "https": true,
    "words": 143,
    "embed": true,
@@ -5184,7 +5184,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -5194,9 +5194,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -5217,7 +5217,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "848187569c0bf76cd60a.jpg",
-   "load_time": 0.17,
+   "load_time": 0.18,
    "https": true,
    "words": 297,
    "embed": true,
@@ -5228,7 +5228,7 @@
    "vector": [
     0.22,
     0.89,
-    0,
+    0.0,
     0.05,
     0.2,
     0.1,
@@ -5238,9 +5238,9 @@
     0.17,
     0.3,
     0.85,
-    1,
+    1.0,
     0.4,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -5274,7 +5274,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -5284,9 +5284,9 @@
     0.77,
     0.3,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -5335,14 +5335,14 @@
     0.89,
     0.15,
     0.2,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "first_seen": 2022,
    "lang": "en",
-   "load_time": 0.09,
+   "load_time": 0.08,
    "safety_checked": "2026-12-28"
   },
   {
@@ -5355,7 +5355,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 83,
+   "fails": 84,
    "https": true,
    "words": 150,
    "embed": true,
@@ -5415,7 +5415,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "1b343f50ca8e077f68fa.jpg",
-   "load_time": 0.5,
+   "load_time": 0.29,
    "https": true,
    "words": 263,
    "embed": false,
@@ -5426,7 +5426,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -5436,9 +5436,9 @@
     0.67,
     0.15,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -5459,7 +5459,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "e4ff010162706239f1b8.jpg",
-   "load_time": 0.13,
+   "load_time": 0.01,
    "https": true,
    "words": 237,
    "embed": true,
@@ -5472,7 +5472,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.15,
     0.1,
     0.3,
@@ -5482,9 +5482,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -5505,7 +5505,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "cd7549f76080c335a494.jpg",
-   "load_time": 0.19,
+   "load_time": 0.03,
    "https": true,
    "words": 389,
    "embed": true,
@@ -5527,9 +5527,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -5550,7 +5550,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "28c9e5fbb341b278b2a4.jpg",
-   "load_time": 0.39,
+   "load_time": 0.53,
    "https": true,
    "words": 115,
    "embed": true,
@@ -5563,7 +5563,7 @@
    "vector": [
     0.72,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -5573,9 +5573,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.4,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -5590,7 +5590,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "https": true,
    "words": 1654,
    "embed": true,
@@ -5651,7 +5651,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "b639a89cd0b9d5d7c9b8.jpg",
-   "load_time": 0.1,
+   "load_time": 0.04,
    "https": true,
    "words": 489,
    "embed": true,
@@ -5664,7 +5664,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.15,
     0.1,
     0.3,
@@ -5674,9 +5674,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -5697,7 +5697,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "c0d776bd5c55be142d14.jpg",
-   "load_time": 0.18,
+   "load_time": 0.03,
    "https": true,
    "words": 125,
    "embed": true,
@@ -5709,7 +5709,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -5719,9 +5719,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -5742,7 +5742,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "19f8a732891d3d36182b.jpg",
-   "load_time": 0.06,
+   "load_time": 0.01,
    "https": true,
    "words": 42,
    "embed": true,
@@ -5755,7 +5755,7 @@
    "vector": [
     0.1,
     0.29,
-    0,
+    0.0,
     0.25,
     0.1,
     0.3,
@@ -5765,9 +5765,9 @@
     0.89,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -5788,7 +5788,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "e4b1bd59134321f7d8b9.jpg",
-   "load_time": 0.22,
+   "load_time": 0.08,
    "https": true,
    "words": 227,
    "embed": true,
@@ -5800,7 +5800,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -5810,9 +5810,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -5833,7 +5833,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "bd0029cb01ac1ded8030.jpg",
-   "load_time": 0.16,
+   "load_time": 0.04,
    "https": true,
    "words": 685,
    "embed": true,
@@ -5855,7 +5855,7 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
     0.3,
     0.85
@@ -5873,7 +5873,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -5897,7 +5897,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "ced2cb91a810a598ea2e.jpg",
-   "load_time": 0.4,
+   "load_time": 0.05,
    "https": true,
    "words": 1073,
    "embed": true,
@@ -5909,7 +5909,7 @@
    "vector": [
     0.1,
     0.17,
-    0,
+    0.0,
     0.05,
     0.3,
     0.3,
@@ -5919,9 +5919,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -5961,7 +5961,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -5971,14 +5971,14 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "first_seen": 2021,
    "lang": "en",
-   "load_time": 0.14,
+   "load_time": 0.05,
    "safety_checked": "2026-12-28"
   },
   {
@@ -5992,7 +5992,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -6016,7 +6016,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "683902481ca4de3afa99.jpg",
-   "load_time": 0.07,
+   "load_time": 0.03,
    "https": true,
    "words": 1309,
    "embed": true,
@@ -6038,7 +6038,7 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
     0.3,
     0.85
@@ -6061,7 +6061,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "da3a08d5b18e56efd35f.jpg",
-   "load_time": 0.08,
+   "load_time": 0.04,
    "https": true,
    "words": 74,
    "embed": true,
@@ -6073,7 +6073,7 @@
    "vector": [
     0.1,
     0.17,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -6083,9 +6083,9 @@
     0.77,
     0.3,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -6106,7 +6106,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "0a91656f452d580e08cc.jpg",
-   "load_time": 0.06,
+   "load_time": 0.03,
    "https": true,
    "words": 162,
    "embed": true,
@@ -6119,7 +6119,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -6129,7 +6129,7 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
     0.8,
     0.85
@@ -6144,7 +6144,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "aliases": [
     "terranox.neocities.org"
    ],
@@ -6207,7 +6207,7 @@
     "eatabigsalad.neocities.org"
    ],
    "lang": "?",
-   "load_time": 0.18,
+   "load_time": 0.04,
    "https": true,
    "words": 85,
    "embed": true,
@@ -6220,7 +6220,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -6230,9 +6230,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "maybe a big salad will fix me",
@@ -6262,7 +6262,7 @@
     "afortuna13.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.17,
+   "load_time": 0.04,
    "https": true,
    "words": 132,
    "embed": true,
@@ -6275,7 +6275,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.15,
     0.1,
     0.3,
@@ -6285,9 +6285,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "MESSY",
@@ -6321,7 +6321,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "f3a1705cfdbbbfde7e12.jpg",
-   "load_time": 0.04,
+   "load_time": 0.02,
    "https": true,
    "words": 325,
    "embed": true,
@@ -6344,9 +6344,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -6367,9 +6367,9 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "c2357076dc981a6850e7.jpg",
-   "load_time": 1.21,
+   "load_time": 1.05,
    "https": true,
-   "words": 440,
+   "words": 452,
    "embed": false,
    "safety_checked": "2026-12-28",
    "tech": [
@@ -6378,19 +6378,19 @@
    "vector": [
     0.1,
     0.89,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
     0.4,
-    0.647,
+    0.651,
     0.5,
     0.17,
     0.3,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -6413,7 +6413,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "7853cb3d48589a621f4c.jpg",
-   "load_time": 0.09,
+   "load_time": 0.03,
    "https": true,
    "words": 233,
    "embed": true,
@@ -6426,7 +6426,7 @@
    "vector": [
     0.34,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -6436,9 +6436,9 @@
     0.15,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25"
@@ -6453,7 +6453,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 85,
+   "fails": 86,
    "https": true,
    "words": 150,
    "embed": true,
@@ -6513,7 +6513,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "cbb1b716c6341f9775ab.jpg",
-   "load_time": 0.19,
+   "load_time": 0.05,
    "https": true,
    "words": 1753,
    "embed": true,
@@ -6526,7 +6526,7 @@
    "vector": [
     0.22,
     0.05,
-    0,
+    0.0,
     0.15,
     0.3,
     0.3,
@@ -6536,9 +6536,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -6560,7 +6560,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "63785e55bcbb169ddb81.jpg",
-   "load_time": 0.05,
+   "load_time": 0.02,
    "https": true,
    "words": 104,
    "embed": true,
@@ -6572,7 +6572,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.2,
     0.3,
@@ -6582,9 +6582,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -6623,7 +6623,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -6633,16 +6633,16 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "first_seen": 2012,
    "feed_url": "https://pcjs.org/feed",
    "last_tended": "2026-11-11",
    "lang": "en",
-   "load_time": 0.57,
+   "load_time": 0.59,
    "safety_checked": "2026-12-28"
   },
   {
@@ -6656,7 +6656,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -6680,7 +6680,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "87c7194d189843b24dd4.jpg",
-   "load_time": 0.21,
+   "load_time": 0.04,
    "https": true,
    "words": 767,
    "embed": true,
@@ -6693,7 +6693,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.3,
     0.3,
@@ -6703,9 +6703,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.75,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -6722,7 +6722,7 @@
     "redspringslifesim.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.08,
+   "load_time": 0.03,
    "https": true,
    "words": 477,
    "embed": true,
@@ -6735,7 +6735,7 @@
    "vector": [
     0.22,
     0.29,
-    0,
+    0.0,
     0.15,
     0.1,
     0.3,
@@ -6745,9 +6745,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "Red Springs Life Simulator",
@@ -6783,7 +6783,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "2bf2e90bbbc591f0257e.jpg",
-   "load_time": 0.15,
+   "load_time": 0.04,
    "https": true,
    "words": 307,
    "embed": true,
@@ -6805,7 +6805,7 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
     0.3,
     0.85
@@ -6828,7 +6828,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "4c45eb9d39e774f9225f.jpg",
-   "load_time": 0.13,
+   "load_time": 0.04,
    "https": true,
    "words": 341,
    "embed": true,
@@ -6851,9 +6851,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -6894,7 +6894,7 @@
    "vector": [
     0.1,
     0.29,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -6904,14 +6904,14 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "first_seen": 2022,
    "lang": "?",
-   "load_time": 0.11,
+   "load_time": 0.08,
    "safety_checked": "2026-12-28"
   },
   {
@@ -6948,7 +6948,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -6958,14 +6958,14 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "first_seen": 2021,
    "lang": "?",
-   "load_time": 0.1,
+   "load_time": 0.07,
    "safety_checked": "2026-12-28"
   },
   {
@@ -6984,7 +6984,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "b97c8092d5a3621dc885.jpg",
-   "load_time": 0.09,
+   "load_time": 0.07,
    "https": true,
    "words": 152,
    "embed": true,
@@ -6997,7 +6997,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.15,
     0.1,
     0.3,
@@ -7007,9 +7007,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -7024,7 +7024,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 87,
+   "fails": 88,
    "https": true,
    "words": 150,
    "embed": true,
@@ -7080,7 +7080,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 84,
+   "fails": 85,
    "https": true,
    "words": 150,
    "embed": true,
@@ -7168,14 +7168,14 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
     0.3,
     0.85
    ],
    "first_seen": 2021,
    "lang": "en",
-   "load_time": 0.11,
+   "load_time": 0.04,
    "safety_checked": "2026-12-28"
   },
   {
@@ -7194,7 +7194,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "d72e42b1f729aa764c03.jpg",
-   "load_time": 0.22,
+   "load_time": 0.1,
    "https": true,
    "words": 286,
    "embed": true,
@@ -7207,7 +7207,7 @@
    "vector": [
     0.1,
     0.29,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -7217,9 +7217,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -7240,7 +7240,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "d333c352ab121263ec68.jpg",
-   "load_time": 0.1,
+   "load_time": 0.03,
    "https": true,
    "words": 118,
    "embed": true,
@@ -7253,7 +7253,7 @@
    "vector": [
     0.1,
     0.17,
-    0,
+    0.0,
     0.15,
     0.1,
     0.3,
@@ -7263,9 +7263,9 @@
     0.77,
     0.3,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -7286,7 +7286,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "7a054975ccc6c3dfc608.jpg",
-   "load_time": 0.09,
+   "load_time": 0.06,
    "https": true,
    "words": 192,
    "embed": true,
@@ -7299,7 +7299,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -7309,9 +7309,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -7333,7 +7333,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "c3ee8eb25d26684836e4.jpg",
-   "load_time": 0.1,
+   "load_time": 0.08,
    "https": true,
    "words": 644,
    "embed": true,
@@ -7346,7 +7346,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.3,
     0.3,
@@ -7356,9 +7356,9 @@
     0.77,
     0.3,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25",
@@ -7375,7 +7375,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -7396,7 +7396,7 @@
    "checked": "2026-12-28",
    "fails": 0,
    "https": true,
-   "words": 3000,
+   "words": 3009,
    "embed": false,
    "locked": true,
    "brick": true,
@@ -7417,26 +7417,26 @@
    "vector": [
     0.1,
     0.17,
-    0,
+    0.0,
     0.05,
     0.3,
     0.1,
     0.2,
-    1,
+    1.0,
     0.55,
-    0.79,
+    0.67,
     0.3,
     0.85,
-    0,
+    0.0,
     0.4,
-    0,
+    0.0,
     0.85
    ],
    "first_seen": 2011,
    "feed_url": "https://virtuallyfun.com/feed/",
    "last_tended": "2026-11-13",
    "lang": "en",
-   "load_time": 0.67,
+   "load_time": 0.79,
    "safety_checked": "2026-12-28",
    "robot_note": "parked (2026-11-18)"
   },
@@ -7456,7 +7456,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "ed134c86abea0ed29473.jpg",
-   "load_time": 0.11,
+   "load_time": 0.04,
    "https": true,
    "words": 735,
    "embed": true,
@@ -7479,7 +7479,7 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.75,
     0.3,
     0.85
@@ -7493,7 +7493,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 13,
+   "fails": 14,
    "aliases": [
     "saturn95.neocities.org"
    ],
@@ -7552,9 +7552,9 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 1,
+   "fails": 0,
    "https": true,
-   "words": 124,
+   "words": 125,
    "embed": true,
    "locked": true,
    "brick": true,
@@ -7576,27 +7576,27 @@
    "vector": [
     0.22,
     0.17,
-    0,
+    0.0,
     0.25,
     0.1,
     0.1,
     0.1,
-    0.241,
+    0.242,
     0.2,
     0.17,
     0.15,
     0.85,
-    1,
+    1.0,
     0.4,
-    0,
+    0.0,
     0.7
    ],
    "first_seen": 2017,
    "feed_url": "https://webdesignmuseum.org/feed",
    "last_tended": "2026-11-13",
    "lang": "en",
-   "load_time": 0.09,
-   "safety_checked": "2026-12-27",
+   "load_time": 0.24,
+   "safety_checked": "2026-12-28",
    "robot_note": "unreachable (2026-12-28)"
   },
   {
@@ -7610,7 +7610,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -7629,7 +7629,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 85,
+   "fails": 86,
    "https": true,
    "words": 150,
    "embed": true,
@@ -7684,7 +7684,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -7709,7 +7709,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "2914903f3c15f9a8fd2a.jpg",
-   "load_time": 0.11,
+   "load_time": 0.04,
    "https": true,
    "words": 102,
    "embed": true,
@@ -7722,7 +7722,7 @@
    "vector": [
     0.1,
     0.29,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -7732,9 +7732,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -7755,7 +7755,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "21d3878c03f404af9554.jpg",
-   "load_time": 0.11,
+   "load_time": 0.02,
    "https": true,
    "words": 76,
    "embed": true,
@@ -7767,7 +7767,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -7777,9 +7777,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -7800,7 +7800,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "6a0ada3b678f83116988.jpg",
-   "load_time": 0.11,
+   "load_time": 0.03,
    "https": true,
    "words": 187,
    "embed": true,
@@ -7813,7 +7813,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -7823,9 +7823,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -7846,7 +7846,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "e2d318a1d91b70343d26.jpg",
-   "load_time": 0.05,
+   "load_time": 0.16,
    "https": true,
    "words": 1998,
    "embed": true,
@@ -7858,7 +7858,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.8,
     0.3,
     0.3,
@@ -7868,9 +7868,9 @@
     0.15,
     0.3,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -7885,7 +7885,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 89,
+   "fails": 90,
    "https": true,
    "words": 150,
    "embed": true,
@@ -7945,9 +7945,9 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "a73e2b581800170e76d9.jpg",
-   "load_time": 0.89,
+   "load_time": 2.35,
    "https": true,
-   "words": 161,
+   "words": 168,
    "embed": false,
    "safety_checked": "2026-12-28",
    "tech": [
@@ -7956,19 +7956,19 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.8,
     0.1,
     0.1,
     0.1,
-    0.254,
+    0.256,
     0.2,
     0.05,
     0.3,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -7983,7 +7983,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 84,
+   "fails": 85,
    "https": true,
    "words": 150,
    "embed": true,
@@ -8043,7 +8043,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "69113f6d291776be3bd8.jpg",
-   "load_time": 0.18,
+   "load_time": 0.4,
    "https": true,
    "words": 265,
    "embed": true,
@@ -8054,7 +8054,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.2,
     0.1,
@@ -8064,9 +8064,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25"
@@ -8083,12 +8083,13 @@
    "checked": "2026-12-28",
    "fails": 0,
    "https": true,
-   "words": 654,
+   "words": 96,
    "embed": true,
    "locked": true,
    "brick": true,
    "tech": [
-    "Hand-coded"
+    "Hand-coded",
+    "No JavaScript"
    ],
    "vibes": [
     "retro",
@@ -8102,26 +8103,26 @@
    "confidence": 1,
    "screenshot_file": "a57e1bd584200ac5335f.jpg",
    "vector": [
-    0.72,
-    0.17,
-    0.45,
-    0.15,
-    0.3,
     0.1,
-    0.4,
-    0.418,
-    0.5,
+    0.05,
+    0.0,
+    0.05,
+    0.1,
+    0.1,
+    0.1,
+    0.232,
+    0.2,
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0.3,
-    0.85
+    0.0,
+    0.7
    ],
    "first_seen": 2012,
-   "lang": "en",
-   "load_time": 0.35,
+   "lang": "?",
+   "load_time": 0.27,
    "safety_checked": "2026-12-28"
   },
   {
@@ -8135,7 +8136,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2026-12-28",
-   "fails": 14,
+   "fails": 15,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -8159,7 +8160,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "1624f671af839ae04a2e.jpg",
-   "load_time": 0.07,
+   "load_time": 0.12,
    "https": true,
    "words": 1078,
    "embed": true,
@@ -8171,7 +8172,7 @@
    "vector": [
     0.84,
     0.05,
-    0,
+    0.0,
     0.15,
     0.3,
     0.2,
@@ -8181,9 +8182,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.4,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -8204,7 +8205,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "4cfe9f9dc15bb237595e.jpg",
-   "load_time": 0.24,
+   "load_time": 0.34,
    "https": true,
    "words": 800,
    "embed": false,
@@ -8216,7 +8217,7 @@
    "vector": [
     0.72,
     0.05,
-    0,
+    0.0,
     0.25,
     0.8,
     0.1,
@@ -8226,9 +8227,9 @@
     0.05,
     0.15,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25"
@@ -8243,7 +8244,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 84,
+   "fails": 85,
    "https": true,
    "words": 150,
    "embed": true,
@@ -8299,7 +8300,7 @@
     "remix-tools.com"
    ],
    "lang": "?",
-   "load_time": 0.63,
+   "load_time": 0.51,
    "https": true,
    "words": 107,
    "embed": true,
@@ -8310,7 +8311,7 @@
    "vector": [
     0.72,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -8320,9 +8321,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "title": "Font Remix Tools",
@@ -8357,7 +8358,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "2914ccd94b732ed680f1.jpg",
-   "load_time": 0.27,
+   "load_time": 0.25,
    "https": true,
    "words": 817,
    "embed": true,
@@ -8369,7 +8370,7 @@
    "vector": [
     0.72,
     0.17,
-    0,
+    0.0,
     0.05,
     0.3,
     0.1,
@@ -8379,9 +8380,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.4,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -8402,7 +8403,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "734e96bdc4275dfed066.jpg",
-   "load_time": 1.24,
+   "load_time": 1.28,
    "https": true,
    "words": 133,
    "embed": true,
@@ -8414,7 +8415,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -8424,9 +8425,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25"
@@ -8447,7 +8448,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "b540d963c63d8245ebbe.jpg",
-   "load_time": 0.22,
+   "load_time": 0.24,
    "https": true,
    "words": 630,
    "embed": true,
@@ -8458,7 +8459,7 @@
    "vector": [
     0.84,
     0.17,
-    0,
+    0.0,
     0.15,
     0.3,
     0.1,
@@ -8468,9 +8469,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.4,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -8508,7 +8509,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.8,
     0.1,
     0.1,
@@ -8518,14 +8519,14 @@
     0.05,
     0.3,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "first_seen": 2020,
    "lang": "en",
-   "load_time": 0.1,
+   "load_time": 0.07,
    "safety_checked": "2026-12-28"
   },
   {
@@ -8544,7 +8545,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "386fcd653ff53583c024.jpg",
-   "load_time": 0.35,
+   "load_time": 0.16,
    "https": true,
    "words": 684,
    "embed": true,
@@ -8555,7 +8556,7 @@
    "vector": [
     0.72,
     0.17,
-    0,
+    0.0,
     0.05,
     0.8,
     0.1,
@@ -8565,9 +8566,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25"
@@ -8611,21 +8612,21 @@
     0.3,
     0.1,
     0.1,
-    1,
+    1.0,
     0.2,
     0.05,
     0.15,
     0.85,
-    0,
+    0.0,
     0.4,
-    0,
+    0.0,
     0.7
    ],
    "first_seen": 2013,
    "feed_url": "https://mynoise.net/rss.xml",
    "last_tended": "2026-11-11",
    "lang": "en",
-   "load_time": 0.7,
+   "load_time": 0.83,
    "safety_checked": "2026-12-28",
    "robot_note": "unreachable (2026-12-23)"
   },
@@ -8639,7 +8640,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 12,
+   "fails": 13,
    "https": true,
    "words": 401,
    "embed": true,
@@ -8699,7 +8700,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "8a4c7342a6b8ad6a6856.jpg",
-   "load_time": 0.19,
+   "load_time": 0.33,
    "https": true,
    "words": 176,
    "embed": false,
@@ -8710,7 +8711,7 @@
    "vector": [
     0.34,
     0.29,
-    0,
+    0.0,
     0.25,
     0.1,
     0.1,
@@ -8720,9 +8721,9 @@
     0.67,
     0.15,
     0.85,
-    0,
+    0.0,
     0.5,
-    0,
+    0.0,
     0.85
    ],
    "archive_checked": "2026-12-25"
@@ -8743,7 +8744,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "07f4a8e7b3922fc8eae2.jpg",
-   "load_time": 0.29,
+   "load_time": 0.24,
    "https": true,
    "words": 1610,
    "embed": true,
@@ -8755,7 +8756,7 @@
    "vector": [
     0.72,
     0.05,
-    0,
+    0.0,
     0.25,
     0.8,
     0.1,
@@ -8765,9 +8766,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25"
@@ -8805,7 +8806,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.1,
@@ -8815,14 +8816,14 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.4,
-    0,
+    0.0,
     0.7
    ],
    "first_seen": 2021,
    "lang": "en",
-   "load_time": 0.14,
+   "load_time": 0.06,
    "safety_checked": "2026-12-28"
   },
   {
@@ -8841,7 +8842,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "ee321c5d9b34c8ef6de3.jpg",
-   "load_time": 0.24,
+   "load_time": 0.15,
    "https": true,
    "words": 279,
    "embed": true,
@@ -8852,7 +8853,7 @@
    "vector": [
     0.34,
     0.05,
-    0,
+    0.0,
     0.15,
     0.1,
     0.1,
@@ -8862,9 +8863,9 @@
     0.05,
     0.15,
     0.85,
-    1,
+    1.0,
     0.5,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25"
@@ -8885,7 +8886,7 @@
    "brick": true,
    "confidence": 1,
    "screenshot_file": "22ac250661ab4d9bdbba.jpg",
-   "load_time": 0.14,
+   "load_time": 0.13,
    "https": true,
    "words": 159,
    "embed": true,
@@ -8897,7 +8898,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.15,
     0.1,
     0.3,
@@ -8907,9 +8908,9 @@
     0.15,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.7
    ],
    "archive_checked": "2026-12-25"
@@ -8924,7 +8925,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 83,
+   "fails": 84,
    "https": true,
    "words": 150,
    "embed": true,
@@ -8978,7 +8979,7 @@
    "review": "verified",
    "added": "2026-11-08",
    "checked": "2026-12-28",
-   "fails": 79,
+   "fails": 80,
    "https": true,
    "words": 150,
    "embed": true,
@@ -9034,7 +9035,7 @@
     "cobradile.neocities.org"
    ],
    "lang": "?",
-   "load_time": 0.12,
+   "load_time": 0.06,
    "https": true,
    "words": 268,
    "embed": true,
@@ -9046,7 +9047,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -9056,15 +9057,15 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "Còbra!'s Retro Room",
    "description": "Scots Awricht, am Còbra!. A wis born an raised in Glesga. Am a langage nerd, am bilingual Scots & Inglis, hiv bin lairnin Gaelic & Italian, an am studyin Japanese & Korean the nou.",
    "category": "Retro",
-   "confidence": 1,
+   "confidence": 1.0,
    "tags": [],
    "fingerprint": "cbrasretroroomscotsawrichtamcbraawisbornanraisedinglesgaamalangagenerdam",
    "vibes": [
@@ -9087,7 +9088,7 @@
     "pri-ngle-s.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.11,
+   "load_time": 0.05,
    "https": true,
    "words": 69,
    "embed": true,
@@ -9109,7 +9110,7 @@
     0.77,
     0.15,
     0.2,
-    1,
+    1.0,
     0.85,
     0.3,
     0.85
@@ -9139,7 +9140,7 @@
     "umaluxuryresort.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.12,
+   "load_time": 0.08,
    "https": true,
    "words": 403,
    "embed": true,
@@ -9151,7 +9152,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.15,
     0.1,
     0.3,
@@ -9161,9 +9162,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "UMA Resort",
@@ -9192,7 +9193,7 @@
     "dittodan.neocities.org"
    ],
    "lang": "?",
-   "load_time": 0.09,
+   "load_time": 0.06,
    "https": true,
    "words": 212,
    "embed": true,
@@ -9204,7 +9205,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.4,
@@ -9214,9 +9215,9 @@
     0.15,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.7
    ],
    "title": "DittoDan's Ditto Collection",
@@ -9245,7 +9246,7 @@
     "koshka.neocities.org"
    ],
    "lang": "?",
-   "load_time": 0.13,
+   "load_time": 0.05,
    "https": true,
    "words": 3001,
    "embed": true,
@@ -9257,19 +9258,19 @@
    "vector": [
     0.1,
     0.17,
-    0,
+    0.0,
     0.05,
     0.3,
     0.3,
     0.1,
-    1,
+    1.0,
     0.55,
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.75,
-    0,
+    0.0,
     0.85
    ],
    "title": "Koshka's Kingdom",
@@ -9297,7 +9298,7 @@
     "sortiarius.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.05,
    "https": true,
    "words": 340,
    "embed": true,
@@ -9319,7 +9320,7 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
     0.3,
     0.85
@@ -9348,7 +9349,7 @@
     "tralalelotralalaliga.neocities.org"
    ],
    "lang": "ru",
-   "load_time": 0.17,
+   "load_time": 0.08,
    "https": true,
    "words": 206,
    "embed": true,
@@ -9360,7 +9361,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -9370,15 +9371,15 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "Турнир 10 команд",
    "description": "Сортировка: очки → разница мячей → забитые голы.",
    "category": "Retro",
-   "confidence": 1,
+   "confidence": 1.0,
    "tags": [],
    "fingerprint": "10",
    "vibes": [
@@ -9400,7 +9401,7 @@
     "lana-modritsch.neocities.org"
    ],
    "lang": "?",
-   "load_time": 0.1,
+   "load_time": 0.09,
    "https": true,
    "words": 236,
    "embed": true,
@@ -9413,7 +9414,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -9423,15 +9424,15 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "Wrap-Rezept",
    "description": "Ein Wrap (von englisch to wrap = „wickeln\", „einhüllen\") ist ein dünnes, mit einer Füllung zu einer Rolle gewickeltes Fladenbrot.",
    "category": "Retro",
-   "confidence": 1,
+   "confidence": 1.0,
    "tags": [],
    "fingerprint": "wraprezepteinwrapvonenglischtowrapwickelneinhllenisteindnnesmitein",
    "vibes": [
@@ -9453,7 +9454,7 @@
     "arenaretro.neocities.org"
    ],
    "lang": "pt",
-   "load_time": 0.12,
+   "load_time": 0.06,
    "https": true,
    "words": 210,
    "embed": true,
@@ -9475,7 +9476,7 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
     0.3,
     0.85
@@ -9483,7 +9484,7 @@
    "title": "★ ARENA RETRÔ ★",
    "description": "Este é o ponto de encontro virtual da Arena Retrô! Aqui você pode conferir todo o nosso acervo de jogos disponíveis, tabelas de valores, horários de atendimento e os melhores snacks da nossa…",
    "category": "Retro",
-   "confidence": 1,
+   "confidence": 1.0,
    "tags": [],
    "fingerprint": "arenaretresteopontodeencontrovirtualdaarenaretraquivocpodeconferirtodo",
    "vibes": [
@@ -9506,7 +9507,7 @@
     "metatronsandalphon.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.1,
+   "load_time": 0.02,
    "https": true,
    "words": 357,
    "embed": true,
@@ -9518,7 +9519,7 @@
    "vector": [
     0.1,
     0.54,
-    0,
+    0.0,
     0.3,
     0.1,
     0.3,
@@ -9528,15 +9529,15 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "Metatron",
    "description": "Interactive simulation of the Metatron–Sandalphon mechanism v2.0.0: where dark-particle capture closes, the neutron-star reactor, and what the data rule out.",
    "category": "Retro",
-   "confidence": 1,
+   "confidence": 1.0,
    "tags": [],
    "fingerprint": "metatroninteractivesimulationofthemetatronsandalphonmechanismv200wheredarkp",
    "vibes": [
@@ -9559,7 +9560,7 @@
     "nautodrome.neocities.org"
    ],
    "lang": "?",
-   "load_time": 0.11,
+   "load_time": 0.07,
    "https": true,
    "words": 64,
    "embed": true,
@@ -9571,7 +9572,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -9581,15 +9582,15 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "Live at Nautodrome",
    "description": "Sea War: Live at Nautodrome. Sea my show at",
    "category": "Retro",
-   "confidence": 1,
+   "confidence": 1.0,
    "tags": [],
    "fingerprint": "liveatnautodromeseawarliveatnautodromeseamyshowat",
    "vibes": [
@@ -9613,7 +9614,7 @@
     "cheesehazard.neocities.org"
    ],
    "lang": "?",
-   "load_time": 0.12,
+   "load_time": 0.04,
    "https": true,
    "words": 71,
    "embed": true,
@@ -9626,7 +9627,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -9636,15 +9637,15 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "mahjongus",
    "description": "Kinda doubt anyone is actually gonna come here but this is moreso for myself cuz i just like this sorta stuff",
    "category": "Retro",
-   "confidence": 1,
+   "confidence": 1.0,
    "tags": [],
    "fingerprint": "mahjonguskindadoubtanyoneisactuallygonnacomeherebutthisismoresoformyselfcuz",
    "vibes": [
@@ -9666,7 +9667,7 @@
     "7noodle.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.1,
+   "load_time": 0.02,
    "https": true,
    "words": 154,
    "embed": true,
@@ -9678,7 +9679,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -9688,9 +9689,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "7noodle's Studio",
@@ -9718,7 +9719,7 @@
     "kismetgame.neocities.org"
    ],
    "lang": "?",
-   "load_time": 0.11,
+   "load_time": 0.03,
    "https": true,
    "words": 233,
    "embed": true,
@@ -9731,7 +9732,7 @@
    "vector": [
     0.22,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -9741,9 +9742,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "KISMET",
@@ -9771,7 +9772,7 @@
     "alarmyokefanpage.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.1,
+   "load_time": 0.04,
    "https": true,
    "words": 237,
    "embed": true,
@@ -9784,7 +9785,7 @@
    "vector": [
     0.1,
     0.29,
-    0,
+    0.0,
     0.05,
     0.2,
     0.3,
@@ -9794,9 +9795,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "THE OFFICIAL ALARM YOKE FANPAGE!!",
@@ -9826,7 +9827,7 @@
     "zeethegeek.neocities.org"
    ],
    "lang": "?",
-   "load_time": 0.18,
+   "load_time": 0.06,
    "https": true,
    "words": 100,
    "embed": true,
@@ -9839,7 +9840,7 @@
    "vector": [
     0.1,
     0.29,
-    0,
+    0.0,
     0.05,
     0.1,
     0.4,
@@ -9849,9 +9850,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "Toy Reviews",
@@ -9880,7 +9881,7 @@
     "arcadeidiots.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.05,
+   "load_time": 0.02,
    "https": true,
    "words": 60,
    "embed": true,
@@ -9892,7 +9893,7 @@
    "vector": [
     0.1,
     0.42,
-    0,
+    0.0,
     0.2,
     0.1,
     0.3,
@@ -9902,9 +9903,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "Snake Sequel",
@@ -9933,7 +9934,7 @@
     "nottodoless.neocities.org"
    ],
    "lang": "?",
-   "load_time": 0.12,
+   "load_time": 0.39,
    "https": true,
    "words": 46,
    "embed": true,
@@ -9946,7 +9947,7 @@
    "vector": [
     0.1,
     0.77,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -9956,9 +9957,9 @@
     0.15,
     0.3,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "Gold's Dumb Games",
@@ -9988,7 +9989,7 @@
     "arcadetokens.neocities.org"
    ],
    "lang": "?",
-   "load_time": 0.1,
+   "load_time": 0.06,
    "https": true,
    "words": 92,
    "embed": true,
@@ -10001,7 +10002,7 @@
    "vector": [
     0.1,
     0.29,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -10011,9 +10012,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "My collection of arcade tokens",
@@ -10045,7 +10046,7 @@
     "tsuchinoko.neocities.org"
    ],
    "lang": "?",
-   "load_time": 0.13,
+   "load_time": 0.09,
    "https": true,
    "words": 115,
    "embed": true,
@@ -10058,7 +10059,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -10068,15 +10069,15 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "Tsuchinoko's Website???? Unbelievable.",
    "description": "This is a website for everything - my little corner of the internet. Mine - all mine. I'm addicted to using dashes over any other punctuation marks - or am I?",
    "category": "Retro",
-   "confidence": 1,
+   "confidence": 1.0,
    "tags": [],
    "fingerprint": "tsuchinokoswebsiteunbelievablethisisawebsiteforeverythingmylittlecorneroftheinternetmineall",
    "vibes": [
@@ -10098,7 +10099,7 @@
     "hercule-constellation-snt.neocities.org"
    ],
    "lang": "?",
-   "load_time": 0.05,
+   "load_time": 0.08,
    "https": true,
    "words": 172,
    "embed": true,
@@ -10111,7 +10112,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -10121,15 +10122,15 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "Le secret de la constellation \"Hercule\"",
    "description": "Hercule est une vaste constellation de l'hémisphère nord, la cinquième plus grande de la voûte céleste.",
    "category": "Retro",
-   "confidence": 1,
+   "confidence": 1.0,
    "tags": [],
    "fingerprint": "lesecretdelaconstellationherculeherculeestunevasteconstellationdelhmisphrenordlacinquimeplusgran",
    "vibes": [
@@ -10151,7 +10152,7 @@
     "kamimonogatari.neocities.org"
    ],
    "lang": "pt",
-   "load_time": 0.19,
+   "load_time": 0.03,
    "https": true,
    "words": 103,
    "embed": true,
@@ -10164,7 +10165,7 @@
    "vector": [
     0.1,
     0.05,
-    0,
+    0.0,
     0.15,
     0.1,
     0.3,
@@ -10174,15 +10175,15 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "Página Inicial",
    "description": "Após os eventos de Kamimonogatari 6, o mundo encarou o Apocalipse, perdendo a maior parte de sua população, e o que sobrou se concentrou nas hoje chamadas Megalópoles.",
    "category": "Retro",
-   "confidence": 1,
+   "confidence": 1.0,
    "tags": [],
    "fingerprint": "pginainicialapsoseventosdekamimonogatari6omundoencarouoapocalipseperdendoama",
    "vibes": [
@@ -10205,7 +10206,7 @@
     "tg-music.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.05,
+   "load_time": 0.03,
    "https": true,
    "words": 223,
    "embed": true,
@@ -10227,9 +10228,9 @@
     0.89,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "TG-Music Effect pedals, software, games and electronic experiments",
@@ -10259,7 +10260,7 @@
     "lazylounge1.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.18,
+   "load_time": 0.09,
    "https": true,
    "words": 191,
    "embed": true,
@@ -10272,7 +10273,7 @@
    "vector": [
     0.1,
     0.17,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -10282,9 +10283,9 @@
     0.77,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "The Lazy Lounge",
@@ -10328,8 +10329,8 @@
    ],
    "vector": [
     0.1,
-    1,
-    0,
+    1.0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -10339,9 +10340,9 @@
     0.15,
     0.3,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "Connections For You",
@@ -10375,7 +10376,7 @@
     "randomdex-fan.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.05,
+   "load_time": 0.03,
    "https": true,
    "words": 70,
    "embed": true,
@@ -10388,7 +10389,7 @@
    "vector": [
     0.96,
     0.05,
-    0,
+    0.0,
     0.05,
     0.1,
     0.3,
@@ -10398,9 +10399,9 @@
     0.15,
     0.15,
     0.85,
-    1,
+    1.0,
     0.85,
-    0,
+    0.0,
     0.85
    ],
    "title": "RandomDex",
@@ -11560,61 +11561,6 @@
    "screenshot_file": "fa77df9d9317c7cb2e6a.jpg"
   },
   {
-   "url": "https://nonk.neocities.org",
-   "source": "neocities ascii",
-   "status": "warn",
-   "review": "unreviewed",
-   "added": "2026-12-27",
-   "checked": "2026-12-28",
-   "fails": 1,
-   "aliases": [
-    "nonk.neocities.org"
-   ],
-   "lang": "?",
-   "load_time": 0.08,
-   "https": true,
-   "words": 23,
-   "embed": true,
-   "safety_checked": "2026-12-27",
-   "tech": [
-    "Neocities",
-    "Hand-coded",
-    "No JavaScript"
-   ],
-   "vector": [
-    0.1,
-    0.05,
-    0,
-    0.05,
-    0.1,
-    0.3,
-    0.1,
-    0.208,
-    0.55,
-    0.77,
-    0.15,
-    0.85,
-    1,
-    0.85,
-    0,
-    0.85
-   ],
-   "title": "nonk's neocities",
-   "description": "My actual website is hosted on GitHub pages.",
-   "category": "Retro",
-   "confidence": 1,
-   "tags": [],
-   "fingerprint": "nonksneocitiesmyactualwebsiteishostedongithubpages",
-   "vibes": [
-    "handmade",
-    "minimal"
-   ],
-   "archive_checked": "2026-12-27",
-   "first_seen": 2025,
-   "screenshot_file": "8d0c9c518e341721269b.jpg",
-   "robot_note": "too little content (2026-12-28)"
-  },
-  {
    "url": "https://mintandmanuscripts.neocities.org",
    "source": "neocities astronomy",
    "status": "ok",
@@ -12307,63 +12253,6 @@
    ],
    "archive_checked": "2026-12-27",
    "screenshot_file": "2e3a341909cbc384a511.jpg"
-  },
-  {
-   "url": "https://krcardgame.neocities.org",
-   "source": "neocities card",
-   "status": "warn",
-   "review": "unreviewed",
-   "added": "2026-12-27",
-   "checked": "2026-12-28",
-   "fails": 1,
-   "aliases": [
-    "krcardgame.neocities.org"
-   ],
-   "lang": "?",
-   "load_time": 0.05,
-   "https": true,
-   "words": 25,
-   "embed": true,
-   "safety_checked": "2026-12-27",
-   "tech": [
-    "Neocities",
-    "Hand-coded"
-   ],
-   "vector": [
-    0.1,
-    0.89,
-    0,
-    0.05,
-    0.1,
-    0.3,
-    0.4,
-    0.508,
-    0.2,
-    0.15,
-    0.3,
-    0.85,
-    1,
-    0.85,
-    0,
-    0.85
-   ],
-   "title": "Kamen Rider Card Game",
-   "description": "An online card game based on kamen rider",
-   "category": "Games",
-   "confidence": 0.6,
-   "tags": [
-    "Retro"
-   ],
-   "fingerprint": "kamenridercardgameanonlinecardgamebasedonkamenrider",
-   "vibes": [
-    "playful",
-    "handmade",
-    "minimal"
-   ],
-   "archive_checked": "2026-12-27",
-   "first_seen": 2016,
-   "screenshot_file": "ddf40d8de6b115f78f6a.jpg",
-   "robot_note": "too little content (2026-12-28)"
   },
   {
    "url": "https://kingfall.neocities.org",
@@ -14006,117 +13895,6 @@
    "screenshot_file": "ea916f294d3e8ba82cae.jpg"
   },
   {
-   "url": "https://divisionst.neocities.org",
-   "source": "neocities weather",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "divisionst.neocities.org"
-   ],
-   "lang": "?",
-   "load_time": 0.1,
-   "https": true,
-   "words": 247,
-   "embed": true,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "Neocities",
-    "Hand-coded",
-    "No JavaScript"
-   ],
-   "vector": [
-    0.34,
-    0.05,
-    0,
-    0.05,
-    0.1,
-    0.3,
-    0.1,
-    0.282,
-    0.55,
-    0.77,
-    0.15,
-    0.85,
-    1,
-    0.85,
-    0,
-    0.85
-   ],
-   "title": "my Layout Maker!",
-   "description": "This tool generates a layout that is responsive, which means it looks great on phones! Use dropdowns above to customize your layout's general features.",
-   "category": "Retro",
-   "confidence": 0.6,
-   "tags": [
-    "Retro"
-   ],
-   "fingerprint": "mylayoutmakerthistoolgeneratesalayoutthatisresponsivewhichmeansitlooksgreatonp",
-   "vibes": [
-    "handmade",
-    "minimal"
-   ],
-   "archive_checked": "2026-12-28",
-   "screenshot_file": "ed2f6c73982a0480f602.jpg"
-  },
-  {
-   "url": "https://puzzlehunt.neocities.org",
-   "source": "neocities puzzle",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "puzzlehunt.neocities.org"
-   ],
-   "lang": "?",
-   "load_time": 0.06,
-   "https": true,
-   "words": 137,
-   "embed": true,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "Neocities",
-    "Hand-coded"
-   ],
-   "vector": [
-    0.1,
-    1,
-    0,
-    0.05,
-    0.1,
-    0.3,
-    0.4,
-    0.546,
-    0.2,
-    0.15,
-    0.3,
-    0.85,
-    1,
-    0.85,
-    0,
-    0.85
-   ],
-   "title": "my practice puzzle hunt",
-   "description": "NEW PUZZLES IN THE WORKS! HEAD TO /branch.htmlhello.this is my arg/puzzle hunt.it is supposed to gradually get harder at each stage.there might be some difficulty changes, though, when teaching new…",
-   "category": "Games",
-   "confidence": 0.6,
-   "tags": [
-    "Retro"
-   ],
-   "fingerprint": "mypracticepuzzlehuntnewpuzzlesintheworksheadtobranchhtmlhellothisismyargpuzzlehunti",
-   "vibes": [
-    "playful",
-    "handmade",
-    "minimal"
-   ],
-   "archive_checked": "2026-12-28",
-   "first_seen": 2021,
-   "screenshot_file": "81e718a22afba3830386.jpg"
-  },
-  {
    "url": "https://playhorizon.dev",
    "title": "Horizon: Minecraft in Rust",
    "description": "Minecraft: Java Edition rebuilt in Rust by a small group of contributors. It loads your existing worlds and checks itself against the vanilla game. Free and open source.",
@@ -14149,7 +13927,9 @@
    "screenshot_file": "bc2be3c6fe69b3004407.jpg",
    "lang": "en",
    "load_time": 0,
-   "safety_checked": "2026-12-28"
+   "safety_checked": "2026-12-28",
+   "archive_checked": "2026-12-28",
+   "first_seen": 2026
   },
   {
    "url": "https://freebuff.com",
@@ -14184,75 +13964,9 @@
    "screenshot_file": "e83a843b3217c22af01a.jpg",
    "lang": "en",
    "load_time": 0,
-   "safety_checked": "2026-12-28"
-  },
-  {
-   "url": "https://www.photopea.com",
-   "title": "Photopea",
-   "description": "A full photo and vector editor in the browser, built by one developer. It opens PSD files and runs free.",
-   "category": "Creative",
-   "source": "Manual",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "words": 0,
-   "embed": true,
-   "locked": true,
-   "brick": false,
-   "tech": [
-    "JavaScript"
-   ],
-   "vibes": [
-    "useful",
-    "free"
-   ],
-   "tags": [
-    "photo editor",
-    "design",
-    "browser app"
-   ],
-   "confidence": 1,
-   "screenshot_file": "08cb3bfe90b4bcc0c2e3.jpg",
-   "lang": "en",
-   "load_time": 0,
-   "safety_checked": "2026-12-28"
-  },
-  {
-   "url": "https://www.piskelapp.com",
-   "title": "Piskel",
-   "description": "A free browser sprite editor for pixel art and animated sprites. Made by a small independent team.",
-   "category": "Creative",
-   "source": "Manual",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "words": 0,
-   "embed": true,
-   "locked": true,
-   "brick": false,
-   "tech": [
-    "JavaScript"
-   ],
-   "vibes": [
-    "pixel art",
-    "free"
-   ],
-   "tags": [
-    "sprite editor",
-    "pixel art",
-    "animation"
-   ],
-   "confidence": 1,
-   "screenshot_file": "4acafded00c7f6cf8f8a.jpg",
-   "lang": "en",
-   "load_time": 0,
-   "safety_checked": "2026-12-28"
+   "safety_checked": "2026-12-28",
+   "archive_checked": "2026-12-28",
+   "first_seen": 2003
   },
   {
    "url": "https://www.aseprite.org",
@@ -14286,7 +14000,9 @@
    "screenshot_file": "dd3431646870c1460f24.jpg",
    "lang": "en",
    "load_time": 0,
-   "safety_checked": "2026-12-28"
+   "safety_checked": "2026-12-28",
+   "archive_checked": "2026-12-28",
+   "first_seen": 2008
   },
   {
    "url": "https://www.tiled.dev",
@@ -14321,7 +14037,8 @@
    "screenshot_file": "179e9c654f7141fa1c07.jpg",
    "lang": "en",
    "load_time": 0,
-   "safety_checked": "2026-12-28"
+   "safety_checked": "2026-12-28",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
@@ -14355,7 +14072,9 @@
    "screenshot_file": "ad6eea37c60e5d3a578c.jpg",
    "lang": "en",
    "load_time": 0,
-   "safety_checked": "2026-12-28"
+   "safety_checked": "2026-12-28",
+   "archive_checked": "2026-12-28",
+   "first_seen": 1998
   },
   {
    "url": "https://www.bopbop.toys/",
@@ -14389,7 +14108,9 @@
    "screenshot_file": "c0d90592280c647c6abd.jpg",
    "lang": "en",
    "load_time": 0,
-   "safety_checked": "2026-12-28"
+   "safety_checked": "2026-12-28",
+   "archive_checked": "2026-12-28",
+   "first_seen": 2026
   },
   {
    "url": "https://elgoog.im",
@@ -14416,7 +14137,9 @@
    "lang": "?",
    "load_time": 0,
    "safety_checked": "2026-12-28",
-   "screenshot_file": "260090804c606f8393c7.jpg"
+   "screenshot_file": "260090804c606f8393c7.jpg",
+   "archive_checked": "2026-12-28",
+   "first_seen": 2011
   },
   {
    "url": "https://codetriage.com",
@@ -14443,7 +14166,9 @@
    "lang": "?",
    "load_time": 0,
    "safety_checked": "2026-12-28",
-   "screenshot_file": "264e23e92294cad4a873.jpg"
+   "screenshot_file": "264e23e92294cad4a873.jpg",
+   "archive_checked": "2026-12-28",
+   "first_seen": 2012
   },
   {
    "url": "https://bfxr.net",
@@ -14470,7 +14195,9 @@
    "lang": "?",
    "load_time": 0,
    "safety_checked": "2026-12-28",
-   "screenshot_file": "674da7dc54872f22fcff.jpg"
+   "screenshot_file": "674da7dc54872f22fcff.jpg",
+   "archive_checked": "2026-12-28",
+   "first_seen": 2011
   },
   {
    "url": "https://mp3cut.net",
@@ -14497,7 +14224,9 @@
    "lang": "?",
    "load_time": 0,
    "safety_checked": "2026-12-28",
-   "screenshot_file": "3b864d74c4563dacc814.jpg"
+   "screenshot_file": "3b864d74c4563dacc814.jpg",
+   "archive_checked": "2026-12-28",
+   "first_seen": 2009
   },
   {
    "url": "https://twistedwave.com",
@@ -14550,7 +14279,9 @@
    ],
    "locked": false,
    "brick": false,
-   "screenshot_file": "55c3a0d92d391f77eb83.jpg"
+   "screenshot_file": "55c3a0d92d391f77eb83.jpg",
+   "archive_checked": "2026-12-28",
+   "first_seen": 2007
   },
   {
    "url": "https://avs4you.com",
@@ -14599,7 +14330,9 @@
    "vibes": [],
    "locked": false,
    "brick": false,
-   "screenshot_file": "28268c5dda47777deec3.jpg"
+   "screenshot_file": "28268c5dda47777deec3.jpg",
+   "archive_checked": "2026-12-28",
+   "first_seen": 2002
   },
   {
    "url": "https://you.dj",
@@ -14654,7 +14387,9 @@
    ],
    "locked": false,
    "brick": false,
-   "screenshot_file": "e6afd27e0f87a6b989a4.jpg"
+   "screenshot_file": "e6afd27e0f87a6b989a4.jpg",
+   "archive_checked": "2026-12-28",
+   "first_seen": 2007
   },
   {
    "url": "https://vocalremover.org",
@@ -14706,7 +14441,9 @@
    ],
    "locked": false,
    "brick": false,
-   "screenshot_file": "6c11bf66a16ec05dd52c.jpg"
+   "screenshot_file": "6c11bf66a16ec05dd52c.jpg",
+   "archive_checked": "2026-12-28",
+   "first_seen": 2013
   },
   {
    "url": "https://ambient-mixer.com",
@@ -14733,7 +14470,9 @@
    "lang": "?",
    "load_time": 0,
    "safety_checked": "2026-12-28",
-   "screenshot_file": "0f66aa1676602d1e26a5.jpg"
+   "screenshot_file": "0f66aa1676602d1e26a5.jpg",
+   "archive_checked": "2026-12-28",
+   "first_seen": 2010
   },
   {
    "url": "https://spotifyedits.com",
@@ -14760,7 +14499,8 @@
    "lang": "?",
    "load_time": 0,
    "safety_checked": "2026-12-28",
-   "screenshot_file": "dc53b448d9402130b372.jpg"
+   "screenshot_file": "dc53b448d9402130b372.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://videosizereducer.org",
@@ -14787,7 +14527,8 @@
    "lang": "?",
    "load_time": 0,
    "safety_checked": "2026-12-28",
-   "screenshot_file": "6decd42f8a68d0fdbfd3.jpg"
+   "screenshot_file": "6decd42f8a68d0fdbfd3.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://audiotest.io",
@@ -14838,7 +14579,9 @@
    ],
    "locked": false,
    "brick": false,
-   "screenshot_file": "6e0b485f56ebe13de9dc.jpg"
+   "screenshot_file": "6e0b485f56ebe13de9dc.jpg",
+   "archive_checked": "2026-12-28",
+   "first_seen": 2026
   },
   {
    "url": "https://whisperweb.dev",
@@ -14888,7 +14631,9 @@
    "vibes": [],
    "locked": false,
    "brick": false,
-   "screenshot_file": "0b8ab3183c139f30f991.jpg"
+   "screenshot_file": "0b8ab3183c139f30f991.jpg",
+   "archive_checked": "2026-12-28",
+   "first_seen": 2026
   },
   {
    "url": "https://vizz.fm",
@@ -14942,7 +14687,9 @@
    ],
    "locked": false,
    "brick": false,
-   "screenshot_file": "80628dac7bef1eb38ad0.jpg"
+   "screenshot_file": "80628dac7bef1eb38ad0.jpg",
+   "archive_checked": "2026-12-28",
+   "first_seen": 2025
   },
   {
    "url": "https://slantit.app",
@@ -14969,7 +14716,8 @@
    "lang": "?",
    "load_time": 0,
    "safety_checked": "2026-12-28",
-   "screenshot_file": "2132d2b6583cf9f25e5e.jpg"
+   "screenshot_file": "2132d2b6583cf9f25e5e.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://tradingview.com",
@@ -14996,7 +14744,8 @@
    "lang": "?",
    "load_time": 0,
    "safety_checked": "2026-12-28",
-   "screenshot_file": "3a4436ef8ecb26a31408.jpg"
+   "screenshot_file": "3a4436ef8ecb26a31408.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://invoiceto.me",
@@ -15023,7 +14772,8 @@
    "lang": "?",
    "load_time": 0,
    "safety_checked": "2026-12-28",
-   "screenshot_file": "ccd9ba035609d435d662.jpg"
+   "screenshot_file": "ccd9ba035609d435d662.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://shiftdispatchhq.com",
@@ -15075,7 +14825,8 @@
    ],
    "locked": false,
    "brick": false,
-   "screenshot_file": "9b233a274e2ffbb316a0.jpg"
+   "screenshot_file": "9b233a274e2ffbb316a0.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://quotechime.pages.dev",
@@ -15127,7 +14878,8 @@
    ],
    "locked": false,
    "brick": false,
-   "screenshot_file": "ef02a315263bef77332e.jpg"
+   "screenshot_file": "ef02a315263bef77332e.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://tlk.io",
@@ -15154,7 +14906,8 @@
    "lang": "?",
    "load_time": 0,
    "safety_checked": "2026-12-28",
-   "screenshot_file": "f42ab4e47cd8105f2465.jpg"
+   "screenshot_file": "f42ab4e47cd8105f2465.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://gruveo.com",
@@ -15204,7 +14957,8 @@
    "vibes": [],
    "locked": false,
    "brick": false,
-   "screenshot_file": "5a4365b9fe2e0728cad3.jpg"
+   "screenshot_file": "5a4365b9fe2e0728cad3.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://videolink2me.com",
@@ -15253,7 +15007,8 @@
    "vibes": [],
    "locked": false,
    "brick": false,
-   "screenshot_file": "cdc8c2fb808637991054.jpg"
+   "screenshot_file": "cdc8c2fb808637991054.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://faxzero.com",
@@ -15307,7 +15062,8 @@
    ],
    "locked": false,
    "brick": false,
-   "screenshot_file": "ca7f7096b2148ae1be0f.jpg"
+   "screenshot_file": "ca7f7096b2148ae1be0f.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://goteam.video",
@@ -15334,7 +15090,8 @@
    "lang": "?",
    "load_time": 0,
    "safety_checked": "2026-12-28",
-   "screenshot_file": "c91a5005cb59079bf976.jpg"
+   "screenshot_file": "c91a5005cb59079bf976.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://papeeria.com",
@@ -15361,7 +15118,8 @@
    "lang": "?",
    "load_time": 0,
    "safety_checked": "2026-12-28",
-   "screenshot_file": "18e7a79db7b597e163ea.jpg"
+   "screenshot_file": "18e7a79db7b597e163ea.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://dillinger.io",
@@ -15411,7 +15169,8 @@
    "vibes": [],
    "locked": false,
    "brick": false,
-   "screenshot_file": "b3e07b3b5a6d9d0034b6.jpg"
+   "screenshot_file": "b3e07b3b5a6d9d0034b6.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://aviaryan.com",
@@ -15462,7 +15221,8 @@
    ],
    "locked": false,
    "brick": false,
-   "screenshot_file": "e19207460d5b067e7a42.jpg"
+   "screenshot_file": "e19207460d5b067e7a42.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://markdownlivepreview.com",
@@ -15489,7 +15249,8 @@
    "lang": "?",
    "load_time": 0,
    "safety_checked": "2026-12-28",
-   "screenshot_file": "4b1ae860e82642a1b55f.jpg"
+   "screenshot_file": "4b1ae860e82642a1b55f.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://stackedit.io",
@@ -15543,7 +15304,8 @@
    ],
    "locked": false,
    "brick": false,
-   "screenshot_file": "c551950019f1c7f264ba.jpg"
+   "screenshot_file": "c551950019f1c7f264ba.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://ethercalc.net",
@@ -15570,7 +15332,8 @@
    "lang": "?",
    "load_time": 0,
    "safety_checked": "2026-12-28",
-   "screenshot_file": "27b260987ec071e21bdc.jpg"
+   "screenshot_file": "27b260987ec071e21bdc.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://pdfescape.com",
@@ -15597,7 +15360,8 @@
    "lang": "?",
    "load_time": 0,
    "safety_checked": "2026-12-28",
-   "screenshot_file": "67c518162325137a1e48.jpg"
+   "screenshot_file": "67c518162325137a1e48.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://browserpad.org",
@@ -15624,7 +15388,8 @@
    "lang": "?",
    "load_time": 0,
    "safety_checked": "2026-12-28",
-   "screenshot_file": "0975524a1b2dec3fcb28.jpg"
+   "screenshot_file": "0975524a1b2dec3fcb28.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://writeurl.com",
@@ -15675,7 +15440,8 @@
    ],
    "locked": false,
    "brick": false,
-   "screenshot_file": "36e9a10c3642fdc546bd.jpg"
+   "screenshot_file": "36e9a10c3642fdc546bd.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://tablesmit.com",
@@ -15728,7 +15494,8 @@
    ],
    "locked": false,
    "brick": false,
-   "screenshot_file": "6f91f000db518f2c0013.jpg"
+   "screenshot_file": "6f91f000db518f2c0013.jpg",
+   "archive_checked": "2026-12-28"
   },
   {
    "url": "https://svgedit.netlify.app",
@@ -15865,33 +15632,6 @@
    "load_time": 0,
    "safety_checked": "2026-12-28",
    "screenshot_file": "511343c5e0711328dffb.jpg"
-  },
-  {
-   "url": "https://autodraw.com",
-   "title": "AutoDraw",
-   "description": "Fast drawing for everyone. AutoDraw pairs machine learning with drawings from talented artists to help you draw stuff fast.",
-   "category": "Art",
-   "source": "Curated list: awesome-websites-to-explore",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "autodraw.com"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "700cb2f71193e8953275.jpg"
   },
   {
    "url": "https://kleki.com",
@@ -16657,33 +16397,6 @@
    "load_time": 0,
    "safety_checked": "2026-12-28",
    "screenshot_file": "e52fb91db7880214e9e2.jpg"
-  },
-  {
-   "url": "https://sparkchess.com",
-   "title": "SparkChess: Play chess online vs the computer or in multiplayer",
-   "description": "Play chess online free! Learn, improve & have fun with the best chess game loved by all. Play chess with the computer or challenge your friends in multiplayer.",
-   "category": "Games",
-   "source": "Curated list: awesome-no-login-web-apps",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "sparkchess.com"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "0d06c34acc75418fb87d.jpg"
   },
   {
    "url": "https://miniclip.com",
@@ -18390,59 +18103,6 @@
    "screenshot_file": "2d8815b8f27ba2097b39.jpg"
   },
   {
-   "url": "https://codechef.com",
-   "source": "Curated list: awesome-no-login-web-apps",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "codechef.com"
-   ],
-   "lang": "en",
-   "load_time": 0.59,
-   "https": true,
-   "words": 2373,
-   "embed": false,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "jQuery",
-    "Hand-coded"
-   ],
-   "vector": [
-    0.6,
-    0.05,
-    0.0,
-    0.05,
-    0.9,
-    0.1,
-    0.1,
-    0.991,
-    0.2,
-    0.05,
-    0.15,
-    0.85,
-    0.0,
-    0.5,
-    0.0,
-    0.7
-   ],
-   "title": "CodeChef",
-   "description": "Learn coding with our free and beginner friendly courses on Python, Java, C, C++, Data structures, Algorithms, SQL. Solve our collection of 1000s of problems to practice coding.",
-   "category": "Developer",
-   "confidence": 0.87,
-   "tags": [],
-   "fingerprint": "codecheflearncodingwithourfreeandbeginnerfriendlycoursesonpythonjavacc",
-   "vibes": [
-    "nerdy",
-    "handmade"
-   ],
-   "locked": false,
-   "brick": false,
-   "screenshot_file": "71936858c6efb5b8da4e.jpg"
-  },
-  {
    "url": "https://sqlfiddle.com",
    "source": "Curated list: awesome-no-login-web-apps",
    "status": "ok",
@@ -18658,109 +18318,6 @@
    "screenshot_file": "8b05d377c3e220920940.jpg"
   },
   {
-   "url": "https://tools.pingdom.com",
-   "source": "Curated list: awesome-no-login-web-apps",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "pingdom.com",
-    "tools.pingdom.com"
-   ],
-   "lang": "en",
-   "load_time": 0.87,
-   "https": true,
-   "words": 347,
-   "embed": true,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "WordPress"
-   ],
-   "vector": [
-    0.72,
-    0.05,
-    0.0,
-    0.05,
-    0.2,
-    0.1,
-    0.3,
-    0.316,
-    0.5,
-    0.05,
-    0.15,
-    0.85,
-    1.0,
-    0.4,
-    0.0,
-    0.85
-   ],
-   "title": "Pingdom Tools",
-   "description": "Use this free Website Speed Test to analyze the load speed of your websites, and learn how to make them faster.",
-   "category": "Tools",
-   "confidence": 0.8,
-   "tags": [],
-   "fingerprint": "pingdomtoolsusethisfreewebsitespeedtesttoanalyzetheloadspeedofyourwebsitesand",
-   "vibes": [],
-   "locked": false,
-   "brick": false,
-   "screenshot_file": "766d2646f966704a091d.jpg"
-  },
-  {
-   "url": "https://gtmetrix.com",
-   "source": "Curated list: awesome-no-login-web-apps",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "gtmetrix.com"
-   ],
-   "lang": "en",
-   "load_time": 0.61,
-   "https": true,
-   "words": 752,
-   "embed": true,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "WordPress",
-    "jQuery"
-   ],
-   "vector": [
-    0.1,
-    0.05,
-    0.0,
-    0.05,
-    0.3,
-    0.1,
-    0.1,
-    0.451,
-    0.5,
-    0.05,
-    0.15,
-    0.85,
-    1.0,
-    0.4,
-    0.0,
-    0.7
-   ],
-   "title": "GTmetrix",
-   "description": "Test your website speed with Lighthouse and Core Web Vitals. See your grade, what slows your page down and how to fix it – from 33 locations on real devices.",
-   "category": "Curiosities",
-   "confidence": 0.87,
-   "tags": [],
-   "fingerprint": "gtmetrixtestyourwebsitespeedwithlighthouseandcorewebvitalsseeyourgradewha",
-   "vibes": [
-    "nerdy",
-    "calm"
-   ],
-   "locked": false,
-   "brick": false,
-   "screenshot_file": "2150edc860ad75c29051.jpg"
-  },
-  {
    "url": "https://woorank.com",
    "source": "Curated list: awesome-no-login-web-apps",
    "status": "ok",
@@ -18809,60 +18366,6 @@
    "locked": false,
    "brick": false,
    "screenshot_file": "fd2f59da4266ca0749d7.jpg"
-  },
-  {
-   "url": "https://csstypeset.com",
-   "source": "Curated list: awesome-no-login-web-apps",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "csstypeset.com"
-   ],
-   "lang": "en",
-   "load_time": 0.09,
-   "https": true,
-   "words": 72,
-   "embed": true,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "Hand-coded"
-   ],
-   "vector": [
-    0.72,
-    0.17,
-    0.0,
-    0.15,
-    0.7,
-    0.1,
-    0.3,
-    0.224,
-    0.2,
-    0.05,
-    0.15,
-    0.85,
-    1.0,
-    0.5,
-    0.0,
-    0.7
-   ],
-   "title": "CSS Type Set",
-   "description": "CSS Type Set is a hands-on typography tool allowing designers and developers to interactively test and learn how to style their web content.",
-   "category": "Developer",
-   "confidence": 0.67,
-   "tags": [
-    "Art"
-   ],
-   "fingerprint": "csstypesetcsstypesetisahandsontypographytoolallowingdesignersanddevelopersto",
-   "vibes": [
-    "handmade",
-    "minimal"
-   ],
-   "locked": false,
-   "brick": false,
-   "screenshot_file": "1d7526004f12beca8892.jpg"
   },
   {
    "url": "https://autoprefixer.github.io",
@@ -19344,33 +18847,6 @@
    "screenshot_file": "c0556bced2fa039e2995.jpg"
   },
   {
-   "url": "https://wolframalpha.com",
-   "title": "Wolfram|Alpha: Computational Intelligence",
-   "description": "Wolfram|Alpha brings expert-level knowledge and capabilities to the broadest possible range of people—spanning all professions and education levels.",
-   "category": "Games",
-   "source": "Curated list: awesome-no-login-web-apps",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "wolframalpha.com"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "0f398f3d13c07e825023.jpg"
-  },
-  {
    "url": "https://desmos.com",
    "title": "Desmos | Beautiful free math.",
    "description": "Desmos Studio builds free Graphing, Scientific, Geometry, and 3D Calculators along with Notebook. Explore our tools, partner with us, or explore examples for inspiration.",
@@ -19503,33 +18979,6 @@
    "locked": false,
    "brick": false,
    "screenshot_file": "38c337c86272f88c26ae.jpg"
-  },
-  {
-   "url": "https://csacademy.com",
-   "title": "CS Academy",
-   "description": "CSAcademy is a next generation educational platform. Discover computer science with interactive lessons and a seamless online code editor.",
-   "category": "Developer",
-   "source": "Curated list: awesome-no-login-web-apps",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "csacademy.com"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "630e132dc88ac12b044a.jpg"
   },
   {
    "url": "https://abc-map.fr",
@@ -19667,58 +19116,6 @@
    "screenshot_file": "ea1f23c1c507a40efa4c.jpg"
   },
   {
-   "url": "https://polishmywriting.com",
-   "source": "Curated list: awesome-no-login-web-apps",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "polishmywriting.com"
-   ],
-   "lang": "en",
-   "load_time": 0.3,
-   "https": true,
-   "words": 47,
-   "embed": true,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "Hand-coded"
-   ],
-   "vector": [
-    0.72,
-    0.05,
-    0.0,
-    0.05,
-    0.1,
-    0.1,
-    0.3,
-    0.216,
-    0.2,
-    0.05,
-    0.15,
-    0.85,
-    1.0,
-    0.5,
-    0.0,
-    0.85
-   ],
-   "title": "Polish My Writing",
-   "description": "English spelling and grammar checker.",
-   "category": "Tools",
-   "confidence": 1.0,
-   "tags": [],
-   "fingerprint": "polishmywritingenglishspellingandgrammarchecker",
-   "vibes": [
-    "handmade",
-    "minimal"
-   ],
-   "locked": false,
-   "brick": false,
-   "screenshot_file": "f9c185733b6bf3349ed2.jpg"
-  },
-  {
    "url": "https://typ3r.aavi.me",
    "title": "tYp3r",
    "description": "typ3r converts sane human readable text to a not s0 hUMaN Re@dAbLE t3xT",
@@ -19744,33 +19141,6 @@
    "load_time": 0,
    "safety_checked": "2026-12-28",
    "screenshot_file": "f3816fee4c25da58a327.jpg"
-  },
-  {
-   "url": "https://telegra.ph",
-   "title": "Telegraph",
-   "description": "Telegra.ph is a minimalist publishing tool that allows you to create richly formatted posts and push them to the Web in just a click. Telegraph posts also get beautiful Instant View pages on Telegram.",
-   "category": "Tools",
-   "source": "Curated list: awesome-no-login-web-apps",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "telegra.ph"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "7a0d6d9661ed68761234.jpg"
   },
   {
    "url": "https://diffnow.com",
@@ -19823,33 +19193,6 @@
    "locked": false,
    "brick": false,
    "screenshot_file": "41e7b104b64600fa1b2a.jpg"
-  },
-  {
-   "url": "https://write.as",
-   "title": "Write.as — A place for focused writing.",
-   "description": "Type words, put them on the internet. Reach friends and family no matter where they live online.",
-   "category": "Tools",
-   "source": "Curated list: awesome-no-login-web-apps",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "write.as"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "c9513efb7a7c3bd7a4df.jpg"
   },
   {
    "url": "https://madelinemiller.dev",
@@ -20168,62 +19511,6 @@
    "locked": false,
    "brick": false,
    "screenshot_file": "61ee94e4f385a5ec1586.jpg"
-  },
-  {
-   "url": "https://typing.com",
-   "source": "Curated list: awesome-no-login-web-apps",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "typing.com"
-   ],
-   "lang": "en",
-   "load_time": 0.25,
-   "https": true,
-   "words": 769,
-   "embed": false,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "Tailwind",
-    "Hand-coded"
-   ],
-   "vector": [
-    0.1,
-    0.77,
-    0.0,
-    0.05,
-    0.3,
-    0.1,
-    0.4,
-    0.756,
-    0.5,
-    0.05,
-    0.3,
-    0.85,
-    0.0,
-    0.5,
-    0.0,
-    0.85
-   ],
-   "title": "Type Faster",
-   "description": "World's most popular free typing program! Typing.com's K–12 typing curriculum features touch typing, digital citizenship, coding lessons, and games.",
-   "category": "Games",
-   "confidence": 0.52,
-   "tags": [
-    "Developer",
-    "Technology"
-   ],
-   "fingerprint": "typefasterworldsmostpopularfreetypingprogramtypingcomsk12typingcurriculumfe",
-   "vibes": [
-    "nerdy",
-    "handmade"
-   ],
-   "locked": false,
-   "brick": false,
-   "screenshot_file": "576a8574049cee8c07e0.jpg"
   },
   {
    "url": "https://acronymcreator.net",
@@ -20595,33 +19882,6 @@
    "load_time": 0,
    "safety_checked": "2026-12-28",
    "screenshot_file": "fb8e918405edec6a5622.jpg"
-  },
-  {
-   "url": "https://dictation.io",
-   "title": "Voice Dictation - Online Speech Recognition",
-   "description": "Dictation is a free online speech recognition software that will help you write emails, documents and essays using your voice narration and without typing.",
-   "category": "Tools",
-   "source": "Curated list: awesome-no-login-web-apps",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "dictation.io"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "d63008ad2c5d68063624.jpg"
   },
   {
    "url": "https://followupthen.com",
@@ -23032,33 +22292,6 @@
    "screenshot_file": "961f7ca6105d1a7954b3.jpg"
   },
   {
-   "url": "https://cringe.am",
-   "title": "cringe.am: cringe tests, Cringeter, cringe news and a cringe dictionary",
-   "description": "Find out what household item you are, get your story rated by the Cringeter, read made-up Cringe News and learn the words for every awkward moment.",
-   "category": "Curiosities",
-   "source": "Curated list: awesome-useless-websites",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "cringe.am"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "cd1718c4149ecd6816b2.jpg"
-  },
-  {
    "url": "https://obsessionanimation.app",
    "title": "Obsession Animation — Free AI Slider & Shareable Card",
    "description": "Play the viral Obsession Animation slider free online in 4 authentic AI styles. Export video or standalone HTML, send a 100% secret-note card, or copy prompts.",
@@ -23162,33 +22395,6 @@
    "load_time": 0,
    "safety_checked": "2026-12-28",
    "screenshot_file": "fe281753e7fe81cb639a.jpg"
-  },
-  {
-   "url": "https://revolut.me",
-   "title": "Revolut.Me",
-   "description": "Pay or get paid easily with payment links! Use any card to pay or any bank account to get paid.",
-   "category": "Curiosities",
-   "source": "Curated list: awesome-useless-websites",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "revolut.me"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "7d74a2f4f3459f146877.jpg"
   },
   {
    "url": "https://liberapay.com",
@@ -23510,60 +22716,6 @@
    "locked": false,
    "brick": false,
    "screenshot_file": "c302b469058433cc589a.jpg"
-  },
-  {
-   "url": "https://player03.com",
-   "source": "Curated list: awesome-web-games",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "player03.com"
-   ],
-   "lang": "en",
-   "load_time": 0.86,
-   "https": true,
-   "words": 3009,
-   "embed": false,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "WordPress",
-    "jQuery"
-   ],
-   "vector": [
-    0.1,
-    0.89,
-    0.0,
-    0.05,
-    0.3,
-    0.2,
-    0.4,
-    1.0,
-    0.2,
-    0.05,
-    0.3,
-    0.85,
-    0.0,
-    0.4,
-    0.0,
-    0.85
-   ],
-   "title": "I Call Haxe!",
-   "description": "A blog from the author of the \"Run\" games. Long-ish posts about game development, and sometimes other topics.",
-   "category": "Games",
-   "confidence": 0.83,
-   "tags": [],
-   "fingerprint": "icallhaxeablogfromtheauthoroftherungameslongishpostsaboutgamedevelopment",
-   "vibes": [
-    "playful",
-    "nerdy",
-    "deep read"
-   ],
-   "locked": false,
-   "brick": false,
-   "screenshot_file": "102851670647f002c78a.jpg"
   },
   {
    "url": "https://candybox2.github.io",
@@ -23913,33 +23065,6 @@
    "screenshot_file": "554bb280dfada92d665a.jpg"
   },
   {
-   "url": "https://thewikigame.com",
-   "title": "The Wiki Game - Wikipedia Game - Explore Wikipedia!",
-   "description": "A game of exploring and racing through Wikipedia articles! Fun and surprise await as you go down the",
-   "category": "Games",
-   "source": "Curated list: awesome-web-games",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "thewikigame.com"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "99d6c2a91adb28401f4f.jpg"
-  },
-  {
    "url": "https://cloudhiker.net",
    "source": "Curated list: awesome-websites-to-explore",
    "status": "ok",
@@ -24069,140 +23194,6 @@
    "screenshot_file": "1cd7534d57f9eac72d82.jpg"
   },
   {
-   "url": "https://indieblog.page",
-   "title": "Discover the IndieWeb, one blog post at a time.",
-   "description": "A website to randomly explore the IndieWeb. Simply click a button and you will be redirected to a random post from a personal blog.",
-   "category": "Curiosities",
-   "source": "Curated list: awesome-websites-to-explore",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "indieblog.page"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "0a74af25a413aa12941d.jpg"
-  },
-  {
-   "url": "https://pudding.cool",
-   "title": "The Pudding",
-   "description": "The Pudding explains ideas with visual essays.",
-   "category": "Creative",
-   "source": "Curated list: awesome-websites-to-explore",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "pudding.cool"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "7f6868fa218fe3e3715c.jpg"
-  },
-  {
-   "url": "https://ciechanow.ski",
-   "title": "Bartosz Ciechanowski",
-   "description": "Interactive articles about science and engineering.",
-   "category": "Technology",
-   "source": "Curated list: awesome-websites-to-explore",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "ciechanow.ski"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "f2d80e3f7a8f04cb8bca.jpg"
-  },
-  {
-   "url": "https://explorabl.es",
-   "source": "Curated list: awesome-websites-to-explore",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "explorabl.es"
-   ],
-   "lang": "?",
-   "load_time": 0.08,
-   "https": true,
-   "words": 148,
-   "embed": true,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "Hand-coded"
-   ],
-   "vector": [
-    0.1,
-    0.89,
-    0.0,
-    0.05,
-    0.2,
-    0.1,
-    0.4,
-    0.549,
-    0.2,
-    0.05,
-    0.3,
-    0.85,
-    1.0,
-    0.5,
-    0.0,
-    0.85
-   ],
-   "title": "Explorable Explanations",
-   "description": "A hub for learning through play",
-   "category": "Games",
-   "confidence": 0.76,
-   "tags": [],
-   "fingerprint": "explorableexplanationsahubforlearningthroughplay",
-   "vibes": [
-    "playful",
-    "handmade",
-    "minimal"
-   ],
-   "locked": false,
-   "brick": false,
-   "screenshot_file": "871cdf7bb93306f0c106.jpg"
-  },
-  {
    "url": "https://orb.farm",
    "title": "Orb.Farm",
    "description": "A Virtual Aquatic Ecosystem.",
@@ -24309,33 +23300,6 @@
    "load_time": 0,
    "safety_checked": "2026-12-28",
    "screenshot_file": "19ce7bac31ed050b620f.jpg"
-  },
-  {
-   "url": "https://vole.wtf",
-   "title": "VOLE.wtf 🐹⁉️ working towards a dafter internet",
-   "description": "The home of Styscraper, DayBrix, Dog Poo Golf, Penga, Kick the Ball Back, Crisp Sandwich Day and oodles more.",
-   "category": "Curiosities",
-   "source": "Curated list: awesome-websites-to-explore",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "vole.wtf"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "9984d5419352db040e02.jpg"
   },
   {
    "url": "https://drivefromhome.com",
@@ -24769,57 +23733,6 @@
    "locked": false,
    "brick": false,
    "screenshot_file": "366838c7eade8e042f2c.jpg"
-  },
-  {
-   "url": "https://worldguessr.com",
-   "source": "Curated list: awesome-websites-to-explore",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "worldguessr.com"
-   ],
-   "lang": "en",
-   "load_time": 0.26,
-   "https": true,
-   "words": 1223,
-   "embed": true,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "Next.js"
-   ],
-   "vector": [
-    0.1,
-    0.89,
-    0.0,
-    0.05,
-    0.4,
-    0.1,
-    0.4,
-    0.908,
-    0.5,
-    0.05,
-    0.45,
-    0.85,
-    1.0,
-    0.4,
-    0.0,
-    0.85
-   ],
-   "title": "WorldGuessr",
-   "description": "Free Geoguessr alternative with unlimited rounds and fun multiplayer modes. Discover new places and learn geography in this game.",
-   "category": "Games",
-   "confidence": 0.76,
-   "tags": [],
-   "fingerprint": "worldguessrfreegeoguessralternativewithunlimitedroundsandfunmultiplayermodesdisc",
-   "vibes": [
-    "playful"
-   ],
-   "locked": false,
-   "brick": false,
-   "screenshot_file": "889adf66689a39c1ab74.jpg"
   },
   {
    "url": "https://timeguessr.com",
@@ -25657,87 +24570,6 @@
    "screenshot_file": "334fedcb29efc0ac85af.jpg"
   },
   {
-   "url": "https://90s.myretrotvs.com",
-   "title": "My90sTV: Watch 1990s Television Online",
-   "description": "Go back to 1990s television with classic shows, commercials, news, music videos, movie trailers, cartoons, and more in a free retro TV simulator.",
-   "category": "Retro",
-   "source": "Curated list: awesome-websites-to-explore",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "90s.myretrotvs.com"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "85f9acac454d237df7d7.jpg"
-  },
-  {
-   "url": "https://damninteresting.com",
-   "title": "Damn Interesting • Obscure true stories from science & history",
-   "description": "Fascinating true stories from science, history, and psychology since 2005",
-   "category": "Curiosities",
-   "source": "Curated list: awesome-websites-to-explore",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "damninteresting.com"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "53b5ccbb24946b441fe8.jpg"
-  },
-  {
-   "url": "https://publicdomainreview.org",
-   "title": "The Public Domain Review – Online journal dedicated to showcasing the most interesting and unusual out-of-copyright works available on the web",
-   "description": "Online journal and not-for-profit project dedicated to the exploration of curious and compelling works from the history of art, literature, and ideas.",
-   "category": "Curiosities",
-   "source": "Curated list: awesome-websites-to-explore",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "publicdomainreview.org"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "d1fa3ef21370b63d3f32.jpg"
-  },
-  {
    "url": "https://openculture.com",
    "title": "The best free cultural & educational media on the web - Open Culture",
    "description": "Discover thousands of free online courses, audio books, movies, textbooks, eBooks, language lessons, and more.",
@@ -25925,33 +24757,6 @@
    "screenshot_file": "56023981e966be616132.jpg"
   },
   {
-   "url": "https://keybr.com",
-   "title": "Practice",
-   "description": "Teaching the world to type at the speed of thought! Typing lessons that work.",
-   "category": "Curiosities",
-   "source": "Curated list: awesome-wilds",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "keybr.com"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "7c2180fb8bc43121b550.jpg"
-  },
-  {
    "url": "https://zty.pe",
    "title": "ZType – Typing Game - Type to Shoot",
    "description": "A typing game that",
@@ -26031,33 +24836,6 @@
    "load_time": 0,
    "safety_checked": "2026-12-28",
    "screenshot_file": "18aeb5361e6fd57ead29.jpg"
-  },
-  {
-   "url": "https://outerwilds.com",
-   "title": "Outer Wilds - Mobius Digital",
-   "description": "Winner of Best Game at the 2020 BAFTA Games Awards and named Game of the Year 2019 by Giant Bomb, Polygon, Eurogamer, and The Guardian, Outer Wilds is a critically-acclaimed and award-winning...",
-   "category": "Games",
-   "source": "Curated list: awesome-wilds",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "outerwilds.com"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "51bcf9b9ab0ba3e86e08.jpg"
   },
   {
    "url": "https://manualslib.com",
@@ -26246,82 +25024,6 @@
    "load_time": 0,
    "safety_checked": "2026-12-28",
    "screenshot_file": "04ea6fc36093d61f820d.jpg"
-  },
-  {
-   "url": "https://grammarly.com",
-   "source": "Curated list: coolsites",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "grammarly.com"
-   ],
-   "lang": "en",
-   "load_time": 5.5,
-   "https": true,
-   "words": 699,
-   "embed": false,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "Next.js"
-   ],
-   "vector": [
-    0.22,
-    0.05,
-    0.0,
-    0.15,
-    0.3,
-    0.2,
-    0.1,
-    0.433,
-    0.5,
-    0.05,
-    0.15,
-    0.85,
-    0.0,
-    0.4,
-    0.0,
-    0.7
-   ],
-   "title": "Grammarly",
-   "description": "Grammarly makes AI writing convenient. Work smarter with personalized AI guidance and text generation on any app or website.",
-   "category": "Technology",
-   "confidence": 0.71,
-   "tags": [],
-   "fingerprint": "grammarlygrammarlymakesaiwritingconvenientworksmarterwithpersonalizedaiguidanc",
-   "vibes": [],
-   "locked": false,
-   "brick": false,
-   "screenshot_file": "9e0ea255704d21ad815b.jpg"
-  },
-  {
-   "url": "https://hemingwayapp.com",
-   "title": "Hemingway Editor",
-   "description": "Hemingway Editor makes your writing bold and clear.",
-   "category": "Creative",
-   "source": "Curated list: coolsites",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "hemingwayapp.com"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "13b348c41b192f705e8f.jpg"
   },
   {
    "url": "https://onelook.com",
@@ -26565,33 +25267,6 @@
    "load_time": 0,
    "safety_checked": "2026-12-28",
    "screenshot_file": "7548b83d1dbc0dec9f39.jpg"
-  },
-  {
-   "url": "https://subskills.xyz",
-   "title": "Subskills — Free sports video lessons, sorted by technique",
-   "description": "Learn 22 sports with free video lessons for 554 techniques, checked and sorted by level and learning order. On the web and in the Subskills iPhone app.",
-   "category": "Games",
-   "source": "Curated list: coolsites",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "subskills.xyz"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "aecc3aab89eab98685af.jpg"
   },
   {
    "url": "https://bigjpg.com",
@@ -26907,33 +25582,6 @@
    "load_time": 0,
    "safety_checked": "2026-12-28",
    "screenshot_file": "a1b79446a87ef95ec415.jpg"
-  },
-  {
-   "url": "https://downforeveryoneorjustme.com",
-   "title": "Is it down? Check at Down for Everyone or Just Me",
-   "description": "Check if a website or service is down or having problems and report your problems! Click now to check/report problems!",
-   "category": "Curiosities",
-   "source": "Curated list: coolsites",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "downforeveryoneorjustme.com"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "b23fe067530d6d6841bd.jpg"
   },
   {
    "url": "https://emojipedia.org",
@@ -27302,56 +25950,6 @@
    "screenshot_file": "40068fe934fd9db67e67.jpg"
   },
   {
-   "url": "https://animatedknots.com",
-   "source": "Curated list: coolsites",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "animatedknots.com"
-   ],
-   "lang": "en",
-   "load_time": 0.3,
-   "https": true,
-   "words": 435,
-   "embed": true,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "WordPress",
-    "jQuery"
-   ],
-   "vector": [
-    0.1,
-    0.05,
-    0.0,
-    0.05,
-    0.2,
-    0.1,
-    0.1,
-    0.345,
-    0.5,
-    0.05,
-    0.15,
-    0.85,
-    1.0,
-    0.4,
-    0.0,
-    0.7
-   ],
-   "title": "Animated Knots by Grog",
-   "description": "Animated Knots is the world's leading site for learning how to tie knots of any kind.",
-   "category": "Curiosities",
-   "confidence": 1.0,
-   "tags": [],
-   "fingerprint": "animatedknotsbygroganimatedknotsistheworldsleadingsiteforlearninghowtotieknotsofany",
-   "vibes": [],
-   "locked": false,
-   "brick": false,
-   "screenshot_file": "dcaa9a1fdb82277c4036.jpg"
-  },
-  {
    "url": "https://futureme.org",
    "source": "Curated list: coolsites",
    "status": "ok",
@@ -27401,57 +25999,6 @@
    "locked": false,
    "brick": false,
    "screenshot_file": "44a903134a5e13aca300.jpg"
-  },
-  {
-   "url": "https://iqmaxxing.org",
-   "source": "Curated list: coolsites",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "iqmaxxing.org"
-   ],
-   "lang": "en",
-   "load_time": 1.11,
-   "https": true,
-   "words": 468,
-   "embed": false,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "Next.js"
-   ],
-   "vector": [
-    0.84,
-    0.05,
-    0.0,
-    0.05,
-    0.1,
-    0.1,
-    0.3,
-    0.356,
-    0.5,
-    0.05,
-    0.15,
-    0.85,
-    0.0,
-    0.4,
-    0.0,
-    0.85
-   ],
-   "title": "IQMAXXING",
-   "description": "Iqmaxxing is a free, ad-free brain training site and app for iPhone, iPad and Android, with dual, quad and 3D n-back, relational reasoning (RRT) and CCT.",
-   "category": "Tools",
-   "confidence": 0.59,
-   "tags": [
-    "Games"
-   ],
-   "fingerprint": "iqmaxxingiqmaxxingisafreeadfreebraintrainingsiteandappforiphoneipadandan",
-   "vibes": [],
-   "locked": false,
-   "brick": false,
-   "screenshot_file": "bd190d4617d1aeeb01b8.jpg"
   },
   {
    "url": "https://omnichordonline.com",
@@ -28292,33 +26839,6 @@
    "screenshot_file": "60c3ac81275e1f0ed9cd.jpg"
   },
   {
-   "url": "https://engaging-data.com",
-   "title": "Home - Engaging Data",
-   "description": "Engaging Data is a virtual workshop/gallery of javascript tools, data visualizations and maps of stuff that I find interesting and fun. Enjoy and Learn.",
-   "category": "Curiosities",
-   "source": "Curated list: coolsites",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "engaging-data.com"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "c72989a573e276976637.jpg"
-  },
-  {
    "url": "https://secretsantagenerator.xyz",
    "source": "Curated list: coolsites",
    "status": "ok",
@@ -28426,33 +26946,6 @@
    "screenshot_file": "eecfd95dd05a249a15a8.jpg"
   },
   {
-   "url": "https://thistothat.com",
-   "title": "This to That (Glue Advice)",
-   "description": "How to glue this to that",
-   "category": "Curiosities",
-   "source": "Curated list: coolsites",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "https": true,
-   "embed": true,
-   "locked": false,
-   "brick": false,
-   "tech": [],
-   "vibes": [],
-   "tags": [],
-   "confidence": 0.9,
-   "aliases": [
-    "thistothat.com"
-   ],
-   "lang": "?",
-   "load_time": 0,
-   "safety_checked": "2026-12-28",
-   "screenshot_file": "94a3e7789434c84ec90d.jpg"
-  },
-  {
    "url": "https://webapps.directory",
    "title": "Web Apps Directory — Powerful Apps That Run in Your Browser",
    "description": "Quality web apps across 15 categories. Works in any modern browser. No downloads, no app store.",
@@ -28532,58 +27025,6 @@
    "load_time": 0,
    "safety_checked": "2026-12-28",
    "screenshot_file": "e8ac7a1a0427f9813fa0.jpg"
-  },
-  {
-   "url": "https://roamradios.com",
-   "source": "Curated list: coolsites",
-   "status": "ok",
-   "review": "verified",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "roamradios.com"
-   ],
-   "lang": "en",
-   "load_time": 6.06,
-   "https": true,
-   "words": 442,
-   "embed": true,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "WordPress"
-   ],
-   "vector": [
-    0.1,
-    0.17,
-    0.3,
-    0.15,
-    0.1,
-    0.1,
-    0.2,
-    0.347,
-    0.5,
-    0.05,
-    0.15,
-    0.85,
-    1.0,
-    0.4,
-    0.0,
-    0.7
-   ],
-   "title": "Roam Radio",
-   "description": "Music, news and voices from somewhere else. Pick a station, or find a place on the globe.",
-   "category": "Curiosities",
-   "confidence": 0.72,
-   "tags": [],
-   "fingerprint": "roamradiomusicnewsandvoicesfromsomewhereelsepickastationorfindaplaceont",
-   "vibes": [
-    "artsy",
-    "playful"
-   ],
-   "locked": false,
-   "brick": false,
-   "screenshot_file": "43bafad0b0c8f3df8964.jpg"
   },
   {
    "url": "https://airdrift.stream",
@@ -28720,6 +27161,372 @@
    "locked": false,
    "brick": false,
    "screenshot_file": "73f636d1d64777aa2848.jpg"
+  },
+  {
+   "url": "https://wwyylltest.neocities.org",
+   "source": "neocities light",
+   "status": "ok",
+   "review": "verified",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "fails": 0,
+   "aliases": [
+    "wwyylltest.neocities.org"
+   ],
+   "lang": "?",
+   "load_time": 0.08,
+   "https": true,
+   "words": 360,
+   "embed": true,
+   "safety_checked": "2026-12-28",
+   "tech": [
+    "Neocities",
+    "Hand-coded"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.05,
+    0.1,
+    0.3,
+    0.1,
+    0.32,
+    0.85,
+    0.77,
+    0.15,
+    0.85,
+    1.0,
+    0.85,
+    0.0,
+    0.85
+   ],
+   "title": "My test Site",
+   "description": "The cause of dispersion of light is that white light consists of seven different colours, and each colour has different angle of deviation.",
+   "category": "Retro",
+   "confidence": 1.0,
+   "tags": [],
+   "fingerprint": "mytestsitethecauseofdispersionoflightisthatwhitelightconsistsofsevendifferent",
+   "vibes": [
+    "handmade",
+    "retro"
+   ],
+   "screenshot_file": "ad95ea32e72b079c1449.jpg"
+  },
+  {
+   "url": "https://supersayalin.neocities.org",
+   "source": "neocities comic",
+   "status": "ok",
+   "review": "verified",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "fails": 0,
+   "aliases": [
+    "supersayalin.neocities.org"
+   ],
+   "lang": "es",
+   "load_time": 0.17,
+   "https": true,
+   "words": 122,
+   "embed": true,
+   "safety_checked": "2026-12-28",
+   "tech": [
+    "Neocities",
+    "Hand-coded",
+    "No JavaScript"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.05,
+    0.1,
+    0.3,
+    0.1,
+    0.241,
+    0.55,
+    0.77,
+    0.15,
+    0.85,
+    1.0,
+    0.85,
+    0.0,
+    0.85
+   ],
+   "title": "Mayra",
+   "description": "En el corazón de una ciudad remota y rodeada de bosques viven los civiles que adoran a las deidades. Pero fuera de esta se encuentran aquellos que los siguen fielmente.",
+   "category": "Retro",
+   "confidence": 1.0,
+   "tags": [],
+   "fingerprint": "mayraenelcorazndeunaciudadremotayrodeadadebosquesvivenloscivilesquead",
+   "vibes": [
+    "handmade",
+    "minimal"
+   ],
+   "screenshot_file": "1c78eea38f24e339e46b.jpg"
+  },
+  {
+   "url": "https://graffitiaqp.neocities.org",
+   "source": "neocities color",
+   "status": "ok",
+   "review": "verified",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "fails": 0,
+   "aliases": [
+    "graffitiaqp.neocities.org"
+   ],
+   "lang": "en",
+   "load_time": 0.1,
+   "https": true,
+   "words": 277,
+   "embed": true,
+   "safety_checked": "2026-12-28",
+   "tech": [
+    "Neocities",
+    "Hand-coded",
+    "No JavaScript"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.15,
+    0.1,
+    0.3,
+    0.1,
+    0.292,
+    0.55,
+    0.77,
+    0.15,
+    0.85,
+    1.0,
+    0.85,
+    0.0,
+    0.85
+   ],
+   "title": "Graffiti",
+   "description": "Década de 1960: El graffiti moderno comenzó a emerger en las ciudades de Nueva York y Filadelfia.",
+   "category": "Retro",
+   "confidence": 1.0,
+   "tags": [],
+   "fingerprint": "graffitidcadade1960elgraffitimodernocomenzaemergerenlasciudadesdenuevay",
+   "vibes": [
+    "artsy",
+    "handmade",
+    "minimal"
+   ],
+   "screenshot_file": "2a4b09ead5f08e1de06c.jpg"
+  },
+  {
+   "url": "https://amethystcube.neocities.org",
+   "source": "neocities color",
+   "status": "ok",
+   "review": "verified",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "fails": 0,
+   "aliases": [
+    "amethystcube.neocities.org"
+   ],
+   "lang": "en",
+   "load_time": 0.14,
+   "https": true,
+   "words": 156,
+   "embed": true,
+   "safety_checked": "2026-12-28",
+   "tech": [
+    "Neocities",
+    "Hand-coded"
+   ],
+   "vector": [
+    0.1,
+    0.17,
+    0.0,
+    0.05,
+    0.1,
+    0.3,
+    0.3,
+    0.252,
+    0.55,
+    0.77,
+    0.3,
+    0.85,
+    1.0,
+    0.85,
+    0.0,
+    0.85
+   ],
+   "title": "Amethyst's Web",
+   "description": "Hey there! I'm Amethyst, and I love the Internet. I try to build things that make cyberspace more inclusive and more fun. Welcome to my web page!",
+   "category": "Retro",
+   "confidence": 1.0,
+   "tags": [],
+   "fingerprint": "amethystswebheythereimamethystandilovetheinternetitrytobuildthingsthatmak",
+   "vibes": [
+    "playful",
+    "handmade",
+    "minimal"
+   ],
+   "screenshot_file": "c2bd113b64ba7a485cb8.jpg"
+  },
+  {
+   "url": "https://mckaya.neocities.org",
+   "source": "neocities stop motion",
+   "status": "ok",
+   "review": "verified",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "fails": 0,
+   "aliases": [
+    "mckaya.neocities.org"
+   ],
+   "lang": "en",
+   "load_time": 0.08,
+   "https": true,
+   "words": 142,
+   "embed": true,
+   "safety_checked": "2026-12-28",
+   "tech": [
+    "Neocities",
+    "Hand-coded"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.3,
+    0.05,
+    0.1,
+    0.3,
+    0.1,
+    0.247,
+    0.55,
+    0.77,
+    0.15,
+    0.85,
+    1.0,
+    0.85,
+    0.3,
+    0.85
+   ],
+   "title": "Hi~ McKaya",
+   "description": "McKaya is a lifelong midwesterner who just made her way to New York City! She graduated from Ball State University in 2025 with a BFA in Acting, and since moving to the city in the Summer of 2026...",
+   "category": "Retro",
+   "confidence": 0.86,
+   "tags": [],
+   "fingerprint": "himckayamckayaisalifelongmidwesternerwhojustmadeherwaytonewyorkcityshegr",
+   "vibes": [
+    "handmade",
+    "minimal",
+    "retro"
+   ],
+   "screenshot_file": "53ccab1df7189ae4c50b.jpg"
+  },
+  {
+   "url": "https://heliogabalus.neocities.org",
+   "source": "neocities calendar",
+   "status": "ok",
+   "review": "verified",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "fails": 0,
+   "aliases": [
+    "heliogabalus.neocities.org"
+   ],
+   "lang": "en",
+   "load_time": 0.18,
+   "https": true,
+   "words": 234,
+   "embed": true,
+   "safety_checked": "2026-12-28",
+   "tech": [
+    "Neocities",
+    "Hand-coded"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.05,
+    0.1,
+    0.3,
+    0.1,
+    0.278,
+    0.55,
+    0.77,
+    0.45,
+    0.85,
+    1.0,
+    0.85,
+    0.0,
+    0.85
+   ],
+   "title": "Elagabalium",
+   "description": "The Elagabalium: Roman and French Republican calendars, odd clocks, a digital temple, WINO lyrics and things I have written.",
+   "category": "Retro",
+   "confidence": 0.65,
+   "tags": [],
+   "fingerprint": "elagabaliumtheelagabaliumromanandfrenchrepublicancalendarsoddclocksadigitalte",
+   "vibes": [
+    "weird",
+    "handmade",
+    "minimal"
+   ],
+   "screenshot_file": "f187be8385c140bf0995.jpg"
+  },
+  {
+   "url": "https://yoyanz.neocities.org",
+   "source": "neocities design",
+   "status": "ok",
+   "review": "verified",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "fails": 0,
+   "aliases": [
+    "yoyanz.neocities.org"
+   ],
+   "lang": "es",
+   "load_time": 0.08,
+   "https": true,
+   "words": 99,
+   "embed": true,
+   "safety_checked": "2026-12-28",
+   "tech": [
+    "Neocities",
+    "Hand-coded"
+   ],
+   "vector": [
+    0.1,
+    0.3,
+    0.0,
+    0.3,
+    0.1,
+    0.3,
+    0.45,
+    0.233,
+    0.55,
+    0.77,
+    0.15,
+    0.85,
+    1.0,
+    0.85,
+    0.0,
+    0.85
+   ],
+   "title": "MORTIS",
+   "description": "Crafting worlds between shadow and silence.Where the sacred meets the macabre.",
+   "category": "Retro",
+   "confidence": 0.6,
+   "tags": [
+    "Art"
+   ],
+   "fingerprint": "mortiscraftingworldsbetweenshadowandsilencewherethesacredmeetsthemacabre",
+   "vibes": [
+    "artsy",
+    "handmade",
+    "minimal"
+   ],
+   "screenshot_file": "d8b3e696fa0396470718.jpg"
   }
  ]
 }
