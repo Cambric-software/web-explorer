@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-28",
-  "total_bricked": 194,
+  "total_bricked": 198,
   "urls": [
     "https://dinosaurpictures.org/ancient-earth",
     "https://arbiturvy.neocities.org",
@@ -195,7 +195,11 @@
     "https://sketch.io",
     "https://jakearchibald.github.io/svgomg",
     "https://typelit.io",
-    "https://wiby.me"
+    "https://wiby.me",
+    "https://wakeci.dev",
+    "https://cdn.usefathom.com",
+    "https://luvlover.neocities.org",
+    "https://wimate.org"
   ],
   "sites": [
     {
@@ -1361,6 +1365,30 @@
       "title": "Wiby Search Engine",
       "category": "Tools",
       "added": "2026-11-08"
+    },
+    {
+      "url": "https://wakeci.dev",
+      "title": "Wake",
+      "category": "Art",
+      "added": "2026-12-24"
+    },
+    {
+      "url": "https://cdn.usefathom.com",
+      "title": "Fathom Analytics",
+      "category": "Developer",
+      "added": "2026-12-24"
+    },
+    {
+      "url": "https://luvlover.neocities.org",
+      "title": "JOBHUNTING PT-BR",
+      "category": "Retro",
+      "added": "2026-12-24"
+    },
+    {
+      "url": "https://wimate.org",
+      "title": "Walter Mora-Flores",
+      "category": "Art",
+      "added": "2026-12-24"
     }
   ]
 }
