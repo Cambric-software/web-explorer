@@ -339,7 +339,6 @@ class TasteVector(unittest.TestCase):
         e = crawl.compute_vector("Essays", "Long research essays on history and science", "Writing", [], [], "https://e.net", 3000, True)
         self.assertGreater(g[1], e[1]); self.assertGreater(e[4], g[4])
 
-if __name__ == "__main__": unittest.main()
 
 
 class AISlopShield(unittest.TestCase):
@@ -395,3 +394,21 @@ class ScreenshotShield(unittest.TestCase):
             self.assertEqual(reason, "blocked or login screen")
         finally:
             screenshots.screenshot_text = original
+
+
+class HtmlJunkAndPlaceholders(unittest.TestCase):
+    def test_raw_html_description_is_rejected(self):
+        d = 'width=device-width, initial-scale=1.0" name="viewport" /><meta name="csrf-param" content="authenticity_token" />'
+        self.assertEqual(crawl.tidy_description(d, "CodeTriage"), "")
+    def test_real_description_still_passes(self):
+        self.assertEqual(crawl.tidy_description("Witeboard is the fastest real-time online whiteboard for your team.", "Witeboard"),
+                         "Witeboard is the fastest real-time online whiteboard for your team.")
+    def test_generated_fallback_card_is_a_placeholder(self):
+        buf = io.BytesIO(); Image.new("RGB", (800, 500), (20, 15, 36)).save(buf, "JPEG", quality=90)
+        self.assertTrue(screenshots.is_placeholder(buf.getvalue()))
+    def test_real_screenshot_is_not_a_placeholder(self):
+        buf = io.BytesIO(); Image.new("RGB", (1024, 600), (240, 240, 240)).save(buf, "JPEG", quality=90)
+        self.assertFalse(screenshots.is_placeholder(buf.getvalue()))
+
+
+if __name__ == "__main__": unittest.main()

@@ -465,8 +465,11 @@ def shorten(d, n=200):
     if end >= 60: return cut[:end + 1]
     return cut.rsplit(" ", 1)[0].rstrip(",;:-–") + "…"
 
+HTML_JUNK = re.compile(r"<[a-zA-Z/!]|/>|[\w-]+=[\"']|charset=|\bcsrf\b|authenticity_token|stylesheet|http-equiv", re.I)
+
 def tidy_description(d, title):
     d = clean(d); d = re.sub(r"https?://\S+|www\.\S+", "", d).strip()
+    if HTML_JUNK.search(d): return ""  # raw markup or meta tags leaked in from a broken parse
     t = title.lower().rstrip("…")
     if t and d.lower().startswith(t):  # "Name - what it is" -> "what it is"
         rest = d[len(t):]

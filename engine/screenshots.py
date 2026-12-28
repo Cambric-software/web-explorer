@@ -186,12 +186,23 @@ def synthesize_local_fallback(site: dict, dest: Path):
     draw.text((400, 435), "WEB EXPLORER ARCHIVE ARTIFACT", fill=(130, 130, 130), anchor="mt", font=font)
     image.save(dest, format="JPEG", quality=90)
 
+def is_placeholder(data: bytes) -> bool:
+    """True for our own generated fallback card, so a real screenshot is tried again later."""
+    try:
+        im = Image.open(io.BytesIO(data)).convert("RGB")
+        if im.size != (800, 500):
+            return False
+        px = im.getpixel((5, 5))
+        return abs(px[0] - 20) <= 6 and abs(px[1] - 15) <= 6 and abs(px[2] - 36) <= 8
+    except Exception:
+        return False
+
 def capture(site: dict):
     dest = DIR / name(site["url"])
     if dest.exists():
         try:
             data = dest.read_bytes()
-            if not screenshot_reason(data, site):
+            if not screenshot_reason(data, site) and not is_placeholder(data):
                 return "cached"
             dest.unlink()
         except Exception:
@@ -231,9 +242,15 @@ def main():
             except Exception:
                 pass
 
-    todo = [s for s in sites if s.get("status") != "dead" and s.get("review") != "flagged"
-            and (not (DIR / name(s["url"])).exists()
-                 or file_screenshot_reason(DIR / name(s["url"]), s))][:MAX_NEW]
+    live = [s for s in sites if s.get("status") != "dead" and s.get("review") != "flagged"]
+    missing, retry = [], []
+    for s in live:
+        p = DIR / name(s["url"])
+        if not p.exists():
+            missing.append(s)
+        elif file_screenshot_reason(p, s) or is_placeholder(p.read_bytes()):
+            retry.append(s)
+    todo = (missing + retry)[:MAX_NEW]
     
     results = {"cached": 0, "mshots": 0, "proxy": 0, "og_image": 0, "synthesized": 0}
     with concurrent.futures.ThreadPoolExecutor(6) as pool:
