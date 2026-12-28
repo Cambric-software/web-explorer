@@ -191,10 +191,16 @@ def unsafe_text(*parts):
     return bool(ADULT_RE.search(s) or PROFANITY_RE.search(s) or ALL_AGES_RE.search(s)
                 or VULGARITY_AND_NSFW_RE.search(s) or CONTENT_SAFETY_RE.search(s))
 
+FUN_ALLOW = ("interactive", "tool", "calculator", "simulator", "simulation", "game", "archive", "museum",
+             "map", "visualizer", "generator", "editor", "converter", "puzzle", "library", "collection", "database")
 def disallowed_fun_text(*parts):
-    """Reject blog, education, and news-oriented pages from the fun-only catalog."""
+    """Reject blogs, courses and news pages, unless the page is an interactive tool or archive."""
     s = " ".join(x or "" for x in parts).lower()
-    return any(re.search(r"(?<![a-z])" + re.escape(term) + r"(?![a-z])", s) for term in BLOG_TERMS + EDUCATION_TERMS + NEWS_TERMS)
+    if not any(re.search(r"(?<![a-z])" + re.escape(term) + r"(?![a-z])", s) for term in BLOG_TERMS + EDUCATION_TERMS + NEWS_TERMS):
+        return False
+    if any(re.search(r"(?<![a-z])" + re.escape(term) + r"(?![a-z])", s) for term in FUN_ALLOW):
+        return False
+    return True
 
 def corporate_text(*parts):
     """Reject financial, commercial, and corporate pages from the fun-only catalog."""
@@ -652,6 +658,50 @@ def priority(u):
     if h.count(".") == 1: return 1
     return 0
 
+PLATFORM_CAPS = {"neocities.org": 40, "nekoweb.org": 15, "itch.io": 12, "github.io": 15,
+                  "netlify.app": 12, "vercel.app": 12, "pages.dev": 12, "blogspot.com": 10, "web.app": 8}
+FAMILY_CAPS = {"neocities": 60, "nekoweb": 20, "itch": 14, "awesome": 35, "wiby": 20}
+
+def source_family(src):
+    """Group a source label into a family, e.g. 'neocities games' -> 'neocities'."""
+    return (src or "other").split()[0].lower()
+
+def platform_of(h):
+    h = (h or "").lower()
+    for p in PLATFORM_CAPS:
+        if h == p or h.endswith("." + p): return p
+    return ""
+
+def balanced_candidates(found, limit=180, seed=TODAY):
+    """Pick candidates round-robin across source families, with caps per family and platform."""
+    rng = random.Random(seed)
+    groups = {}
+    for u, src in found.values():
+        groups.setdefault(source_family(src), []).append((u, src))
+    for items in groups.values():
+        rng.shuffle(items)
+        items.sort(key=lambda it: -priority(it[0]))
+    families = list(groups)
+    rng.shuffle(families)
+    out = []; fam_count = {}; plat_count = {}
+    progress = True
+    while len(out) < limit and progress:
+        progress = False
+        for fam in families:
+            if len(out) >= limit: break
+            while groups[fam] and len(out) < limit:
+                if fam_count.get(fam, 0) >= FAMILY_CAPS.get(fam, 30):
+                    groups[fam] = []; break
+                u, src = groups[fam].pop(0)
+                p = platform_of(host(u))
+                if p and plat_count.get(p, 0) >= PLATFORM_CAPS[p]:
+                    continue
+                out.append((u, src)); progress = True
+                fam_count[fam] = fam_count.get(fam, 0) + 1
+                if p: plat_count[p] = plat_count.get(p, 0) + 1
+                break
+    return out
+
 def flipped(p):
     """Old personal site taken over by casino / betting / crypto / adult spam?"""
     text = (clean(p.title) + " " + " ".join(p.heads) + " " + " ".join(p.words[:800])).lower()
@@ -934,35 +984,27 @@ def fingerprint(title, desc):
 
 # ---------------------------------------------------------------- candidate sources
 DISCOVERY_TAGS = [
-    "games","art","interactive","tools","retro","pixel","animation","music","synth","audio","drawing","generator",
-    "puzzle","arcade","weird","toys","canvas","webgl","3d","comics","photography","design","fun","quiz","physics",
-    "sandbox","shader","ascii","8-bit","doodle","poetry","collage","visualizer","sound","radio","space","map",
-    "weather","globe","clock","typing","maze","platformer","rpg","card","board","simulation","creative coding",
-    "generative","experiments","mini game","browser game","sound toy","digital art","web toy","pixel art","indie game",
-    "strategy","board games","card games","word games","logic","memory","rhythm","music maker","beat maker","synthesizer",
-    "color","palette","font","typeface","typography","3d art","vr","virtual reality","motion","motion graphics",
-    "stop motion","comic","manga","illustration","photo","camera","film","video","virtual museum","virtual gallery",
-    "telescope","astronomy","planet","stars","constellation","weather map","wind map","ocean","earth","geography",
-    "calendar","timer","counter","randomizer","name generator","pattern","fractal","mandala","particle",
-    "fluid","gravity","physics lab","light","optics","keyboard","code art","terminal","command line",
-    "juego","jeu","spiel","jogo","gioco","игра","游戏","ゲーム","게임","لعبة","موسيقى","فن","لعب",
+    # wide mix: tools, learning, science, history, design, music, games, old web
+    "tools", "online tools", "productivity", "software", "code", "coding", "developer", "open source",
+    "science", "math", "physics", "astronomy", "space", "biology", "chemistry", "engineering",
+    "history", "archive", "museum", "library", "books", "reading", "language", "geography", "maps",
+    "data", "visualization", "education", "interactive", "experiment", "generator", "calculator",
+    "electronics", "robotics", "diy", "craft", "design", "typography", "drawing", "art", "pixel art",
+    "photography", "animation", "music", "radio", "sound", "synth", "instrument",
+    "games", "puzzle", "arcade", "card games", "board games", "word games", "strategy", "rpg",
+    "platformer", "simulation", "indie game", "retro", "8-bit", "ascii", "weird", "toys", "weather", "ocean",
 ]
+GAME_TAGS = ["games", "puzzle", "arcade", "card games", "board games", "word games", "strategy", "rpg",
+             "platformer", "simulation", "indie game", "pixel art", "retro", "typing"]
 DISCOVERY_HUBS = (
     [(f"https://neocities.org/browse?tag={urllib.parse.quote_plus(t)}&sort_by=random", f"neocities {t}") for t in DISCOVERY_TAGS]
     + [(f"https://nekoweb.org/explore?tag={urllib.parse.quote_plus(t)}", f"nekoweb {t}") for t in DISCOVERY_TAGS]
-    + [(f"https://itch.io/games/free/platform-web?genre={urllib.parse.quote_plus(t)}", f"itch {t}") for t in DISCOVERY_TAGS]
-    + [(f"https://codepen.io/search/pens?q={urllib.parse.quote_plus(t)}", f"codepen {t}") for t in DISCOVERY_TAGS]
-    + [(f"https://openprocessing.org/browse/?q={urllib.parse.quote_plus(t)}", f"openprocessing {t}") for t in DISCOVERY_TAGS]
-    + [(f"https://www.kongregate.com/search?q={urllib.parse.quote_plus(t)}", f"kongregate {t}") for t in DISCOVERY_TAGS]
-    + [(f"https://www.crazygames.com/search?query={urllib.parse.quote_plus(t)}", f"crazygames {t}") for t in DISCOVERY_TAGS]
-    + [(f"https://www.y8.com/search?q={urllib.parse.quote_plus(t)}", f"y8 {t}") for t in DISCOVERY_TAGS]
-    + [(f"https://www.poki.com/en/search?q={urllib.parse.quote_plus(t)}", f"poki {t}") for t in DISCOVERY_TAGS]
-    + [(f"https://www.addictinggames.com/search?q={urllib.parse.quote_plus(t)}", f"addicting games {t}") for t in DISCOVERY_TAGS]
+    + [(f"https://itch.io/games/free/platform-web?genre={urllib.parse.quote_plus(t)}", f"itch {t}") for t in GAME_TAGS]
 )
 SOURCE_HEALTH = {}
 
-def source_hubs_for_run(run_date=TODAY, limit=300):
-    """Rotate a broad source registry so every run explores a fresh but repeatable slice."""
+def source_hubs_for_run(run_date=TODAY, limit=90):
+    """Rotate the source registry by run time so every hour explores a fresh but repeatable slice."""
     seed = int(hashlib.sha256(run_date.encode()).hexdigest()[:12], 16)
     rng = random.Random(seed)
     return rng.sample(DISCOVERY_HUBS, min(limit, len(DISCOVERY_HUBS)))
@@ -1010,6 +1052,12 @@ def sources(known):
         ("https://github.com/terkelg/awesome-creative-coding/raw/master/readme.md", "awesome creative coding"),
         ("https://github.com/sindresorhus/awesome/raw/main/readme.md", "awesome lists"),
         ("https://indieweb.org/IndieWeb_Examples", "indieweb"),
+        ("https://raw.githubusercontent.com/zhangdashan/awesome-no-login-web-apps/master/README.md", "awesome no-login apps"),
+        ("https://raw.githubusercontent.com/zhangdashan/awesome-websites-to-explore/main/readme.md", "awesome sites to explore"),
+        ("https://raw.githubusercontent.com/zhangdashan/awesome-useless-websites/master/README.md", "awesome useless sites"),
+        ("https://raw.githubusercontent.com/zhangdashan/awesome-web-games/main/README.md", "awesome web games"),
+        ("https://raw.githubusercontent.com/zhangdashan/awesome-wilds/main/README.md", "awesome wilds"),
+        ("https://raw.githubusercontent.com/zhangdashan/awesome-browser-games/master/README.md", "awesome browser games"),
     ]
     for url, src in creative_hubs:
         try:
@@ -1048,7 +1096,7 @@ def sources(known):
             SOURCE_HEALTH[url] = False
             return src, []
     with ThreadPoolExecutor(16) as ex:
-        for src, urls in ex.map(fetch_hub, source_hubs_for_run()):
+        for src, urls in ex.map(fetch_hub, source_hubs_for_run(TODAY + "-" + datetime.datetime.now(datetime.UTC).strftime("%H"))):
             for u in urls: add(u, src)
 
     # 5. Wiby Small-Web Random Jumps
@@ -1245,7 +1293,7 @@ def main():
     known = {key(s["url"]) for s in sites} | {a for s in sites for a in s.get("aliases", [])}
     fps = {s.get("fingerprint") for s in sites if s.get("fingerprint")}
     beta = days_since(db.get("beta_start", TODAY)) < 10
-    limit = 180 if beta else 140
+    limit = 200 if beta else 180
     found = sources(known); log["sources"] = {}
     for _, src in found.values(): log["sources"][src] = log["sources"].get(src, 0) + 1
     log["source_health"] = {"pages": len(SOURCE_HEALTH), "ok": sum(SOURCE_HEALTH.values()),
@@ -1253,7 +1301,7 @@ def main():
     health_reason = source_health_reason()
     if health_reason:
         raise RuntimeError(health_reason)
-    cand = list(found.values()); random.shuffle(cand)
+    cand = balanced_candidates(found, limit, TODAY + datetime.datetime.now(datetime.UTC).strftime("%H"))
 
     # Deep crawl: outbound links + blogroll/link pages of random known websites
     alive = [s for s in sites if s.get("status") != "dead" and s.get("review") != "flagged"]
@@ -1268,15 +1316,15 @@ def main():
             if n and allowed(n) and key(n) not in known and key(n) not in have:
                 have.add(key(n)); deep += 1
                 cand.append((n, "link from " + host(r["url"]) if r else "link page"))
-    random.shuffle(cand); cand.sort(key=lambda c: -priority(c[0])); cand = cand[:limit]
     bad_hosts = malware_hosts()
     with ThreadPoolExecutor(12) as ex: results = list(ex.map(lambda c: safe_verify(c[0]) if key(c[0]) not in bad_hosts else (None, "malware list"), cand))
     added = 0
     ranked = sorted(zip(cand, results), key=lambda x: -(x[1][0]["confidence"] + priority(x[0][0]) / 10 if x[1][0] else -1))
-    blog_added = 0
+    blog_added = 0; cat_added = {}
     for (u, src), (r, why) in ranked:
         if not r: count(log, why); continue
         if added >= MAX_NEW: count(log, "over run cap"); continue
+        if cat_added.get(r.get("category"), 0) >= 8: count(log, "category quota exceeded"); continue
         if any(a in known for a in r["aliases"]) or (r["fingerprint"] and r["fingerprint"] in fps) or key(r["url"]) in bad_hosts:
             count(log, "duplicate"); continue
         if BLOCKED_DOMAINS and (host(r["url"]) in BLOCKED_DOMAINS or key(r["url"]) in BLOCKED_DOMAINS):
@@ -1286,6 +1334,7 @@ def main():
             count(log, "blog quota exceeded"); continue
         if is_blog: blog_added += 1
         known.update(r["aliases"]); fps.add(r["fingerprint"]); added += 1
+        cat_added[r.get("category")] = cat_added.get(r.get("category"), 0) + 1
         soft = r.get("soft_topic") or []
         s = {"url": r["url"], "source": src, "status": "ok", "review": "unreviewed" if soft else "verified", "added": TODAY, "checked": TODAY,
              "fails": 0, "aliases": r["aliases"]}

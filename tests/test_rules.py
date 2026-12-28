@@ -218,9 +218,19 @@ class Sourcing(unittest.TestCase):
         self.assertIn("https://me.net/blogroll", pages); self.assertNotIn("https://me.net/shop", pages)
     def test_run_cap_is_small(self):
         self.assertTrue(30 <= crawl.MAX_NEW <= 50)
-    def test_discovery_registry_has_hundreds_of_sources(self):
-        self.assertGreaterEqual(len(crawl.DISCOVERY_HUBS), 1000)
+    def test_discovery_registry_covers_wide_topics(self):
+        self.assertGreaterEqual(len(crawl.DISCOVERY_HUBS), 120)
         self.assertEqual(len({u for u, _ in crawl.DISCOVERY_HUBS}), len(crawl.DISCOVERY_HUBS))
+        tags = " ".join(crawl.DISCOVERY_TAGS)
+        for topic in ("science", "history", "tools", "music", "games"):
+            self.assertIn(topic, tags)
+    def test_balanced_picker_caps_a_platform(self):
+        found = {f"u{i}": (f"https://site{i}.neocities.org", "neocities games") for i in range(100)}
+        found.update({f"x{i}": (f"https://other{i}.example", "wiby") for i in range(40)})
+        picked = crawl.balanced_candidates(found, 80, "seed")
+        neo = [u for u, _ in picked if "neocities.org" in u]
+        self.assertLessEqual(len(neo), crawl.PLATFORM_CAPS["neocities.org"])
+        self.assertTrue(any("other" in u for u, _ in picked))
     def test_source_rotation_is_repeatable_and_changes_by_day(self):
         a = crawl.source_hubs_for_run("2026-12-24", 300)
         b = crawl.source_hubs_for_run("2026-12-24", 300)

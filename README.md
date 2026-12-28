@@ -136,13 +136,16 @@ Each run does these jobs:
 1. **Clean**: merges duplicates. One website per domain, whatever the
    `http`/`https`, `www`/`m.`, port, page path, or tracking tags. Two domains
    with the same name and description count as one website.
-2. **Discover**: gathers candidates from hundreds of tag, genre, search,
-   creative-coding, indie and small-web source pages, plus visitor suggestions
-   sent through the Nominate a Website form (stored in Supabase). GitHub issues
-   are not read by the robot yet; a site from an issue must be added by hand.
-   The robot rejects blogs, education pages, news, corporate sites, adult or
-   profane content, and pages with generic or placeholder names. At most 35 new
-   websites are accepted per run.
+2. **Discover**: gathers candidates from rotating topic pages on small-web
+   hosts, curated awesome lists, indie directories, webrings and link lists,
+   plus visitor suggestions sent through the Nominate a Website form (stored
+   in Supabase). Topics cover tools, science, history, maps, music, art, games,
+   learning and more. The robot rejects blogs, pure course pages, news,
+   corporate sites, adult or profane content, and pages with generic or
+   placeholder names. At most 35 new websites are accepted per run, with a cap
+   of 8 per category and platform caps so one host cannot fill the list. GitHub
+   issues are not read by the robot yet; a site from an issue must be added by
+   hand.
 3. **Deep crawl**: visits 25 known websites and their link pages, blogrolls and
    webrings to find more of the independent web.
 4. **Recheck**: revisits every website not checked in 30 days (then the
