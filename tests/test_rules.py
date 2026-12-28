@@ -219,7 +219,7 @@ class Sourcing(unittest.TestCase):
     def test_run_cap_is_small(self):
         self.assertTrue(30 <= crawl.MAX_NEW <= 50)
     def test_discovery_registry_covers_wide_topics(self):
-        self.assertGreaterEqual(len(crawl.DISCOVERY_HUBS), 120)
+        self.assertGreaterEqual(len(crawl.DISCOVERY_HUBS), 200)
         self.assertEqual(len({u for u, _ in crawl.DISCOVERY_HUBS}), len(crawl.DISCOVERY_HUBS))
         tags = " ".join(crawl.DISCOVERY_TAGS)
         for topic in ("science", "history", "tools", "music", "games"):

@@ -76,6 +76,21 @@ BIG = {"google.com","youtube.com","youtu.be","facebook.com","twitter.com","//x.c
        "discord.gg","discord.com","t.me","whatsapp.com","pinterest.com","goo.gl","play.google.com","bearblog.dev",
        "web.archive.org","mastodon.social","bsky.app","threads.net","linktr.ee","patreon.com","ko-fi.com","buymeacoffee.com"}
 BAD_TLDS = (".zip", ".mov", ".xyz.ru", ".gov", ".mil", ".edu", ".ac.uk", ".edu.au")
+BANNED_HOSTS = {
+    # adult
+    "pornhub.com", "xvideos.com", "xnxx.com", "xhamster.com", "redtube.com", "spankbang.com", "chaturbate.com",
+    "stripchat.com", "brazzers.com", "livejasmin.com", "youporn.com", "eporner.com",
+    # gambling
+    "bet365.com", "1xbet.com", "stake.com", "roobet.com", "betway.com", "unibet.com", "williamhill.com",
+    "pokerstars.com", "888casino.com", "draftkings.com", "fanduel.com",
+    # piracy / warez / cracks
+    "1337x.to", "thepiratebay.org", "rarbg.to", "yts.mx", "fitgirl-repacks.site", "oceanofgames.com",
+    "steamunlocked.net", "kickass.to", "limetorrents.lol", "nyaa.si", "torrentz2.eu", "z-library.to",
+    # link shorteners and redirect traps
+    "bit.ly", "tinyurl.com", "t.co", "goo.gl", "ow.ly", "is.gd", "cutt.ly", "rebrand.ly", "rb.gy", "shorturl.at", "adf.ly",
+    # temporary mail and throwaway spam hosts
+    "10minutemail.com", "mailinator.com", "sharklasers.com", "guerrillamail.com", "temp-mail.org",
+}
 PARKED = ["domain for sale","buy this domain","this domain is for sale","domain is parked","parked free","parkingcrew",
           "sedoparking","account suspended","coming soon","under construction","website is under construction",
           "default web site page","welcome to nginx","apache2 ubuntu default page","it works!","index of /",
@@ -208,12 +223,20 @@ def corporate_text(*parts):
     return any(re.search(r"(?<![a-z])" + re.escape(term) + r"(?![a-z])", s) for term in CORPORATE_TERMS)
 
 
-UNSAFE = ["casino","betting","porn","xxx","escort","viagra","crypto giveaway","free bitcoin","loan approval","hack account"]
+UNSAFE = ["casino","betting","porn","xxx","escort","viagra","crypto giveaway","free bitcoin","loan approval","hack account",
+          "buy cocaine","buy heroin","buy meth","buy fentanyl","drug dealer","drugs for sale",
+          "hack facebook","hack instagram","hack whatsapp","hack any account","free followers","followers generator",
+          "credit card generator","carding","ddos service","keylogger","cracked games","serial key generator",
+          "warez","torrent download","free movie download","replica watches","payday loan"]
 
 # Hard reject: topics that never belong in Web Explorer.
-BLOCKED_WORDS = ["furry","furries","fursuit","fursuits","fursona","fursonas","porn","pornography","nsfw","hentai","fetish","fetishes","onlyfans","escort","escorts","erotic","erotica","nudes","nudity","bdsm","xxx","camgirl","milf"]
+BLOCKED_WORDS = ["furry","furries","fursuit","fursuits","fursona","fursonas","porn","pornography","nsfw","hentai","fetish","fetishes",
+                 "onlyfans","escort","escorts","erotic","erotica","nudes","nudity","bdsm","xxx","camgirl","milf",
+                 "cocaine","heroin","methamphetamine","fentanyl","crystal meth","escort service",
+                 "warez","cracked games","keylogger","ddos attack","carding"]
 # Soft: sensitive or unsure topics. Saved as unreviewed and hidden until Asser checks them.
-SOFT_WORDS = ["lgbt","lgbtq","queer","trans","transgender","non-binary","nonbinary","gay","lesbian","bisexual","pride","drag","witch","witchcraft","tarot","astrology","horoscope","occult","religion","religious","christian","muslim","islam","jewish","hindu","buddhist","atheist","politics","political","protest","activist","vegan","diet","weight loss","mental health","depression","anxiety","suicide","self harm","addiction","alcohol","drinking","weed","cannabis","marijuana","cbd","vape","vaping","smoking","tobacco","gambling","casino","betting","lottery","crypto","cryptocurrency","nft","stock","trading","forex","dating","sex","sexual","sexy","romance"]
+SOFT_WORDS = ["lgbt","lgbtq","queer","trans","transgender","non-binary","nonbinary","gay","lesbian","bisexual","pride","drag","witch","witchcraft","tarot","astrology","horoscope","occult","religion","religious","christian","muslim","islam","jewish","hindu","buddhist","atheist","politics","political","protest","activist","vegan","diet","weight loss","mental health","depression","anxiety","suicide","self harm","addiction","alcohol","drinking","weed","cannabis","marijuana","cbd","vape","vaping","smoking","tobacco","gambling","casino","betting","lottery","crypto","cryptocurrency","nft","stock","trading","forex","dating","sex","sexual","sexy","romance","nicotine","ketamine","opioid","opioids","abortion","immigration",
+          "election","war","weapon","weapons","firearm","firearms","military","extremism"]
 
 def word_hits(words, *parts):
     s = " ".join(x or "" for x in parts).lower()
@@ -280,7 +303,7 @@ def allowed(u):
         any(h.endswith("." + b) for b in BLOCKED_DOMAINS if b not in PLATFORM_ROOTS)
     ): return False
     if h.endswith(BAD_TLDS) or ".gov." in h or ".mil." in h: return False
-    if any(h == b or (h.endswith("." + b) and b not in PLATFORM_ROOTS) for b in BIG): return False
+    if any(h == b or (h.endswith("." + b) and b not in PLATFORM_ROOTS) for b in BIG | BANNED_HOSTS): return False
     if h in ("phys.org", "johndcook.com"): return False
     return True
 
@@ -457,12 +480,55 @@ def tidy_description(d, title):
     d = shorten(d)
     return d[0].upper() + d[1:]
 
+PROMO = ("buy now", "shop now", "click here", "limited time offer", "best deals", "sign up today",
+         "subscribe now", "get started today", "act now", "order now")
+
+def description_quality(d, source=0):
+    """Higher score for clear, useful descriptions. Returns 0 if not good enough."""
+    if not d or not good_description(d): return 0
+    low = d.lower()
+    if any(w in low for w in PROMO): return 0
+    words = len(d.split())
+    score = 1.0 + min(words, 22) / 22
+    if 75 <= len(d) <= 220: score += 0.8
+    if any(c in d for c in ".!?"): score += 0.2
+    return score + source
+
+def candidate_descriptions(p, title):
+    """Yield (text, source_bonus) from best source to weakest."""
+    for raw, bonus in [(p.meta.get("description", ""), 0.5), (p.meta.get("og:description", ""), 0.45),
+                       (p.meta.get("twitter:description", ""), 0.4)]:
+        d = tidy_description(raw, title)
+        if d: yield d, bonus
+    for para in p.paras:
+        if len(para.split()) < 8: continue
+        d = tidy_description(para, title)
+        if d: yield d, 0.2
+        # try single clear sentences inside long paragraphs
+        for sent in re.split(r"(?<=[.!?])\s+", para):
+            if 8 <= len(sent.split()) <= 35:
+                d = tidy_description(sent, title)
+                if d: yield d, 0.15
+    for head in p.heads[1:3]:
+        d = tidy_description(head, title)
+        if d: yield d, 0.05
+
 def best_description(p, title):
+    """Pick the strongest usable description: meta first, then a clear page sentence."""
+    best = ""; best_score = 0
+    fallback = ""
+    for d, bonus in candidate_descriptions(p, title):
+        if not fallback: fallback = d
+        score = description_quality(d, bonus)
+        if score > best_score:
+            best, best_score = d, score
+    if best: return best
+    # short descriptions are allowed later for play pages
     for raw in [p.meta.get("description", ""), p.meta.get("og:description", ""), p.meta.get("twitter:description", "")] \
                + [x for x in p.paras if len(x.split()) >= 8] + p.heads[1:3]:
         d = tidy_description(raw, title)
         if d: return d
-    return ""
+    return fallback
 
 # ---------------------------------------------------------------- quality gates (new websites)
 SELF_REF = re.compile(r"^(welcome to (my|our|the)\b|welcome!|click here|find out more|official (home|site|website) of|"
@@ -983,17 +1049,30 @@ def fingerprint(title, desc):
     return re.sub(r"[^a-z0-9]", "", (title + "|" + desc[:80]).lower())
 
 # ---------------------------------------------------------------- candidate sources
-DISCOVERY_TAGS = [
-    # wide mix: tools, learning, science, history, design, music, games, old web
-    "tools", "online tools", "productivity", "software", "code", "coding", "developer", "open source",
-    "science", "math", "physics", "astronomy", "space", "biology", "chemistry", "engineering",
-    "history", "archive", "museum", "library", "books", "reading", "language", "geography", "maps",
-    "data", "visualization", "education", "interactive", "experiment", "generator", "calculator",
-    "electronics", "robotics", "diy", "craft", "design", "typography", "drawing", "art", "pixel art",
-    "photography", "animation", "music", "radio", "sound", "synth", "instrument",
-    "games", "puzzle", "arcade", "card games", "board games", "word games", "strategy", "rpg",
-    "platformer", "simulation", "indie game", "retro", "8-bit", "ascii", "weird", "toys", "weather", "ocean",
-]
+DISCOVERY_TAGS = list(dict.fromkeys([
+    # tools and work
+    "tools", "online tools", "productivity", "software", "app", "code", "coding", "developer", "programming",
+    "open source", "linux", "terminal", "security", "privacy",
+    # learning and reference
+    "science", "math", "physics", "chemistry", "biology", "astronomy", "space", "geology", "ecology",
+    "climate", "engineering", "robotics", "electronics", "arduino", "3d printing", "data", "statistics",
+    "visualization", "education", "language", "dictionary", "encyclopedia", "wiki", "history", "archive",
+    "museum", "library", "books", "reading", "philosophy", "geography", "maps", "travel",
+    # making and design
+    "diy", "craft", "woodworking", "sewing", "knitting", "origami", "pottery", "drawing", "painting",
+    "design", "typography", "fonts", "calligraphy", "colors", "pixel art", "illustration", "comics",
+    "animation", "photography", "film", "architecture", "interior", "fashion",
+    # music and sound
+    "music", "radio", "sound", "synth", "instrument", "guitar", "piano", "drums", "podcast", "audio",
+    # nature and daily life
+    "nature", "plants", "gardening", "flowers", "animals", "pets", "ocean", "weather", "space",
+    "cooking", "recipes", "food", "baking", "tea", "coffee", "fitness", "yoga", "meditation",
+    # play and old web
+    "interactive", "experiment", "experiments", "generator", "calculator", "quiz", "games", "puzzle",
+    "arcade", "card games", "board games", "word games", "strategy", "rpg", "platformer", "simulation",
+    "indie game", "retro", "8-bit", "ascii", "geocities", "webring", "guestbook", "weird", "toys",
+    "clock", "map", "globe", "timeline",
+]))
 GAME_TAGS = ["games", "puzzle", "arcade", "card games", "board games", "word games", "strategy", "rpg",
              "platformer", "simulation", "indie game", "pixel art", "retro", "typing"]
 DISCOVERY_HUBS = (
@@ -1003,7 +1082,7 @@ DISCOVERY_HUBS = (
 )
 SOURCE_HEALTH = {}
 
-def source_hubs_for_run(run_date=TODAY, limit=90):
+def source_hubs_for_run(run_date=TODAY, limit=120):
     """Rotate the source registry by run time so every hour explores a fresh but repeatable slice."""
     seed = int(hashlib.sha256(run_date.encode()).hexdigest()[:12], 16)
     rng = random.Random(seed)
@@ -1058,6 +1137,13 @@ def sources(known):
         ("https://raw.githubusercontent.com/zhangdashan/awesome-web-games/main/README.md", "awesome web games"),
         ("https://raw.githubusercontent.com/zhangdashan/awesome-wilds/main/README.md", "awesome wilds"),
         ("https://raw.githubusercontent.com/zhangdashan/awesome-browser-games/master/README.md", "awesome browser games"),
+        ("https://pwa.directory/", "pwa directory"),
+        ("https://webapps.directory/", "web apps directory"),
+        ("https://powerfulwebsites.online/", "powerful websites"),
+        ("https://viralwalk.com/", "viralwalk"),
+        ("https://pointlesssites.com/", "pointless sites"),
+        ("https://www.owlboyzone.com/", "owlboyzone"),
+        ("https://curlie.org/", "curlie"),
     ]
     for url, src in creative_hubs:
         try:
@@ -1078,6 +1164,10 @@ def sources(known):
         ("https://geekring.net/", r'href="(https?://[^"\s]+)"', "geekring"),
         ("https://tildeverse.org/members/", r'href="(https?://[^"\s]+)"', "tildeverse"),
         ("https://search.marginalia.nu/explore/random", r'href="(https?://[^"\s]+)"', "marginalia"),
+        ("https://webring.xxiivv.com/", r'href="(https?://[^"\s]+)"', "xxiivv webring"),
+        ("https://indieweb.org/Webring", r'href="(https?://[^"\s]+)"', "indieweb webring"),
+        ("https://webring.dinhe.net/", r'href="(https?://[^"\s]+)"', "dinhe webring"),
+        ("https://indieweb.org/IndieWeb_Examples", r'href="(https?://[^"\s]+)"', "indieweb examples"),
     ]
     for url, pat, src in webring_and_club_sources:
         try:
@@ -1100,7 +1190,7 @@ def sources(known):
             for u in urls: add(u, src)
 
     # 5. Wiby Small-Web Random Jumps
-    for _ in range(30):
+    for _ in range(45):
         try: add(get("https://wiby.me/surprise/", timeout=6, limit=2000)[1], "wiby")
         except Exception: pass
 
@@ -1151,12 +1241,22 @@ def malware_hosts():
     except Exception as e: print("urlhaus", e); return set()
 
 def first_archive_year(url):
-    try:
-        q = urllib.parse.urlencode({"url": host(url), "output": "json", "filter": "statuscode:200", "limit": 1, "fl": "timestamp"})
-        rows = json.loads(get("https://web.archive.org/cdx/search/cdx?" + q, timeout=12)[2])
-        return int(rows[1][0][:4]) if len(rows) > 1 else None
-    except Exception:
-        return None
+    """Earliest 200 HTML snapshot on the Wayback Machine, for the host and www host."""
+    h = host(url)
+    hosts = [h] + ([("www." + h)] if not h.startswith("www.") else [])
+    if h.startswith("www."): hosts.append(h[4:])
+    years = []
+    for name in hosts:
+        q = urllib.parse.urlencode({"url": name + "/*", "output": "json", "filter": "statuscode:200",
+                                    "filter": "mimetype:text/html", "limit": 1, "fl": "timestamp"})
+        for attempt in range(2):
+            try:
+                rows = json.loads(get("https://web.archive.org/cdx/search/cdx?" + q, timeout=15)[2])
+                if len(rows) > 1 and rows[1][0][:4].isdigit(): years.append(int(rows[1][0][:4]))
+                break
+            except Exception:
+                if attempt == 0: time.sleep(1)
+    return min(years) if years else None
 
 # ---------------------------------------------------------------- database rules
 def better(s, o):
@@ -1373,8 +1473,8 @@ def main():
     # Archive years: websites never looked up, or not found and last tried 14+ days ago
     alive = [s for s in sites if s.get("status") != "dead"]
     pending = sorted([s for s in alive if not s.get("first_seen") and days_since(s.get("archive_checked", "")) >= 14],
-                     key=lambda s: s.get("archive_checked", ""))[:40]
-    with ThreadPoolExecutor(4) as ex: years = list(ex.map(lambda s: first_archive_year(s["url"]), pending))
+                     key=lambda s: s.get("archive_checked", ""))[:80]
+    with ThreadPoolExecutor(6) as ex: years = list(ex.map(lambda s: first_archive_year(s["url"]), pending))
     for s, y in zip(pending, years):
         s["archive_checked"] = TODAY
         if y: s["first_seen"] = y

@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageStat
 from pathlib import Path
 
 DIR = Path("docs/screenshots")
-MAX_NEW = 150
+MAX_NEW = 200
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 WebExplorer/4.0"
 BLOCKED_SCREEN_TEXT = ("cloudflare", "just a moment", "verify you are human", "access denied", "403 forbidden",
                        "forbidden", "blocked", "captcha", "enable javascript", "page not found", "404 not found",
@@ -77,7 +77,7 @@ def file_screenshot_reason(path: Path, site: dict) -> str:
         return "unreadable"
 
 def fetch_mshots(url: str):
-    mshots_url = "https://s.wordpress.com/mshots/v1/" + urllib.parse.quote(url, safe="") + "?w=720"
+    mshots_url = "https://s.wordpress.com/mshots/v1/" + urllib.parse.quote(url, safe="") + "?w=1024"
     headers = {"User-Agent": USER_AGENT}
     for attempt in range(2):
         try:
@@ -95,7 +95,7 @@ def fetch_mshots(url: str):
 def fetch_backup_proxy(url: str):
     headers = {"User-Agent": USER_AGENT}
     try:
-        t_url = "https://image.thum.io/get/width/720/crop/540/noanimate/" + url
+        t_url = "https://image.thum.io/get/width/960/crop/600/noanimate/" + url
         req = urllib.request.Request(t_url, headers=headers)
         with urllib.request.urlopen(req, timeout=12) as response:
             data = response.read(2000000)
@@ -115,23 +115,34 @@ def fetch_backup_proxy(url: str):
     return None
 
 def fetch_og_image(url: str):
+    """Use the site's own social image: og:image, secure URL, or twitter:image."""
     headers = {"User-Agent": USER_AGENT, "Accept": "text/html,application/xhtml+xml"}
     try:
         req = urllib.request.Request(url, headers=headers)
         with urllib.request.urlopen(req, timeout=7) as resp:
             html = resp.read(350000).decode("utf-8", errors="ignore")
-        m = re.search(r"<meta\s+[^>]*property=[\"\x27]og:image[\"\x27][^>]*content=[\"\x27](https?://[^\"\x27]+)[\"\x27]", html, re.I)
-        if not m:
-            m = re.search(r"<meta\s+[^>]*content=[\"\x27](https?://[^\"\x27]+)[\"\x27][^>]*property=[\"\x27]og:image[\"\x27]", html, re.I)
-        if m:
-            img_url = m.group(1)
+    except Exception:
+        return None
+    tags = re.findall(r"<meta\s+[^>]+>", html, re.I)
+    candidates = []
+    for tag in tags:
+        if not re.search(r"(og:image(:secure_url)?|twitter:image(:src)?)", tag, re.I):
+            continue
+        key = re.search(r"(?:property|name)=[\"\x27]([^\"\x27]+)[\"\x27]", tag, re.I)
+        val = re.search(r"content=[\"\x27]([^\"\x27]+)[\"\x27]", tag, re.I)
+        if key and val and key.group(1).lower() in ("og:image", "og:image:secure_url", "twitter:image", "twitter:image:src"):
+            img = urllib.parse.urljoin(url, val.group(1).strip())
+            if img.startswith(("http://", "https://")):
+                candidates.append(img)
+    for img_url in list(dict.fromkeys(candidates))[:3]:
+        try:
             req2 = urllib.request.Request(img_url, headers={"User-Agent": USER_AGENT})
             with urllib.request.urlopen(req2, timeout=8) as r2:
                 data = r2.read(2000000)
                 if is_valid_image(data):
                     return data
-    except Exception:
-        pass
+        except Exception:
+            continue
     return None
 
 def synthesize_local_fallback(site: dict, dest: Path):
@@ -161,9 +172,16 @@ def synthesize_local_fallback(site: dict, dest: Path):
     draw.ellipse((84, 40, 96, 52), fill=(16, 185, 129))
 
     font = ImageFont.load_default()
+    for fp in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"):
+        try:
+            font = ImageFont.truetype(fp, 24); big = ImageFont.truetype(fp, 34); break
+        except Exception:
+            big = font
+    else:
+        big = font
     draw.text((115, 40), domain, fill=(220, 220, 220), font=font)
     draw.text((400, 205), f"[{cat}]", fill=(168, 85, 247), anchor="mt", font=font)
-    draw.text((400, 250), title, fill=(255, 255, 255), anchor="mt", font=font)
+    draw.text((400, 250), title, fill=(255, 255, 255), anchor="mt", font=big)
     draw.text((400, 295), vibes, fill=(180, 180, 180), anchor="mt", font=font)
     draw.text((400, 435), "WEB EXPLORER ARCHIVE ARTIFACT", fill=(130, 130, 130), anchor="mt", font=font)
     image.save(dest, format="JPEG", quality=90)

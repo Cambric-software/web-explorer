@@ -52,7 +52,7 @@ Built by **Cambric Software & Hardware Studios**. Founder: Asser Karim.
 |---|---|---|
 | Website | `docs/` | Live on GitHub Pages; plain HTML, CSS and JavaScript |
 | Discovery robot (v4) | `engine/crawl.py` | Runs every hour and on demand |
-| Preview pictures | `engine/screenshots.py` | Captures up to 150 new pictures per run |
+| Preview pictures | `engine/screenshots.py` | Captures up to 200 new pictures per run |
 | Search-engine pages, RSS | `engine/publish.py` | Rebuilt on every run |
 | Wake-up trigger | Cloudflare Worker `web-explorer-cron` | Calls the workflow every hour at :17 |
 | Tests | `tests/` | Node route tests and Python robot tests |
@@ -139,8 +139,8 @@ Each run does these jobs:
 2. **Discover**: gathers candidates from rotating topic pages on small-web
    hosts, curated awesome lists, indie directories, webrings and link lists,
    plus visitor suggestions sent through the Nominate a Website form (stored
-   in Supabase). Topics cover tools, science, history, maps, music, art, games,
-   learning and more. The robot rejects blogs, pure course pages, news,
+   in Supabase). Topics cover tools, science, history, maps, music, design,
+   nature, food, learning, games and more (126 topics, 266 rotating hub pages). The robot rejects blogs, pure course pages, news,
    corporate sites, adult or profane content, and pages with generic or
    placeholder names. At most 35 new websites are accepted per run, with a cap
    of 8 per category and platform caps so one host cannot fill the list. GitHub
@@ -157,8 +157,8 @@ Each run does these jobs:
    Sensitive topics found with `SOFT_WORDS` are saved as **unreviewed** and stay
    hidden until the owner checks them. Clean finds are saved as **verified** by
    the robot and show up by themselves.
-7. **Archive**: looks up the first Internet Archive year for up to 40 websites
-   per run.
+7. **Archive**: looks up the earliest Internet Archive snapshot of each website
+   (host and www host, 200 HTML pages) for up to 80 websites per run.
 
 Websites edited in the control room or added by hand are **hand-checked**:
 their name, description and category are locked from the robot. The owner also
@@ -185,7 +185,7 @@ A candidate found by the robot is stored only if it passes all of these:
 | Not blocked | No bot walls, error pages, or "page not found" |
 | Real content | At least 40 words of visible text |
 | Unique | Its domain is not already stored |
-| Safe | No gambling, adult, or scam signals; big platforms excluded |
+| Safe | No gambling, adult, drug, piracy, or scam signals; big platforms, banned hosts and link shorteners excluded |
 | Topic | Furry, adult and fetish topics are rejected. Sensitive topics (religion, politics, health, romance and similar) are saved as unreviewed and stay hidden until the owner checks them |
 | Category | Must clearly fit one of the catalog categories |
 
@@ -242,7 +242,7 @@ docs/                    The website served by GitHub Pages
   embed.html, embed.js   Site-of-the-day widget
 engine/
   crawl.py               Discovery, verification, sorting, topic filter, rechecks
-  screenshots.py         Preview pictures (up to 150 new per run)
+  screenshots.py         Preview pictures (up to 200 new per run)
   publish.py             Category pages, sitemap, robots.txt, RSS
 tests/                   Node site tests and Python robot tests
 .github/workflows/       The hourly robot workflow
