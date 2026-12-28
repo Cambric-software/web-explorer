@@ -14115,6 +14115,76 @@
    "archive_checked": "2026-12-28",
    "first_seen": 2021,
    "screenshot_file": "81e718a22afba3830386.jpg"
+  },
+  {
+   "url": "https://playhorizon.dev",
+   "title": "Horizon: Minecraft in Rust",
+   "description": "Minecraft: Java Edition rebuilt in Rust by a small group of contributors. It loads your existing worlds and checks itself against the vanilla game. Free and open source.",
+   "category": "Games",
+   "source": "Manual",
+   "status": "ok",
+   "review": "verified",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "fails": 0,
+   "https": true,
+   "words": 0,
+   "embed": true,
+   "locked": true,
+   "brick": false,
+   "tech": [
+    "Rust",
+    "wgpu"
+   ],
+   "vibes": [
+    "open source",
+    "fascinating"
+   ],
+   "tags": [
+    "minecraft",
+    "rust",
+    "game engine"
+   ],
+   "confidence": 1,
+   "screenshot_file": "bc2be3c6fe69b3004407.jpg",
+   "lang": "en",
+   "load_time": 0,
+   "safety_checked": "2026-12-28"
+  },
+  {
+   "url": "https://freebuff.com",
+   "title": "Freebuff",
+   "description": "A free AI coding agent and personal assistant for desktop, phone, browser and terminal. Code, Chat and Buffy work with no card and no API key.",
+   "category": "Developer",
+   "source": "Manual",
+   "status": "ok",
+   "review": "verified",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "fails": 0,
+   "https": true,
+   "words": 0,
+   "embed": true,
+   "locked": true,
+   "brick": false,
+   "tech": [
+    "TypeScript",
+    "AI"
+   ],
+   "vibes": [
+    "useful",
+    "free"
+   ],
+   "tags": [
+    "ai",
+    "coding agent",
+    "assistant"
+   ],
+   "confidence": 1,
+   "screenshot_file": "e83a843b3217c22af01a.jpg",
+   "lang": "en",
+   "load_time": 0,
+   "safety_checked": "2026-12-28"
   }
  ]
 }
