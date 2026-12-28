@@ -9335,59 +9335,6 @@
    "archive_checked": "2026-12-26"
   },
   {
-   "url": "https://letrasdiferente.neocities.org",
-   "source": "neocities typography",
-   "status": "ok",
-   "review": "unreviewed",
-   "added": "2026-12-25",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "letrasdiferente.neocities.org"
-   ],
-   "lang": "pt",
-   "load_time": 0.1,
-   "https": true,
-   "words": 177,
-   "embed": true,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "Neocities",
-    "Hand-coded",
-    "No JavaScript"
-   ],
-   "vector": [
-    0.1,
-    0.05,
-    0,
-    0.05,
-    0.1,
-    0.3,
-    0.1,
-    0.259,
-    0.55,
-    0.77,
-    0.3,
-    0.85,
-    1,
-    0.85,
-    0,
-    0.85
-   ],
-   "title": "Letras diferentes",
-   "description": "Guia curto e feito à mão sobre letras diferentes: o que são, como funcionam no Unicode e onde usar sem atrapalhar a leitura.",
-   "category": "Retro",
-   "confidence": 1,
-   "tags": [],
-   "fingerprint": "letrasdiferentesguiacurtoefeitomosobreletrasdiferentesoquesocomofuncionamnou",
-   "vibes": [
-    "handmade",
-    "minimal"
-   ],
-   "screenshot_file": "dd226621e747d6a2c30a.jpg",
-   "archive_checked": "2026-12-26"
-  },
-  {
    "url": "https://tralalelotralalaliga.neocities.org",
    "source": "neocities audio",
    "status": "ok",
@@ -10243,59 +10190,6 @@
    "archive_checked": "2026-12-26",
    "first_seen": 2025,
    "screenshot_file": "2893a773227f19b9b317.jpg"
-  },
-  {
-   "url": "https://letrasbonitas.neocities.org",
-   "source": "neocities typography",
-   "status": "ok",
-   "review": "unreviewed",
-   "added": "2026-12-26",
-   "checked": "2026-12-27",
-   "fails": 0,
-   "aliases": [
-    "letrasbonitas.neocities.org"
-   ],
-   "lang": "en",
-   "load_time": 0.1,
-   "https": true,
-   "words": 271,
-   "embed": true,
-   "safety_checked": "2026-12-27",
-   "tech": [
-    "Neocities",
-    "Hand-coded",
-    "No JavaScript"
-   ],
-   "vector": [
-    0.22,
-    0.05,
-    0,
-    0.05,
-    0.1,
-    0.3,
-    0.1,
-    0.29,
-    0.55,
-    0.77,
-    0.15,
-    0.85,
-    1,
-    0.85,
-    0,
-    0.85
-   ],
-   "title": "LetrasBonitasHub",
-   "description": "LetrasBonitasHub resources for stylish text, fancy letters, Instagram bio fonts, TikTok names, WhatsApp styles, cursive letters, aesthetic letters, gothic text, and copy-paste Unicode symbols.",
-   "category": "Retro",
-   "confidence": 0.8,
-   "tags": [],
-   "fingerprint": "letrasbonitashubletrasbonitashubresourcesforstylishtextfancylettersinstagrambiofonts",
-   "vibes": [
-    "handmade",
-    "minimal"
-   ],
-   "archive_checked": "2026-12-26",
-   "screenshot_file": "c5bddb1aed0e38ca250b.jpg"
   },
   {
    "url": "https://tg-music.neocities.org",
