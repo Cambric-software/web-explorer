@@ -154,3 +154,8 @@ html[data-theme=terminal] .tag{border-style:dashed;border-radius:0}
 .feed-badge{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;font-size:.72rem;border-radius:999px;border:1px solid var(--acc);color:var(--acc);text-decoration:none;transition:all .15s ease}
 .feed-badge:hover{background:var(--acc);color:var(--bg)}
 .fresh-dot{width:6px;height:6px;border-radius:50%;background:#4ade80;display:inline-block;box-shadow:0 0 6px #4ade80;margin-right:4px}
+/* "More" group in the header navigation */
+.nav-more{position:relative}.nav-more summary{color:var(--muted);cursor:pointer;list-style:none}.nav-more summary::-webkit-details-marker{display:none}.nav-more summary::after{content:" ▾"}
+.nav-more summary:hover,.nav-more[open] summary,.nav-more.on summary{color:var(--acc)}
+.nav-more div{position:absolute;right:0;top:calc(100% + 10px);z-index:30;min-width:160px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:6px 0;display:flex;flex-direction:column}
+.nav-more div a{padding:9px 16px}
