@@ -9781,63 +9781,6 @@
    "archive_checked": "2026-12-26"
   },
   {
-   "url": "https://tdin3d.neocities.org",
-   "source": "neocities 3d art",
-   "status": "ok",
-   "review": "unreviewed",
-   "added": "2026-12-25",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "tdin3d.neocities.org"
-   ],
-   "lang": "en",
-   "load_time": 0.12,
-   "https": true,
-   "words": 292,
-   "embed": true,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "jQuery",
-    "Bootstrap",
-    "Neocities",
-    "Hand-coded"
-   ],
-   "vector": [
-    0.1,
-    0.29,
-    0,
-    0.7,
-    0.1,
-    0.3,
-    0.2,
-    0.297,
-    0.2,
-    0.15,
-    0.3,
-    0.85,
-    1,
-    0.85,
-    0,
-    0.85
-   ],
-   "title": "Artist",
-   "description": "I am a non-binary artist with an Advanced Diploma of Professional Game Development specializing in 3D Art and Animation.",
-   "category": "Art",
-   "confidence": 0.72,
-   "tags": [],
-   "fingerprint": "artistiamanonbinaryartistwithanadvanceddiplomaofprofessionalgamedevelopme",
-   "vibes": [
-    "artsy",
-    "playful",
-    "handmade",
-    "minimal"
-   ],
-   "screenshot_file": "57e78a1cbfd166387558.jpg",
-   "archive_checked": "2026-12-26",
-   "first_seen": 2023
-  },
-  {
    "url": "https://lana-modritsch.neocities.org",
    "source": "neocities 3d",
    "status": "ok",
@@ -12003,7 +11946,7 @@
    "url": "https://sylvaris.neocities.org",
    "source": "neocities rpg",
    "status": "ok",
-   "review": "unreviewed",
+   "review": "verified",
    "added": "2026-12-26",
    "checked": "2026-12-27",
    "fails": 0,
@@ -12041,7 +11984,7 @@
    "title": "AuroraNightwing",
    "description": "Slots are currently available! Check out my pricing & terms or head straight to my Ko-fi to request a slot.",
    "category": "Retro",
-   "confidence": 0.6,
+   "confidence": 1,
    "tags": [
     "Art"
    ],
@@ -12052,7 +11995,8 @@
     "minimal"
    ],
    "archive_checked": "2026-12-26",
-   "screenshot_file": "47448b276b576c79e7f0.jpg"
+   "screenshot_file": "47448b276b576c79e7f0.jpg",
+   "locked": true
   },
   {
    "url": "https://choruscreaturesx.neocities.org",
