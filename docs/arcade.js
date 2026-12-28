@@ -1,11 +1,12 @@
 // Arcade Mode sound effects + Explorer Passport & Badges.
 // Sounds are generated in the browser (no audio files, nothing downloaded). Off by default.
 // Uses app.js globals: SITES, ALL, store, esc, history, favs, votes, lists, notice, C.
-(function(){
+// Loaded before app.js, so it waits for the page (and app.js) to finish loading before it starts.
+(function(){const boot=function(){
   const $=s=>document.querySelector(s);
   // ---------------- Arcade sounds
   let on=store.get('sound',false),ctx=null;
-  function tone(freq,dur,type='square',when=0,vol=.06){if(!on)return;try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();
+  function tone(freq,dur,type='square',when=0,vol=.06){if(!on)return;try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();if(ctx.state==='suspended')ctx.resume();
     const t=ctx.currentTime+when,o=ctx.createOscillator(),g=ctx.createGain();o.type=type;o.frequency.setValueAtTime(freq,t);
     g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g).connect(ctx.destination);o.start(t);o.stop(t+dur+.02)}catch{}}
   const SFX={
@@ -61,4 +62,5 @@
   document.addEventListener('click',()=>setTimeout(()=>check(false),50));
   window.addEventListener('hashchange',()=>{if(location.hash==='#passport')render();if(location.hash==='#settings')soundUi()});
   const ready=setInterval(()=>{if(!ALL.length&&!document.querySelector('#go')?.disabled)return;clearInterval(ready);soundUi();check(true);if(location.hash==='#passport')render()},150);
-})();
+  soundUi();
+};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot()})();
