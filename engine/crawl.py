@@ -204,6 +204,15 @@ def corporate_text(*parts):
 
 UNSAFE = ["casino","betting","porn","xxx","escort","viagra","crypto giveaway","free bitcoin","loan approval","hack account"]
 
+# Hard reject: topics that never belong in Web Explorer.
+BLOCKED_WORDS = ["furry","furries","fursuit","fursuits","fursona","fursonas","porn","pornography","nsfw","hentai","fetish","fetishes","onlyfans","escort","escorts","erotic","erotica","nudes","nudity","bdsm","xxx","camgirl","milf"]
+# Soft: sensitive or unsure topics. Saved as unreviewed and hidden until Asser checks them.
+SOFT_WORDS = ["lgbt","lgbtq","queer","trans","transgender","non-binary","nonbinary","gay","lesbian","bisexual","pride","drag","witch","witchcraft","tarot","astrology","horoscope","occult","religion","religious","christian","muslim","islam","jewish","hindu","buddhist","atheist","politics","political","protest","activist","vegan","diet","weight loss","mental health","depression","anxiety","suicide","self harm","addiction","alcohol","drinking","weed","cannabis","marijuana","cbd","vape","vaping","smoking","tobacco","gambling","casino","betting","lottery","crypto","cryptocurrency","nft","stock","trading","forex","dating","sex","sexual","sexy","romance"]
+
+def word_hits(words, *parts):
+    s = " ".join(x or "" for x in parts).lower()
+    return [w for w in words if re.search(r"(?<![a-z0-9])" + re.escape(w) + r"(?![a-z0-9])", s)]
+
 # ---------------------------------------------------------------- addresses
 TRACKING = re.compile(r"^(utm_|fbclid|gclid|mc_|ref$|ref_|source$|igshid)")
 STRIP_PREFIX = ("www.", "www1.", "www2.", "www3.", "m.", "mobile.", "amp.")
@@ -887,6 +896,9 @@ def verify(url, strict=True):
     play = strict and playful(p, html, title, h)
     if strict and not (good_description(desc) or (play and play_description(desc))): return None, "weak description"
     if unsafe_text(desc): return None, "unsafe"
+    topic_text = " ".join([title, " ".join(p.heads[:8]), desc, visible[:6000]])
+    if word_hits(BLOCKED_WORDS, topic_text): return None, "blocked topic"
+    soft = word_hits(SOFT_WORDS, topic_text)
     if strict and description_context_reason(p, title, desc): return None, "description out of context"
     if deep_check_subpages(final, p.anchors): return None, "unsafe subpage"
     body = " ".join(p.heads + p.paras)
@@ -909,7 +921,7 @@ def verify(url, strict=True):
             "category": cat, "confidence": conf, "tags": tags, "tech": tech, "vibes": vibe, "lang": lang, "load_time": secs,
             "https": final.startswith("https"), "words": len(p.words), "embed": embeddable(headers),
             "aliases": sorted(alias), "fingerprint": fingerprint(title, desc),
-            "feed_url": feed_url, "last_tended": last_tended, "links": [a for a, _ in anchors if a.startswith("http")][:120], "anchors": anchors}, "ok"
+            "feed_url": feed_url, "last_tended": last_tended, "links": [a for a, _ in anchors if a.startswith("http")][:120], "anchors": anchors, "soft_topic": soft}, "ok"
 
 def safe_verify(u, strict=True):
     try: return verify(u, strict)
@@ -1274,8 +1286,10 @@ def main():
             count(log, "blog quota exceeded"); continue
         if is_blog: blog_added += 1
         known.update(r["aliases"]); fps.add(r["fingerprint"]); added += 1
-        s = {"url": r["url"], "source": src, "status": "ok", "review": "unreviewed", "added": TODAY, "checked": TODAY,
+        soft = r.get("soft_topic") or []
+        s = {"url": r["url"], "source": src, "status": "ok", "review": "unreviewed" if soft else "verified", "added": TODAY, "checked": TODAY,
              "fails": 0, "aliases": r["aliases"]}
+        if soft: s["review_note"] = "soft topic: " + ", ".join(soft[:5])
         apply(s, r); sites.append(s)
 
     # Recheck: everything older than 30 days first, then the oldest-checked
@@ -1288,6 +1302,9 @@ def main():
     for s, (r, why) in zip(old, chk):
         s["checked"] = TODAY
         if r: s["fails"] = 0; apply(s, r); s["status"] = s["status"] if s.get("locked") else "ok"; continue
+        if why == "blocked topic":
+            if not s.get("locked") and s.get("review") != "flagged": s["review"] = "flagged"; s["flag_reason"] = "blocked topic"; flagged += 1
+            continue
         s["fails"] = s.get("fails", 0) + 1; s["robot_note"] = f"{why} ({TODAY})"
         if why == "unsafe" and not s.get("locked"): s["review"] = "flagged"; s["flag_reason"] = "unsafe words found"; flagged += 1
         if s.get("locked"): continue  # hand-checked: report only, never change status
@@ -1321,8 +1338,9 @@ def main():
                newly_dead=died, flagged=flagged, malware_list=len(bad_hosts), archive_years=sum(1 for y in years if y))
     st.update(total=len(visible), dead=len(sites) - len(alive), flagged=sum(1 for s in sites if s.get("review") == "flagged"),
               runs=st.get("runs", 0) + 1, last_run=log["started"], found_last_run=added, beta=beta,
-              candidates_checked=len(cand), categories=cats, bot_version=4)
-    st["history"] = (st.get("history", []) + [{"date": TODAY, "added": added, "total": len(visible)}])[-240:]
+              categories=cats, bot_version=4)
+    for stale in ("total_sites", "candidates_checked", "last_audit"): st.pop(stale, None)
+    st["history"] = (st.get("history", []) + [{"date": TODAY, "added": added, "total": len(visible)}])[-30:]
     st["runs_log"] = ([log] + st.get("runs_log", []))[:30]
     safe_save_json(DB, db, min_entries=50, key="sites"); safe_save_json(STATS, st, min_entries=0, key=None)
     print(json.dumps(log, indent=1))

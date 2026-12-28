@@ -5,9 +5,9 @@
 (function(){
   const $=s=>document.querySelector(s),MAX=5;
   let book=store.get('mystery',{}),day=today();
-  function today(){return new Date().toISOString().slice(0,10)}
+  function today(){return typeof ExplorerCore!=='undefined'&&ExplorerCore.localDate?ExplorerCore.localDate():new Date().toLocaleDateString('en-CA')}
   function seed(str){let n=2166136261;for(const c of str)n=Math.imul(n^c.charCodeAt(0),16777619)>>>0;return n}
-  function pool(){return SITES.filter(s=>s.title&&s.description&&s.review!=='flagged')}
+  function pool(){return SITES.filter(s=>s.title&&s.description&&s.review==='verified')}
   function secret(d){const p=[...pool()].sort((a,b)=>a.url.localeCompare(b.url));return p.length?p[seed('mystery:'+d)%p.length]:null}
   function choices(d,s){const p=pool().filter(x=>x.url!==s.url&&x.title!==s.title),out=[s],used=new Set([s.title]);let n=seed('choices:'+d);
     while(out.length<4&&used.size<p.length+1){n=Math.imul(n,1103515245)+12345>>>0;const x=p[n%p.length];if(!used.has(x.title)){used.add(x.title);out.push(x)}}

@@ -18,13 +18,13 @@
   function shuffle(arr,seed){const r=seeded(seed),a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
   const week=(()=>{const d=new Date(),y=new Date(Date.UTC(d.getUTCFullYear(),0,1));return d.getUTCFullYear()+'-w'+Math.ceil(((d-y)/864e5+y.getUTCDay()+1)/7)})();
   const TRAILS=[
-    {id:'small-web',name:'Digital Garden Pilgrimage',vibe:'Hand-crafted personal homepages, quiet hypertext notes, and indie web sanctuaries.',icon:'🌿',pick:s=>['Personal','Retro'].includes(s.category)},
-    {id:'makers',name:"The Artisan's Workshop",vibe:'Single-purpose indie utilities, clever browser tools, and things built with care.',icon:'🛠',pick:s=>['Technology','Tools','Developer'].includes(s.category)},
-    {id:'curious',name:'Field Notes & Deep Lore',vibe:'Obscure reference archives, living encyclopedias, and lifelong curiosity projects.',icon:'🔭',pick:s=>['Science','Education'].includes(s.category)},
+    {id:'small-web',name:'Digital Garden Pilgrimage',vibe:'Hand-crafted personal homepages, quiet hypertext notes, and indie web sanctuaries.',icon:'🌿',pick:s=>['Retro','Creative'].includes(s.category)},
+    {id:'makers',name:"The Artisan's Workshop",vibe:'Single-purpose indie utilities, clever browser tools, and things built with care.',icon:'🛠',pick:s=>['Tools','Developer'].includes(s.category)},
+    {id:'curious',name:'Field Notes & Deep Lore',vibe:'Obscure reference archives, living encyclopedias, and lifelong curiosity projects.',icon:'🔭',pick:s=>s.category==='Curiosities'},
     {id:'play',name:'Interactive Canvas & Web Toys',vibe:'Playful browser experiments, generative audio, and tactile screen art.',icon:'🎨',pick:s=>['Games','Art'].includes(s.category)},
     {id:'capsule',name:'Web 1.0 Preserved Relics',vibe:'The oldest corners of the open web still breathing today, chronological order.',icon:'⏳',pick:s=>Number(s.first_seen)>0,order:a=>a.sort((x,y)=>x.first_seen-y.first_seen)},
     {id:'fresh',name:'Freshly Cataloged Finds',vibe:'The most recent hand-crafted pages discovered and welcomed into the archive.',icon:'🧭',pick:()=>true,order:a=>a.sort((x,y)=>(y.added||'').localeCompare(x.added||''))},
-    {id:'wildcard',name:'Delightful Anomalies',vibe:'Unclassifiable passion projects, strange personal museums, and joyful curiosities.',icon:'🎲',pick:s=>['Random','Communities','News'].includes(s.category)}];
+    {id:'wildcard',name:'Delightful Anomalies',vibe:'Unclassifiable passion projects, strange personal museums, and joyful curiosities.',icon:'🎲',pick:s=>['Creative','Curiosities'].includes(s.category)}];
   const STOPS=8;
   function stops(t){let a=SITES.filter(t.pick);a=t.order?t.order(a):shuffle(a.sort((x,y)=>x.url.localeCompare(y.url)),week+t.id);return a.slice(0,STOPS)}
   let progress=store.get('journeys',{}),J=null;

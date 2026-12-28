@@ -12,7 +12,7 @@ def generate():
     for s in db['sites']:
         s['screenshot_file']=hashlib.sha256(s['url'].encode()).hexdigest()[:20]+'.jpg'
     (ROOT/'data/sites.json').write_text(json.dumps(db,indent=1,ensure_ascii=False), encoding='utf-8')
-    sites=[s for s in db['sites'] if s.get('status')!='dead' and s.get('review')!='flagged']
+    sites=[s for s in db['sites'] if s.get('status')!='dead' and s.get('review')=='verified']
     categories=sorted({s['category'] for s in sites})
     import shutil; shutil.rmtree(ROOT/'categories',ignore_errors=True)
     sitemap=Element('urlset',xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')

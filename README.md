@@ -77,14 +77,14 @@ Built by **Cambric Software & Hardware Studios**. Founder: Asser Karim.
   Save buttons. Websites that refuse previews open in a new tab.
 - **Time Warp** slider (1994–2026): restyles the site like the web of that era
   (Web 1.0, Y2K, Web 2.0) and shows only websites that already existed then.
-- **Vibe Journeys**: themed trails of 8 websites (Small Web Wander, Maker's
-  Bench, Curious Minds, Play & Make, Time Capsule, Fresh Off the Robot,
-  Wildcard) walked one stop at a time in the Stumble Bar. New trails weekly.
+- **Vibe Journeys**: themed trails of 8 websites (Digital Garden Pilgrimage,
+  The Artisan's Workshop, Field Notes & Deep Lore, Interactive Canvas & Web Toys,
+  Web 1.0 Preserved Relics, Freshly Cataloged Finds, Delightful Anomalies)
+  walked one stop at a time in the Stumble Bar. New trails weekly.
 - **Galaxy map**: every website is a star, grouped into constellations by
   category. Drag, zoom, and click a star to visit it.
-- **Hall of Fame · Top 25**: a personal ranking from your own votes, and a
-  global ranking. Visitors share their votes with a pre-filled GitHub issue;
-  the robot counts one vote set per account every hour.
+- **Hall of Fame · Top 25**: a personal ranking from your own votes. Votes are
+  saved in your browser.
 - **Arcade Mode** — optional little 8-bit sound effects for exploring, voting and saving (turn on in Settings; sounds are made in your browser, no files).
 - **Explorer Passport & Badges** — a personal passport page with your rank, stats, category stamps and 16 badges to unlock. Stored only in your browser.
 - **Daily Mystery & Calendar**: a date-seeded website puzzle with clues, scoring,
@@ -155,10 +155,11 @@ A candidate is stored only if it passes all of these:
 | Real content | At least 40 words of visible text |
 | Unique | Its domain is not already stored |
 | Safe | No gambling, adult, or scam signals; big platforms excluded |
+| Topic | Furry, adult and fetish topics are rejected. Sensitive topics (religion, politics, health, romance) wait as unreviewed and stay hidden until the owner checks them |
 
 ## Categories
 
-Games, Art, Retro, Tools, Creative, Curiosities, Technology, and Developer.
+Art, Creative, Curiosities, Developer, Games, Retro, and Tools.
 The crawler no longer adds blogs, education, news, communities, personal,
 business, science, or random-category pages.
 
