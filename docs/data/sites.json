@@ -9466,58 +9466,6 @@
    "first_seen": 2023
   },
   {
-   "url": "https://kasilifestyle3d.neocities.org",
-   "source": "neocities indie game",
-   "status": "ok",
-   "review": "unreviewed",
-   "added": "2026-12-25",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "kasilifestyle3d.neocities.org"
-   ],
-   "lang": "en",
-   "load_time": 0.11,
-   "https": true,
-   "words": 88,
-   "embed": true,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "Neocities",
-    "Hand-coded"
-   ],
-   "vector": [
-    0.22,
-    0.05,
-    0,
-    0.05,
-    0.1,
-    0.3,
-    0.1,
-    0.229,
-    0.55,
-    0.77,
-    0.15,
-    0.85,
-    1,
-    0.85,
-    0,
-    0.85
-   ],
-   "title": "Kasi Lifestyle 3D Mod Download",
-   "description": "Dive into a beautifully optimized urban open-world simulation engine built natively for mobile.",
-   "category": "Retro",
-   "confidence": 0.76,
-   "tags": [],
-   "fingerprint": "kasilifestyle3dmoddownloaddiveintoabeautifullyoptimizedurbanopenworldsimulationenginebuiltnativ",
-   "vibes": [
-    "handmade",
-    "minimal"
-   ],
-   "screenshot_file": "6d40f00af8e7960b965b.jpg",
-   "archive_checked": "2026-12-26"
-  },
-  {
    "url": "https://wallart.neocities.org",
    "source": "neocities canvas",
    "status": "ok",
@@ -14696,61 +14644,6 @@
    ],
    "archive_checked": "2026-12-28",
    "screenshot_file": "af65aa868e2a83b3e9bc.jpg"
-  },
-  {
-   "url": "https://madfur.neocities.org",
-   "source": "neocities 3d",
-   "status": "ok",
-   "review": "unreviewed",
-   "added": "2026-12-28",
-   "checked": "2026-12-28",
-   "fails": 0,
-   "aliases": [
-    "madfur.neocities.org"
-   ],
-   "lang": "?",
-   "load_time": 0.13,
-   "https": true,
-   "words": 98,
-   "embed": true,
-   "safety_checked": "2026-12-28",
-   "tech": [
-    "Neocities",
-    "Hand-coded"
-   ],
-   "vector": [
-    0.1,
-    0.05,
-    0,
-    0.15,
-    0.1,
-    0.3,
-    0.1,
-    0.233,
-    0.55,
-    0.77,
-    0.15,
-    0.85,
-    1,
-    0.85,
-    0,
-    0.85
-   ],
-   "title": "Nenufaru",
-   "description": "Hello! I have multiple names like Choco, Chokito or Nenufaru but I'm more commonly known as Choco/Choko <3",
-   "category": "Retro",
-   "confidence": 0.6,
-   "tags": [
-    "Art"
-   ],
-   "fingerprint": "nenufaruhelloihavemultiplenameslikechocochokitoornenufarubutimmorecommon",
-   "vibes": [
-    "artsy",
-    "handmade",
-    "minimal"
-   ],
-   "archive_checked": "2026-12-28",
-   "screenshot_file": "4d696ac697b9ee6c8860.jpg"
   }
  ]
 }
