@@ -14185,6 +14185,211 @@
    "lang": "en",
    "load_time": 0,
    "safety_checked": "2026-12-28"
+  },
+  {
+   "url": "https://www.photopea.com",
+   "title": "Photopea",
+   "description": "A full photo and vector editor in the browser, built by one developer. It opens PSD files and runs free.",
+   "category": "Creative",
+   "source": "Manual",
+   "status": "ok",
+   "review": "verified",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "fails": 0,
+   "https": true,
+   "words": 0,
+   "embed": true,
+   "locked": true,
+   "brick": false,
+   "tech": [
+    "JavaScript"
+   ],
+   "vibes": [
+    "useful",
+    "free"
+   ],
+   "tags": [
+    "photo editor",
+    "design",
+    "browser app"
+   ],
+   "confidence": 1,
+   "screenshot_file": "08cb3bfe90b4bcc0c2e3.jpg",
+   "lang": "en",
+   "load_time": 0,
+   "safety_checked": "2026-12-28"
+  },
+  {
+   "url": "https://www.piskelapp.com",
+   "title": "Piskel",
+   "description": "A free browser sprite editor for pixel art and animated sprites. Made by a small independent team.",
+   "category": "Creative",
+   "source": "Manual",
+   "status": "ok",
+   "review": "verified",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "fails": 0,
+   "https": true,
+   "words": 0,
+   "embed": true,
+   "locked": true,
+   "brick": false,
+   "tech": [
+    "JavaScript"
+   ],
+   "vibes": [
+    "pixel art",
+    "free"
+   ],
+   "tags": [
+    "sprite editor",
+    "pixel art",
+    "animation"
+   ],
+   "confidence": 1,
+   "screenshot_file": "4acafded00c7f6cf8f8a.jpg",
+   "lang": "en",
+   "load_time": 0,
+   "safety_checked": "2026-12-28"
+  },
+  {
+   "url": "https://www.aseprite.org",
+   "title": "Aseprite",
+   "description": "A pixel art and animation editor for sprites, made by a tiny independent team.",
+   "category": "Creative",
+   "source": "Manual",
+   "status": "ok",
+   "review": "verified",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "fails": 0,
+   "https": true,
+   "words": 0,
+   "embed": true,
+   "locked": true,
+   "brick": false,
+   "tech": [
+    "C++"
+   ],
+   "vibes": [
+    "pixel art",
+    "crafted"
+   ],
+   "tags": [
+    "sprite editor",
+    "animation",
+    "pixel art"
+   ],
+   "confidence": 1,
+   "screenshot_file": "dd3431646870c1460f24.jpg",
+   "lang": "en",
+   "load_time": 0,
+   "safety_checked": "2026-12-28"
+  },
+  {
+   "url": "https://www.tiled.dev",
+   "title": "Tiled",
+   "description": "A free map editor for 2D tile-based games, made by a small independent team.",
+   "category": "Tools",
+   "source": "Manual",
+   "status": "ok",
+   "review": "verified",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "fails": 0,
+   "https": true,
+   "words": 0,
+   "embed": true,
+   "locked": true,
+   "brick": false,
+   "tech": [
+    "C++",
+    "Qt"
+   ],
+   "vibes": [
+    "useful",
+    "open source"
+   ],
+   "tags": [
+    "map editor",
+    "game development",
+    "2d"
+   ],
+   "confidence": 1,
+   "screenshot_file": "179e9c654f7141fa1c07.jpg",
+   "lang": "en",
+   "load_time": 0,
+   "safety_checked": "2026-12-28"
+  },
+  {
+   "url": "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/",
+   "title": "Simon Tatham's Portable Puzzle Collection",
+   "description": "A free collection of small logic puzzles for desktop and web, built by one developer.",
+   "category": "Games",
+   "source": "Manual",
+   "status": "ok",
+   "review": "verified",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "fails": 0,
+   "https": true,
+   "words": 0,
+   "embed": true,
+   "locked": true,
+   "brick": false,
+   "tech": [
+    "C"
+   ],
+   "vibes": [
+    "classic",
+    "puzzle"
+   ],
+   "tags": [
+    "logic puzzles",
+    "games",
+    "single developer"
+   ],
+   "confidence": 1,
+   "screenshot_file": "ad6eea37c60e5d3a578c.jpg",
+   "lang": "en",
+   "load_time": 0,
+   "safety_checked": "2026-12-28"
+  },
+  {
+   "url": "https://www.bopbop.toys/",
+   "title": "Bopbop",
+   "description": "A set of playable browser toys made from everyday sounds. Tap an eggshell until a chick pops out, or crush a floating treat.",
+   "category": "Games",
+   "source": "Manual",
+   "status": "ok",
+   "review": "verified",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "fails": 0,
+   "https": true,
+   "words": 0,
+   "embed": true,
+   "locked": true,
+   "brick": false,
+   "tech": [
+    "JavaScript"
+   ],
+   "vibes": [
+    "playful",
+    "relaxing"
+   ],
+   "tags": [
+    "toys",
+    "asmr",
+    "browser games"
+   ],
+   "confidence": 1,
+   "screenshot_file": "c0d90592280c647c6abd.jpg",
+   "lang": "en",
+   "load_time": 0,
+   "safety_checked": "2026-12-28"
   }
  ]
 }
