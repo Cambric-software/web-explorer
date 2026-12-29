@@ -11702,7 +11702,7 @@
    "url": "https://preserveearth.neocities.org",
    "source": "neocities earth",
    "status": "ok",
-   "review": "unreviewed",
+   "review": "verified",
    "added": "2026-12-27",
    "checked": "2026-12-29",
    "fails": 0,
@@ -23678,60 +23678,6 @@
    "first_seen": 2024
   },
   {
-   "url": "https://zodiac.cv",
-   "source": "powerful websites",
-   "status": "ok",
-   "review": "unreviewed",
-   "added": "2026-12-28",
-   "checked": "2026-12-29",
-   "fails": 0,
-   "aliases": [
-    "zodiac.cv"
-   ],
-   "review_note": "soft topic: tarot, astrology, horoscope",
-   "lang": "en",
-   "load_time": 0.43,
-   "https": true,
-   "words": 169,
-   "embed": true,
-   "safety_checked": "2026-12-29",
-   "tech": [
-    "Tailwind",
-    "Hand-coded"
-   ],
-   "vector": [
-    0.1,
-    0.54,
-    0.0,
-    0.3,
-    0.1,
-    0.2,
-    0.65,
-    0.256,
-    0.2,
-    0.05,
-    0.15,
-    0.85,
-    1.0,
-    0.5,
-    0.0,
-    0.7
-   ],
-   "title": "Zodiac Character Visualization",
-   "description": "Unlock the secrets of your zodiac character with Zodiac.CV. Get personalized astrology insights, interactive visualizations of the 12 signs, and tarot interpretations to explore your personality and…",
-   "category": "Curiosities",
-   "confidence": 1.0,
-   "tags": [],
-   "fingerprint": "zodiaccharactervisualizationunlockthesecretsofyourzodiaccharacterwithzodiaccvgetpersonalizedast",
-   "vibes": [
-    "playful",
-    "handmade",
-    "minimal"
-   ],
-   "screenshot_file": "d4c56b1c55839ddb5c46.jpg",
-   "archive_checked": "2026-12-28"
-  },
-  {
    "url": "https://magicmilldew.neocities.org",
    "source": "neocities electronics",
    "status": "ok",
@@ -24584,59 +24530,6 @@
    "screenshot_file": "9741222abeafc0617804.jpg"
   },
   {
-   "url": "https://yearn.fi",
-   "source": "pwa directory",
-   "status": "ok",
-   "review": "unreviewed",
-   "added": "2026-12-28",
-   "checked": "2026-12-29",
-   "fails": 0,
-   "aliases": [
-    "yearn.fi"
-   ],
-   "review_note": "soft topic: crypto",
-   "lang": "en",
-   "load_time": 0.1,
-   "https": true,
-   "words": 225,
-   "embed": false,
-   "safety_checked": "2026-12-29",
-   "tech": [
-    "Next.js",
-    "Tailwind"
-   ],
-   "vector": [
-    0.22,
-    0.05,
-    0.0,
-    0.15,
-    0.1,
-    0.1,
-    0.1,
-    0.275,
-    0.2,
-    0.05,
-    0.15,
-    0.85,
-    0.0,
-    0.4,
-    0.0,
-    0.7
-   ],
-   "title": "Yearn Vaults",
-   "description": "Introducing Yearn Wrapped: A visual overview of your year using Yearn Vaults.",
-   "category": "Creative",
-   "confidence": 0.67,
-   "tags": [],
-   "fingerprint": "yearnvaultsintroducingyearnwrappedavisualoverviewofyouryearusingyearnvaults",
-   "vibes": [
-    "minimal"
-   ],
-   "archive_checked": "2026-12-28",
-   "first_seen": 2021,
-   "screenshot_file": "2e5447d2788cb1464f31.jpg"
-  },
-  {
    "url": "https://webgpu.com",
    "source": "link from hexgl.bkcore.com",
    "status": "ok",
@@ -25168,58 +25061,6 @@
    "screenshot_file": "28ddc3d94fba4f72f7c9.jpg"
   },
   {
-   "url": "https://liferay.com",
-   "source": "link from clipboardjs.com",
-   "status": "ok",
-   "review": "unreviewed",
-   "added": "2026-12-28",
-   "checked": "2026-12-29",
-   "fails": 0,
-   "aliases": [
-    "liferay.com"
-   ],
-   "review_note": "soft topic: drag",
-   "lang": "en",
-   "load_time": 0.46,
-   "https": true,
-   "words": 1149,
-   "embed": false,
-   "safety_checked": "2026-12-29",
-   "tech": [
-    "React"
-   ],
-   "vector": [
-    0.22,
-    0.05,
-    0.0,
-    0.15,
-    0.3,
-    0.1,
-    0.1,
-    0.583,
-    0.5,
-    0.05,
-    0.15,
-    0.85,
-    0.0,
-    0.4,
-    0.0,
-    0.7
-   ],
-   "title": "Headless & Composable DXP",
-   "description": "Digital Experience Platform designed for complexity. Integrates with everything: CMS ✓ DAM ✓ Commerce ✓ AI ✓ Low Code ✓ Search ✓ and more!",
-   "category": "Technology",
-   "confidence": 0.7,
-   "tags": [],
-   "fingerprint": "headlesscomposabledxpdigitalexperienceplatformdesignedforcomplexityintegrateswitheverything",
-   "vibes": [
-    "retro"
-   ],
-   "archive_checked": "2026-12-28",
-   "first_seen": 2001,
-   "screenshot_file": "ee7090faf58cb53c4f59.jpg"
-  },
-  {
    "url": "https://wbkboyer.neocities.org",
    "source": "neocities photography",
    "status": "ok",
@@ -25594,61 +25435,6 @@
    "archive_checked": "2026-12-29",
    "first_seen": 2022,
    "screenshot_file": "31d9dbe866d22b9142a3.jpg"
-  },
-  {
-   "url": "https://serenegecko.neocities.org",
-   "source": "link from acingtheinternet.netlify.app",
-   "status": "ok",
-   "review": "unreviewed",
-   "added": "2026-12-29",
-   "checked": "2026-12-29",
-   "fails": 0,
-   "aliases": [
-    "serenegecko.neocities.org"
-   ],
-   "review_note": "soft topic: pride",
-   "lang": "en",
-   "load_time": 0.07,
-   "https": true,
-   "words": 120,
-   "embed": true,
-   "safety_checked": "2026-12-29",
-   "tech": [
-    "Neocities",
-    "Hand-coded"
-   ],
-   "vector": [
-    0.1,
-    0.17,
-    0.0,
-    0.05,
-    0.1,
-    0.3,
-    0.2,
-    0.24,
-    0.55,
-    0.77,
-    0.15,
-    0.85,
-    1.0,
-    0.85,
-    0.0,
-    0.85
-   ],
-   "title": "serenegecko is really trying",
-   "description": "Maturity rating is at best PG since i talk about sexuality, harm reduction, mental illness, and other things people can find unpleasant; everything here should have a clear topic displayed.",
-   "category": "Retro",
-   "confidence": 0.86,
-   "tags": [],
-   "fingerprint": "serenegeckoisreallytryingmaturityratingisatbestpgsinceitalkaboutsexualityharmreductionment",
-   "vibes": [
-    "handmade",
-    "minimal",
-    "retro"
-   ],
-   "archive_checked": "2026-12-29",
-   "first_seen": 2023,
-   "screenshot_file": "3ec84948544505b98852.jpg"
   },
   {
    "url": "https://al-the-raven.neocities.org",
@@ -29861,61 +29647,6 @@
    "screenshot_file": "e9a27785eba1a470e0d7.jpg"
   },
   {
-   "url": "https://decks.arcana.land",
-   "source": "hacker news",
-   "status": "ok",
-   "review": "unreviewed",
-   "added": "2026-12-29",
-   "checked": "2026-12-29",
-   "fails": 0,
-   "aliases": [
-    "arcana.land",
-    "decks.arcana.land"
-   ],
-   "review_note": "soft topic: tarot, cbd",
-   "lang": "en",
-   "load_time": 1.53,
-   "https": true,
-   "words": 97,
-   "embed": true,
-   "safety_checked": "2026-12-29",
-   "tech": [
-    "Hand-coded"
-   ],
-   "vector": [
-    0.1,
-    0.3,
-    0.0,
-    0.85,
-    0.1,
-    0.1,
-    0.45,
-    0.232,
-    0.2,
-    0.05,
-    0.3,
-    0.85,
-    1.0,
-    0.5,
-    0.0,
-    0.85
-   ],
-   "title": "Arcana Land",
-   "description": "A database of tarot decks that have been preserved and digitized in a standardized format. Our goal is to make digital tarot accessible, open and free.",
-   "category": "Art",
-   "confidence": 0.6,
-   "tags": [
-    "Curiosities"
-   ],
-   "fingerprint": "arcanalandadatabaseoftarotdecksthathavebeenpreservedanddigitizedinastandardiz",
-   "vibes": [
-    "handmade",
-    "minimal"
-   ],
-   "archive_checked": "2026-12-29",
-   "screenshot_file": "11104c3c94a8234cf3cf.jpg"
-  },
-  {
    "url": "https://bloxfruittournament.neocities.org",
    "source": "neocities games",
    "status": "ok",
@@ -30025,60 +29756,6 @@
    "archive_checked": "2026-12-29",
    "first_seen": 2020,
    "screenshot_file": "5c22326dac65641d377c.jpg"
-  },
-  {
-   "url": "https://nathansantiago.neocities.org",
-   "source": "neocities coffee",
-   "status": "ok",
-   "review": "unreviewed",
-   "added": "2026-12-29",
-   "checked": "2026-12-29",
-   "fails": 0,
-   "aliases": [
-    "nathansantiago.neocities.org"
-   ],
-   "review_note": "soft topic: witchcraft, occult",
-   "lang": "en",
-   "load_time": 0.09,
-   "https": true,
-   "words": 105,
-   "embed": true,
-   "safety_checked": "2026-12-29",
-   "tech": [
-    "Neocities",
-    "Hand-coded",
-    "No JavaScript"
-   ],
-   "vector": [
-    0.22,
-    0.05,
-    0.0,
-    0.05,
-    0.1,
-    0.3,
-    0.1,
-    0.235,
-    0.55,
-    0.77,
-    0.15,
-    0.85,
-    1.0,
-    0.85,
-    0.0,
-    0.85
-   ],
-   "title": "The Cursed Apple",
-   "description": "An occult-inspired café rooted in witchcraft and the atmosphere of a secret society.",
-   "category": "Retro",
-   "confidence": 1.0,
-   "tags": [],
-   "fingerprint": "thecursedappleanoccultinspiredcafrootedinwitchcraftandtheatmosphereofasecretsoci",
-   "vibes": [
-    "handmade",
-    "minimal"
-   ],
-   "archive_checked": "2026-12-29",
-   "screenshot_file": "ac562f45d6f1421f5fe9.jpg"
   },
   {
    "url": "https://try-yamori.dev",
