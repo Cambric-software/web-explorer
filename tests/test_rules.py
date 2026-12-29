@@ -411,4 +411,19 @@ class HtmlJunkAndPlaceholders(unittest.TestCase):
         self.assertFalse(screenshots.is_placeholder(buf.getvalue()))
 
 
+
+class Languages(unittest.TestCase):
+    def test_guess_from_text(self):
+        self.assertEqual(crawl.guess_language("Una web retro con juegos y emulador para todos"), "es")
+        self.assertEqual(crawl.guess_language("A small archive of hand-bound books and letters from my desk"), "en")
+        self.assertEqual(crawl.guess_language("Le mardi dernier des personnes se sont reunis pour des conferences"), "fr")
+        self.assertEqual(crawl.guess_language("\u041c\u043e\u0439 \u0441\u0430\u0439\u0442 \u043e \u0438\u0433\u0440\u0430\u0445 \u0438 \u043c\u0443\u0437\u044b\u043a\u0435"), "ru")
+    def test_short_or_unclear_text_stays_unknown(self):
+        self.assertEqual(crawl.guess_language("Hi"), "?")
+        self.assertEqual(crawl.guess_language(""), "?")
+    def test_declared_language_wins(self):
+        self.assertEqual(crawl.detect_lang("es", "A small English description"), "es")
+        self.assertEqual(crawl.detect_lang("", "Una web retro con juegos y emulador"), "es")
+        self.assertEqual(crawl.detect_lang("?", "Una web retro con juegos y emulador"), "es")
+
 if __name__ == "__main__": unittest.main()

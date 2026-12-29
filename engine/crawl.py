@@ -275,6 +275,77 @@ def apex_key(h):
         return ".".join(parts[-3:])
     return ".".join(parts[-2:])
 
+
+# ---- Language guess from text -------------------------------------------------
+# Many sites do not declare a language in <html lang> or og:locale. A light
+# stopword + script check gives a useful language when the text is clear.
+LANG_WORDS = {
+ "en": "the and of to in is for with you that this it on are your from by as at be an or not have will can my we was but they their which about more what when how all has its into than then there these those".split(),
+ "es": "el la los las de del que y en un una por con para es al se su sus lo como más pero este esta entre todo sin sobre también muy te tu tus mi mis cuando donde hay son está este".split(),
+ "pt": "os as de do da dos das que em um uma para com não por se na no nas nos mais mas como seu sua também você são está pelo pela".split(),
+ "fr": "le la les des du une et est que qui dans pour pas sur au aux avec ce cette ces il elle sont mais ou par plus vous nous je ne son sa ses leur".split(),
+ "it": "il lo la gli le di del della dei delle che è un una per con non da in al alla sono come più ma anche questo questa si su nel nella".split(),
+ "de": "der die das und den dem des ein eine einen einem einer ist sind mit für auf von zu im sich nicht auch es als wie bei aus oder aber wir ich dem".split(),
+ "nl": "de het een en van in op is dat die voor met niet zijn ook aan om maar bij uit naar door over als nog wel ik je heeft".split(),
+ "pl": "w na z do nie się jest że od za po dla jak co ale przez przy oraz czy tak ten ta te jego jej".split(),
+ "ru": "и в не на с что это как по для из к но он она они мы вы я о у за от до же ли бы так все его её".split(),
+ "tr": "ve bir bu için ile da de den dan olan olarak gibi daha çok ne var yok hem ama ki ise kadar sonra en".split(),
+ "ar": "في من على إلى عن أن إن هذا هذه مع كان لم لا ما هو هي و أو كل بعد قبل بين حتى عند لكن قد".split(),
+ "cs": "se na je do že to jako pro po od ale ve za jsou byl být".split(),
+ "sv": "och att det som en ett på är av för med till den har de inte om jag du vi var".split(),
+ "da": "og at det er en et på til med for af ikke den de har om jeg du vi var som".split(),
+ "no": "og at det er en et på til med for av ikke den de har om jeg du vi var som".split(),
+}
+# Script hints are checked before stopwords; each entry is (language, regex).
+LANG_SCRIPTS = [
+ ("ru", re.compile(r"[\u0400-\u04ff]")),
+ ("ar", re.compile(r"[\u0600-\u06ff]")),
+ ("ko", re.compile(r"[\uac00-\ud7af]")),
+ ("zh", re.compile(r"[\u4e00-\u9fff]")),
+ ("ja", re.compile(r"[\u3040-\u30ff]")),
+ ("el", re.compile(r"[\u0370-\u03ff]")),
+ ("he", re.compile(r"[\u0590-\u05ff]")),
+ ("hi", re.compile(r"[\u0900-\u097f]")),
+]
+LANG_MARKS = [("es", "ñ¿¡"), ("pt", "ãõç"), ("de", "äöüß"), ("fr", "çœ"), ("it", "èìòùà")]
+
+def guess_language(text):
+    """Guess a 2-letter language code from text, or '?' when it is not clear."""
+    if not text: return "?"
+    text = text.strip()
+    if not text: return "?"
+    letters = re.findall(r"[^\W\d_]", text, re.UNICODE)
+    if not letters: return "?"
+    for code, rx in LANG_SCRIPTS:
+        if rx.search(text): return code
+    low = text.lower()
+    tokens = re.findall(r"[^\W\d_]+", low, re.UNICODE)
+    if not tokens: return "?"
+    scores = {}
+    for code, words in LANG_WORDS.items():
+        s = set(words)
+        scores[code] = sum(1 for t in tokens if t in s)
+    # Distinct marks are a small bonus, never enough on their own.
+    for code, marks in LANG_MARKS:
+        if any(m in low for m in marks): scores[code] += 0.5
+    ranked = sorted(scores.items(), key=lambda kv: kv[1], reverse=True)
+    top, top_score = ranked[0]
+    second_score = ranked[1][1] if len(ranked) > 1 else 0
+    if top_score < 2 and not (top == "en" and len(tokens) >= 4 and top_score >= 1):
+        return "?"
+    if top_score < 2: return "?"
+    if top_score < 1.3 * second_score:
+        return "?"
+    return top
+
+def detect_lang(declared, text):
+    """Use the page's own language when it has one, else guess from the text."""
+    d = (declared or "").strip().lower()[:2]
+    if len(d) == 2 and d.isalpha() and d not in ("xx", "zz"):
+        return d
+    return guess_language(text)
+
+
 def key(u):
     """4-Tier zero-dupe domain key: collapses subdomains to apex, except multi-user platforms."""
     return apex_key(host(u))
@@ -1028,7 +1099,7 @@ def verify(url, strict=True):
         cat, conf, tags = sc
     else: cat, conf, tags = categorize(title, desc, p.heads, body, h)
     tech = tech_tags(html, h); vibe = vibes(title, desc, body, len(p.words), 0, html, tech)
-    lang = p.lang or (p.meta.get("og:locale", "")[:2].lower()) or "?"
+    lang = detect_lang(p.lang or p.meta.get("og:locale", ""), " ".join([title, desc]))
     alias = {h}
     for extra in (p.canonical, p.meta.get("og:url", "")):
         n = norm(urllib.parse.urljoin(final, extra)) if extra else None
