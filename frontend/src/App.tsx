@@ -20,7 +20,7 @@ export default function App() {
   return (
     <Ctx.Provider value={{ me, refresh }}>
       <header className="mx-auto flex max-w-5xl items-center justify-between px-6 py-5">
-        <Link to="/" className="flex items-center gap-2 text-lg font-bold"><span className="text-signal">◉</span> Website Explorer</Link>
+        <Link to="/" className="flex items-center gap-2 text-lg font-bold"><span className="text-signal">◉</span> Web Explorer</Link>
         <nav className="flex gap-5">
           <NavLink to="/" end className={nav}>explore</NavLink>
           <NavLink to="/search" className={nav}>search</NavLink>

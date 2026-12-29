@@ -5,7 +5,7 @@ from .routers import explore, websites, users, admin
 
 Base.metadata.create_all(bind=engine)
 
-app = FastAPI(title="Website Explorer API", description="Discover the Internet Again. — Cambric Software & Hardware Studios")
+app = FastAPI(title="Web Explorer API", description="Discover the Internet Again. — Cambric Software & Hardware Studios")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
 for r in (explore, websites, users, admin):
     app.include_router(r.router)

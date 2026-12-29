@@ -1,4 +1,4 @@
-"""Build the durable, hand-curated Website Explorer foundation."""
+"""Build the durable, hand-curated Web Explorer foundation."""
 import datetime, hashlib, json, urllib.parse
 from pathlib import Path
 

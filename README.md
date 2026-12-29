@@ -1,4 +1,4 @@
-# Website Explorer
+# Web Explorer
 
 [![Discovery engine](https://github.com/Cambric-software/web-explorer/actions/workflows/discover.yml/badge.svg)](https://github.com/Cambric-software/web-explorer/actions/workflows/discover.yml)
 
@@ -34,7 +34,7 @@ services.
 
 ## What this is
 
-Website Explorer is a website discovery platform that grows by itself:
+Web Explorer is a website discovery platform that grows by itself:
 
 ```text
 Discover → Verify → Store → Categorize → Serve → Discover more

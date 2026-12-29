@@ -189,7 +189,7 @@
   $('#fame-tab').onchange=openFame;
   $('#fame-share').onclick=()=>{const lines=Object.entries(mine()).sort((a,b)=>b[1]-a[1]).slice(0,200).map(([u,n])=>(n>0?'+':'')+n+' '+u);
     if(!lines.length){notice('Vote on some websites first.');return}
-    const body=`My Website Explorer votes (one vote set per GitHub account; sending again replaces it).\n\n${lines.join('\n')}`.slice(0,7000);
+    const body=`My Web Explorer votes (one vote set per GitHub account; sending again replaces it).\n\n${lines.join('\n')}`.slice(0,7000);
     window.open('https://github.com/Cambric-software/web-explorer/issues/new?'+new URLSearchParams({title:'Votes: '+lines.length+' websites',body}),'_blank','noopener')};
   function route(){if(location.hash==='#galaxy')openGalaxy();if(location.hash==='#fame')openFame()}
   addEventListener('hashchange',route);
