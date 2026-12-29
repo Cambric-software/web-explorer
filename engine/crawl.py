@@ -1302,7 +1302,7 @@ def dedupe(sites):
     return unique
 
 def catalog_prune(sites):
-    """Remove old catalog entries that are dead, unsafe, disallowed, or not fun-focused."""
+    """Remove catalog entries that are dead or unsafe. Warn and flagged sites stay."""
     out = []
     for s in sites:
         u = s.get("url", "")
@@ -1310,7 +1310,8 @@ def catalog_prune(sites):
         cat = CATALOG_RECLASSIFY.get(s.get("title", ""), s.get("category"))
         text = " ".join([s.get("title", ""), s.get("description", "")])
         brick = is_brick(s)
-        if cat not in FUN_CATS or (not brick and (s.get("status") in ("dead", "warn") or s.get("review") == "flagged")):
+        dead = s.get("status") == "dead" or (s.get("fails") or 0) >= 3
+        if not brick and dead:
             continue
         if not allowed(u) or (h in BLOCKED_DOMAINS or key(u) in BLOCKED_DOMAINS):
             continue
