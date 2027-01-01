@@ -91,7 +91,7 @@ async function loadBotConfig(){
 function updateBotUI(){
   const p=botCfg.paused===true;
   $('#bot-status-pill').textContent=p?'⏸ PAUSED':'▶ ACTIVE';
-  $('#bot-status-pill').style.color=p?'#ffd15c':'#c6ff3d';
+  $('#bot-status-pill').style.color=p?'#ffd15c':'#ff8a2b';
   $('#bot-toggle').textContent=p?'▶ Resume Robot':'⏸ Pause Robot';
   if(botCfg.interval_hours)$('#bot-interval').value=String(botCfg.interval_hours);
 }

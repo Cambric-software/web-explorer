@@ -1,4 +1,4 @@
-:root{--bg:#0e0f0c;--fg:#ecead8;--muted:#8d8b78;--acc:#c6ff3d;--card:#181a14;--line:#2b2e24}
+:root{--bg:#0e0f0c;--fg:#ecead8;--muted:#8d8b78;--acc:#ff8a2b;--card:#181a14;--line:#2b2e24}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:"DM Sans",sans-serif;min-height:100vh;display:flex;flex-direction:column}
 a{color:var(--acc)}header{display:flex;justify-content:space-between;align-items:center;padding:20px 5vw;border-bottom:1px solid var(--line);flex-wrap:wrap;gap:12px}
 .logo{font-family:"Space Grotesk",sans-serif;font-weight:700;color:var(--fg);text-decoration:none;letter-spacing:.05em}.logo span{color:var(--acc)}
@@ -103,7 +103,7 @@ html[data-theme=terminal] .tag{border-style:dashed;border-radius:0}
 
 
 /* Galaxy Constellations */
-.galaxy-webring{border-top:1px solid rgba(255,255,255,0.12);padding-top:4px;margin-top:4px;font-size:11px;color:var(--acc,#a3e635)}
+.galaxy-webring{border-top:1px solid rgba(255,255,255,0.12);padding-top:4px;margin-top:4px;font-size:11px;color:var(--acc,#ff9a3c)}
 
 
 /* Smart Frame-Buster Bypass: Portal Card */
