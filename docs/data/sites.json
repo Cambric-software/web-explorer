@@ -1000,7 +1000,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2027-01-01",
-   "fails": 103,
+   "fails": 104,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -1561,7 +1561,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2027-01-01",
-   "fails": 103,
+   "fails": 104,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -3865,7 +3865,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2027-01-01",
-   "fails": 103,
+   "fails": 104,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -3994,7 +3994,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2027-01-01",
-   "fails": 103,
+   "fails": 104,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -4059,7 +4059,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2027-01-01",
-   "fails": 103,
+   "fails": 104,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -4132,7 +4132,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2027-01-01",
-   "fails": 103,
+   "fails": 104,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -4421,7 +4421,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2027-01-01",
-   "fails": 103,
+   "fails": 104,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -4486,7 +4486,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2027-01-01",
-   "fails": 103,
+   "fails": 104,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -5075,7 +5075,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2027-01-01",
-   "fails": 103,
+   "fails": 104,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -5140,7 +5140,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2027-01-01",
-   "fails": 103,
+   "fails": 104,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -5205,7 +5205,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2027-01-01",
-   "fails": 103,
+   "fails": 104,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -5930,7 +5930,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2027-01-01",
-   "fails": 103,
+   "fails": 104,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -6050,7 +6050,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2027-01-01",
-   "fails": 103,
+   "fails": 104,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -6668,7 +6668,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2027-01-01",
-   "fails": 103,
+   "fails": 104,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -7387,7 +7387,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2027-01-01",
-   "fails": 103,
+   "fails": 104,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -7622,7 +7622,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2027-01-01",
-   "fails": 103,
+   "fails": 104,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -7696,7 +7696,7 @@
    "review": "verified",
    "added": "2026-12-24",
    "checked": "2027-01-01",
-   "fails": 103,
+   "fails": 104,
    "locked": true,
    "brick": true,
    "confidence": 1,
@@ -10361,17 +10361,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-26",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "wrong-internet.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.11,
+   "load_time": 0.24,
    "https": true,
    "words": 170,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -10414,17 +10414,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-26",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "bouvais-laudus-guihard.neocities.org"
    ],
    "lang": "fr",
-   "load_time": 0.08,
+   "load_time": 0.09,
    "https": true,
    "words": 507,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -10467,17 +10467,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-26",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "potatonetone.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.22,
    "https": true,
    "words": 788,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -10519,18 +10519,18 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-26",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "retroclub.ar",
     "retroclub.neocities.org"
    ],
    "lang": "es",
-   "load_time": 0.07,
+   "load_time": 0.02,
    "https": true,
    "words": 121,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -10574,17 +10574,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-26",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "newyorknoiseanomalye.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.08,
+   "load_time": 0.1,
    "https": true,
    "words": 171,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -10627,17 +10627,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-26",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "altanoyunlar.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.11,
    "https": true,
    "words": 323,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -10680,17 +10680,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-26",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "sargazo-caribemexico.neocities.org"
    ],
    "lang": "es",
-   "load_time": 0.07,
+   "load_time": 0.16,
    "https": true,
    "words": 417,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -10733,17 +10733,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-26",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "starsouls.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.14,
+   "load_time": 0.13,
    "https": true,
    "words": 300,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -10786,17 +10786,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-26",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "suzymchale.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.12,
+   "load_time": 0.04,
    "https": true,
-   "words": 295,
+   "words": 306,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -10809,7 +10809,7 @@
     0.1,
     0.4,
     0.1,
-    0.298,
+    0.302,
     0.55,
     0.77,
     0.15,
@@ -10827,8 +10827,7 @@
    "fingerprint": "suzymchalespersonalsitebelowarethelinkstothepagesanddirectoriesofmywebsitenavigationismi",
    "vibes": [
     "artsy",
-    "handmade",
-    "minimal"
+    "handmade"
    ],
    "archive_checked": "2026-12-26",
    "first_seen": 2013,
@@ -10837,11 +10836,11 @@
   {
    "url": "https://truenus.neocities.org",
    "source": "neocities فن",
-   "status": "warn",
+   "status": "dead",
    "review": "flagged",
    "added": "2026-12-26",
-   "checked": "2026-12-31",
-   "fails": 2,
+   "checked": "2027-01-01",
+   "fails": 3,
    "aliases": [
     "truenus.neocities.org"
    ],
@@ -10891,7 +10890,7 @@
    "archive_checked": "2026-12-26",
    "first_seen": 2026,
    "screenshot_file": "9fff7e8c98e4abbbeae1.jpg",
-   "robot_note": "unsafe (2026-12-31)",
+   "robot_note": "unsafe (2027-01-01)",
    "flag_reason": "unsafe words found"
   },
   {
@@ -10900,17 +10899,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-26",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "taf-minigame.neocities.org"
    ],
    "lang": "de",
-   "load_time": 0.11,
+   "load_time": 0.12,
    "https": true,
    "words": 249,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -10953,17 +10952,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-26",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "rough-draft-rpg.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.1,
+   "load_time": 0.13,
    "https": true,
    "words": 130,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -11007,17 +11006,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-26",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "sylvaris.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.11,
+   "load_time": 0.17,
    "https": true,
    "words": 104,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -11063,17 +11062,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-26",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "choruscreaturesx.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.06,
+   "load_time": 0.11,
    "https": true,
    "words": 111,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -11121,17 +11120,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-26",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "hardly-working.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.35,
+   "load_time": 0.13,
    "https": true,
    "words": 131,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -11176,17 +11175,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "alexfl.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.04,
+   "load_time": 0.12,
    "https": true,
    "words": 121,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -11231,17 +11230,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "loveyoujenny.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.35,
+   "load_time": 0.12,
    "https": true,
    "words": 57,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -11283,17 +11282,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "codex-haffi.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.33,
+   "load_time": 0.34,
    "https": true,
    "words": 40,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -11337,17 +11336,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "mycraftcirclegen.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.08,
+   "load_time": 0.03,
    "https": true,
    "words": 81,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -11393,17 +11392,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "royals.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.08,
+   "load_time": 0.14,
    "https": true,
    "words": 597,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -11446,17 +11445,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "rpgdemonslayer.neocities.org"
    ],
    "lang": "pt",
-   "load_time": 0.1,
+   "load_time": 0.22,
    "https": true,
    "words": 3003,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -11498,17 +11497,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "betofloresbaca.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.25,
+   "load_time": 0.27,
    "https": true,
    "words": 350,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -11552,17 +11551,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "dane-sables.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.14,
+   "load_time": 0.17,
    "https": true,
    "words": 127,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -11605,17 +11604,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "lumpbrain.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.17,
+   "load_time": 0.09,
    "https": true,
    "words": 620,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -11659,17 +11658,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "glowstick.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.06,
+   "load_time": 0.34,
    "https": true,
    "words": 397,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -11711,17 +11710,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "preserveearth.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.11,
+   "load_time": 0.18,
    "https": true,
    "words": 139,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -11764,17 +11763,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "retro-synth-lab.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.07,
+   "load_time": 0.29,
    "https": true,
    "words": 422,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -11818,17 +11817,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "kingfall.neocities.org"
    ],
    "lang": "pt",
-   "load_time": 0.17,
+   "load_time": 0.14,
    "https": true,
    "words": 100,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -11870,17 +11869,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "meteoricshipyards.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.06,
+   "load_time": 0.04,
    "https": true,
    "words": 299,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -11925,7 +11924,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "yellowbowtie.neocities.org"
@@ -11935,7 +11934,7 @@
    "https": true,
    "words": 357,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -11980,17 +11979,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "lilbaph.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.15,
+   "load_time": 0.04,
    "https": true,
    "words": 117,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "jQuery",
     "Neocities",
@@ -12033,17 +12032,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "clockdays.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.08,
+   "load_time": 0.14,
    "https": true,
    "words": 112,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -12086,17 +12085,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "axehead.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.09,
+   "load_time": 0.06,
    "https": true,
    "words": 144,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -12139,17 +12138,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "gio36.neocities.org"
    ],
    "lang": "it",
-   "load_time": 0.12,
+   "load_time": 0.04,
    "https": true,
    "words": 119,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -12192,17 +12191,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "puterbeast.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.02,
    "https": true,
    "words": 63,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -12247,17 +12246,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "gremble.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.1,
+   "load_time": 0.09,
    "https": true,
    "words": 65,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -12303,17 +12302,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "wireddream.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.06,
+   "load_time": 0.07,
    "https": true,
    "words": 233,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -12359,17 +12358,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "p1935798.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.11,
+   "load_time": 0.1,
    "https": true,
    "words": 195,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -12416,17 +12415,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "pompyciepla.neocities.org"
    ],
    "lang": "pl",
-   "load_time": 0.23,
+   "load_time": 0.22,
    "https": true,
    "words": 1676,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -12469,17 +12468,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "jonshah.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.11,
+   "load_time": 0.16,
    "https": true,
    "words": 246,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -12523,17 +12522,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "karolevylais.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.08,
+   "load_time": 0.07,
    "https": true,
    "words": 220,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -12576,17 +12575,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "theadosia.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.19,
+   "load_time": 0.09,
    "https": true,
    "words": 60,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -12630,17 +12629,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "anden3.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.09,
+   "load_time": 0.03,
    "https": true,
    "words": 248,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -12684,17 +12683,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "zadakarchive.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.18,
+   "load_time": 0.11,
    "https": true,
    "words": 86,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -12741,17 +12740,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "gravesunderground.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.06,
+   "load_time": 0.12,
    "https": true,
    "words": 168,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -12795,17 +12794,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "mchwx.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.08,
+   "load_time": 0.05,
    "https": true,
    "words": 61,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -12850,17 +12849,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "hashiel.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.15,
+   "load_time": 0.1,
    "https": true,
    "words": 151,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -12905,17 +12904,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "cjamfieldtrip.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.05,
+   "load_time": 0.03,
    "https": true,
    "words": 126,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -12959,17 +12958,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "entencard.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.17,
+   "load_time": 0.08,
    "https": true,
    "words": 133,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded"
@@ -13012,17 +13011,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "sofitka.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.08,
+   "load_time": 0.03,
    "https": true,
    "words": 234,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -13069,17 +13068,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-24",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "locked": true,
    "brick": true,
    "confidence": 1,
    "screenshot_file": "89e83e9d40d5678e15d0.jpg",
-   "load_time": 0.58,
+   "load_time": 0.73,
    "https": true,
    "words": 737,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -13114,17 +13113,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-24",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "locked": true,
    "brick": true,
    "confidence": 1,
    "screenshot_file": "e16b79accf6facbb04b9.jpg",
-   "load_time": 0.16,
+   "load_time": 0.47,
    "https": true,
    "words": 1845,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Vue"
    ],
@@ -13159,17 +13158,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-24",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "locked": true,
    "brick": true,
    "confidence": 1,
    "screenshot_file": "f60a4dc612aa659e9719.jpg",
-   "load_time": 0.06,
+   "load_time": 0.38,
    "https": true,
    "words": 112,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Neocities",
     "Hand-coded",
@@ -13205,17 +13204,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-24",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "locked": true,
    "brick": true,
    "confidence": 1,
    "screenshot_file": "dde4395d97019de9a18f.jpg",
-   "load_time": 0.19,
+   "load_time": 0.09,
    "https": true,
    "words": 568,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded",
     "No JavaScript"
@@ -13247,17 +13246,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "arvyles.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.15,
+   "load_time": 0.1,
    "https": true,
    "words": 136,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Tailwind",
     "Neocities",
@@ -13300,17 +13299,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "champions-showdown.neocities.org"
    ],
    "lang": "en",
-   "load_time": 0.23,
+   "load_time": 0.11,
    "https": true,
    "words": 891,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Tailwind",
     "Neocities",
@@ -13355,7 +13354,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "words": 415,
@@ -13378,8 +13377,8 @@
    "confidence": 1,
    "screenshot_file": "bc2be3c6fe69b3004407.jpg",
    "lang": "en",
-   "load_time": 0.15,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.22,
+   "safety_checked": "2027-01-01",
    "archive_checked": "2026-12-28",
    "first_seen": 2026,
    "vector": [
@@ -13410,7 +13409,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "words": 140,
@@ -13432,8 +13431,8 @@
    "confidence": 1,
    "screenshot_file": "e83a843b3217c22af01a.jpg",
    "lang": "en",
-   "load_time": 0.23,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.34,
+   "safety_checked": "2027-01-01",
    "archive_checked": "2026-12-28",
    "first_seen": 2003,
    "vector": [
@@ -13464,7 +13463,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "words": 260,
@@ -13488,8 +13487,8 @@
    "confidence": 1,
    "screenshot_file": "dd3431646870c1460f24.jpg",
    "lang": "en",
-   "load_time": 0.36,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.39,
+   "safety_checked": "2027-01-01",
    "archive_checked": "2026-12-28",
    "first_seen": 2008,
    "vector": [
@@ -13520,8 +13519,8 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
-   "fails": 1,
+   "checked": "2027-01-01",
+   "fails": 2,
    "https": true,
    "words": 1725,
    "embed": true,
@@ -13565,7 +13564,7 @@
     0.0,
     0.85
    ],
-   "robot_note": "slow (2026-12-31)"
+   "robot_note": "unreachable (2027-01-01)"
   },
   {
    "url": "https://www.bopbop.toys/",
@@ -13576,7 +13575,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "words": 1518,
@@ -13598,8 +13597,8 @@
    "confidence": 1,
    "screenshot_file": "c0d90592280c647c6abd.jpg",
    "lang": "en",
-   "load_time": 0.42,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.47,
+   "safety_checked": "2027-01-01",
    "archive_checked": "2026-12-28",
    "first_seen": 2026,
    "vector": [
@@ -13630,7 +13629,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": true,
@@ -13651,8 +13650,8 @@
     "elgoog.im"
    ],
    "lang": "en",
-   "load_time": 0.17,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.21,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "260090804c606f8393c7.jpg",
    "archive_checked": "2026-12-28",
    "first_seen": 2011,
@@ -13686,7 +13685,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": true,
@@ -13708,8 +13707,8 @@
     "bfxr.net"
    ],
    "lang": "en",
-   "load_time": 1.32,
-   "safety_checked": "2026-12-31",
+   "load_time": 1.58,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "674da7dc54872f22fcff.jpg",
    "archive_checked": "2026-12-28",
    "first_seen": 2011,
@@ -13743,7 +13742,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": false,
@@ -13761,8 +13760,8 @@
     "mp3cut.net"
    ],
    "lang": "en",
-   "load_time": 0.67,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.82,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "3b864d74c4563dacc814.jpg",
    "archive_checked": "2026-12-28",
    "first_seen": 2009,
@@ -13793,17 +13792,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "twistedwave.com"
    ],
    "lang": "en",
-   "load_time": 0.1,
+   "load_time": 0.17,
    "https": true,
    "words": 329,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -13848,17 +13847,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "avs4you.com"
    ],
    "lang": "en",
-   "load_time": 0.17,
+   "load_time": 0.2,
    "https": true,
    "words": 554,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Gatsby"
    ],
@@ -13901,17 +13900,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "you.dj"
    ],
    "lang": "en",
-   "load_time": 0.88,
+   "load_time": 1.08,
    "https": true,
    "words": 342,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -13958,17 +13957,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "vocalremover.org"
    ],
    "lang": "en",
-   "load_time": 0.11,
+   "load_time": 0.12,
    "https": true,
    "words": 87,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Vue"
    ],
@@ -14015,7 +14014,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": true,
@@ -14036,8 +14035,8 @@
     "spotifyedits.com"
    ],
    "lang": "en",
-   "load_time": 0.12,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.15,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "dc53b448d9402130b372.jpg",
    "archive_checked": "2026-12-28",
    "words": 1029,
@@ -14067,17 +14066,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "audiotest.io"
    ],
    "lang": "en",
-   "load_time": 0.09,
+   "load_time": 0.19,
    "https": true,
    "words": 656,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Next.js"
    ],
@@ -14120,17 +14119,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "whisperweb.dev"
    ],
    "lang": "en",
-   "load_time": 1.2,
+   "load_time": 1.18,
    "https": true,
    "words": 1015,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Next.js",
     "Tailwind"
@@ -14172,17 +14171,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "vizz.fm"
    ],
    "lang": "en",
-   "load_time": 0.37,
+   "load_time": 0.15,
    "https": true,
-   "words": 676,
+   "words": 667,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Next.js"
    ],
@@ -14194,7 +14193,7 @@
     0.3,
     0.1,
     0.65,
-    0.425,
+    0.422,
     0.5,
     0.05,
     0.15,
@@ -14230,7 +14229,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": false,
@@ -14248,11 +14247,11 @@
     "tradingview.com"
    ],
    "lang": "en",
-   "load_time": 0.11,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.15,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "3a4436ef8ecb26a31408.jpg",
    "archive_checked": "2026-12-28",
-   "words": 3000,
+   "words": 3023,
    "vector": [
     0.1,
     0.05,
@@ -14279,17 +14278,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "shiftdispatchhq.com"
    ],
    "lang": "en",
-   "load_time": 0.24,
+   "load_time": 0.2,
    "https": true,
    "words": 592,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Tailwind",
     "Hand-coded"
@@ -14332,17 +14331,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "quotechime.pages.dev"
    ],
    "lang": "en",
-   "load_time": 0.11,
+   "load_time": 0.09,
    "https": true,
    "words": 1019,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -14385,29 +14384,29 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "gruveo.com"
    ],
    "lang": "en",
-   "load_time": 0.21,
+   "load_time": 0.39,
    "https": true,
-   "words": 546,
+   "words": 545,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Webflow",
     "jQuery"
    ],
    "vector": [
-    0.72,
+    0.1,
     0.05,
     0.0,
     0.05,
     0.1,
     0.1,
-    0.4,
+    0.2,
     0.382,
     0.5,
     0.05,
@@ -14416,11 +14415,11 @@
     0.0,
     0.4,
     0.0,
-    0.85
+    0.7
    ],
    "title": "Gruveo",
    "description": "Eliminate the hurdles and let customers get face-to-face with you with a single click on your video call link.",
-   "category": "Tools",
+   "category": "Random",
    "confidence": 1.0,
    "tags": [],
    "fingerprint": "gruveoeliminatethehurdlesandletcustomersgetfacetofacewithyouwithasingle",
@@ -14436,17 +14435,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "videolink2me.com"
    ],
    "lang": "en",
-   "load_time": 0.72,
+   "load_time": 1.11,
    "https": true,
    "words": 921,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Vue"
    ],
@@ -14486,17 +14485,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "faxzero.com"
    ],
    "lang": "en",
-   "load_time": 0.52,
+   "load_time": 0.57,
    "https": true,
    "words": 46,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -14541,17 +14540,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "dillinger.io"
    ],
    "lang": "en",
-   "load_time": 0.17,
+   "load_time": 0.22,
    "https": true,
    "words": 608,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Next.js",
     "Tailwind"
@@ -14592,17 +14591,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "stackedit.io"
    ],
    "lang": "en",
-   "load_time": 0.06,
+   "load_time": 0.22,
    "https": true,
    "words": 341,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -14650,7 +14649,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": false,
@@ -14669,7 +14668,7 @@
    ],
    "lang": "en",
    "load_time": 0.16,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "screenshot_file": "67c518162325137a1e48.jpg",
    "archive_checked": "2026-12-28",
    "words": 552,
@@ -14699,17 +14698,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "writeurl.com"
    ],
    "lang": "en",
-   "load_time": 0.21,
+   "load_time": 0.08,
    "https": true,
    "words": 1077,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -14751,17 +14750,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "tablesmit.com"
    ],
    "lang": "en",
-   "load_time": 0.12,
+   "load_time": 0.3,
    "https": true,
    "words": 46,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Tailwind",
     "Hand-coded"
@@ -14805,17 +14804,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "editor.method.ac"
    ],
    "lang": "en",
-   "load_time": 0.68,
+   "load_time": 0.77,
    "https": true,
    "words": 145,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -14865,7 +14864,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": true,
@@ -14887,7 +14886,7 @@
    ],
    "lang": "en",
    "load_time": 0.08,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "screenshot_file": "0460b5e3b4765f9224d3.jpg",
    "archive_checked": "2026-12-28",
    "first_seen": 2018,
@@ -14918,17 +14917,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "bubbl.us"
    ],
    "lang": "en",
-   "load_time": 0.38,
+   "load_time": 0.35,
    "https": true,
    "words": 618,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -14974,17 +14973,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "scribblemaps.com"
    ],
    "lang": "en",
-   "load_time": 0.12,
+   "load_time": 0.23,
    "https": true,
    "words": 1816,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -15028,17 +15027,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "cloudconvert.com"
    ],
    "lang": "en",
-   "load_time": 0.15,
+   "load_time": 0.11,
    "https": true,
    "words": 148,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Vue",
     "Tailwind"
@@ -15084,17 +15083,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "online-convert.com"
    ],
    "lang": "en",
-   "load_time": 0.56,
+   "load_time": 0.47,
    "https": true,
    "words": 411,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Tailwind",
     "Hand-coded"
@@ -15138,17 +15137,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "printfriendly.com"
    ],
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.13,
    "https": true,
    "words": 902,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Next.js",
     "Tailwind"
@@ -15195,7 +15194,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": false,
@@ -15216,8 +15215,8 @@
     "gifdeck.in"
    ],
    "lang": "en",
-   "load_time": 0.21,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.26,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "4b5bcaafeb7e7e4e1d43.jpg",
    "archive_checked": "2026-12-28",
    "first_seen": 2014,
@@ -15248,17 +15247,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "exceltomd.com"
    ],
    "lang": "en",
-   "load_time": 1.49,
+   "load_time": 1.97,
    "https": true,
    "words": 1406,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Tailwind",
     "Hand-coded"
@@ -15302,17 +15301,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "clyp.it"
    ],
    "lang": "en",
-   "load_time": 0.2,
+   "load_time": 0.28,
    "https": true,
    "words": 208,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -15356,17 +15355,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "multcloud.com"
    ],
    "lang": "en",
-   "load_time": 0.19,
+   "load_time": 0.15,
    "https": true,
    "words": 656,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -15411,17 +15410,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "harvis.dev"
    ],
    "lang": "en",
-   "load_time": 1.35,
+   "load_time": 0.89,
    "https": true,
    "words": 646,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Next.js",
     "Tailwind"
@@ -15462,18 +15461,18 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "blaze.vercel.app",
     "now.sh"
    ],
    "lang": "en",
-   "load_time": 0.04,
+   "load_time": 0.06,
    "https": true,
    "words": 121,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Vue"
    ],
@@ -15515,17 +15514,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "miniclip.com"
    ],
    "lang": "en",
-   "load_time": 0.1,
+   "load_time": 0.09,
    "https": true,
    "words": 345,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Nuxt",
     "Vue",
@@ -15569,17 +15568,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "skribbl.io"
    ],
    "lang": "en",
-   "load_time": 0.39,
+   "load_time": 0.55,
    "https": true,
    "words": 336,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -15624,17 +15623,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "gidd.io"
    ],
    "lang": "en",
-   "load_time": 0.54,
+   "load_time": 0.68,
    "https": true,
    "words": 1031,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -15677,17 +15676,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "monteams.com"
    ],
    "lang": "en",
-   "load_time": 0.25,
+   "load_time": 0.32,
    "https": true,
    "words": 2277,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -15730,17 +15729,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "everhall.ca"
    ],
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.44,
    "https": true,
    "words": 204,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -15787,7 +15786,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": false,
@@ -15808,8 +15807,8 @@
     "digicamfilter.online"
    ],
    "lang": "en",
-   "load_time": 0.26,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.15,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "ba8a53bdc4fbd442d710.jpg",
    "archive_checked": "2026-12-28",
    "words": 830,
@@ -15839,7 +15838,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "pixlr.com"
@@ -15849,7 +15848,7 @@
    "https": true,
    "words": 2235,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -15896,7 +15895,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": false,
@@ -15917,7 +15916,7 @@
    ],
    "lang": "en",
    "load_time": 0.14,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "screenshot_file": "85a315dbce500bc0d50d.jpg",
    "archive_checked": "2026-12-28",
    "words": 1253,
@@ -15950,7 +15949,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": true,
@@ -15971,8 +15970,8 @@
     "onlinelogomaker.com"
    ],
    "lang": "en",
-   "load_time": 0.48,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.54,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "da085c45d4f9762c7c05.jpg",
    "archive_checked": "2026-12-28",
    "words": 355,
@@ -16002,7 +16001,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "ezgif.com"
@@ -16012,7 +16011,7 @@
    "https": true,
    "words": 917,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -16056,7 +16055,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "icomoon.io"
@@ -16066,7 +16065,7 @@
    "https": true,
    "words": 402,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -16109,17 +16108,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "flamingtext.com"
    ],
    "lang": "en",
-   "load_time": 0.33,
+   "load_time": 0.4,
    "https": true,
    "words": 108,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -16167,17 +16166,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "edit.photo"
    ],
    "lang": "en",
-   "load_time": 0.25,
+   "load_time": 0.43,
    "https": true,
    "words": 441,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -16221,17 +16220,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "typingwordsgif.com"
    ],
    "lang": "en",
-   "load_time": 1.29,
+   "load_time": 1.08,
    "https": true,
    "words": 408,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -16278,17 +16277,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "iconking.net"
    ],
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.23,
    "https": true,
-   "words": 1316,
+   "words": 1313,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Tailwind",
     "Hand-coded"
@@ -16301,7 +16300,7 @@
     0.3,
     0.1,
     0.1,
-    0.639,
+    0.638,
     0.85,
     0.05,
     0.3,
@@ -16338,7 +16337,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": true,
@@ -16362,12 +16361,12 @@
     "internet-radio.com"
    ],
    "lang": "en",
-   "load_time": 0.79,
-   "safety_checked": "2026-12-31",
+   "load_time": 1.06,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "22d0cef8d6034e65a028.jpg",
    "archive_checked": "2026-12-28",
    "first_seen": 1999,
-   "words": 556,
+   "words": 553,
    "vector": [
     0.22,
     0.05,
@@ -16376,7 +16375,7 @@
     0.1,
     0.1,
     0.1,
-    0.385,
+    0.384,
     0.5,
     0.05,
     0.3,
@@ -16394,17 +16393,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "anyaudio.in"
    ],
    "lang": "en",
-   "load_time": 0.76,
+   "load_time": 0.41,
    "https": true,
    "words": 271,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "WordPress"
    ],
@@ -16448,17 +16447,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "musixhub.com"
    ],
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.12,
    "https": true,
-   "words": 169,
+   "words": 170,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -16471,7 +16470,7 @@
     0.1,
     0.1,
     0.2,
-    0.256,
+    0.257,
     0.2,
     0.05,
     0.3,
@@ -16505,17 +16504,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "anotepad.com"
    ],
    "lang": "en",
-   "load_time": 0.08,
+   "load_time": 0.2,
    "https": true,
    "words": 665,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -16559,17 +16558,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "writexo.com"
    ],
    "lang": "en",
-   "load_time": 0.1,
+   "load_time": 0.15,
    "https": true,
    "words": 749,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -16611,17 +16610,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "defuse.ca"
    ],
    "lang": "en",
-   "load_time": 0.2,
+   "load_time": 0.17,
    "https": true,
    "words": 608,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -16665,17 +16664,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "virusscan.jotti.org"
    ],
    "lang": "en",
-   "load_time": 0.62,
+   "load_time": 0.88,
    "https": true,
    "words": 92,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -16720,17 +16719,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "metadataremover.ai"
    ],
    "lang": "en",
-   "load_time": 0.41,
+   "load_time": 0.2,
    "https": true,
    "words": 1277,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -16772,17 +16771,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "tutorialspoint.com"
    ],
    "lang": "en",
-   "load_time": 0.44,
+   "load_time": 0.54,
    "https": true,
    "words": 1147,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -16825,17 +16824,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "ideone.com"
    ],
    "lang": "en",
-   "load_time": 0.74,
+   "load_time": 0.81,
    "https": true,
    "words": 86,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -16879,17 +16878,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "sqlfiddle.com"
    ],
    "lang": "en",
-   "load_time": 0.34,
+   "load_time": 0.32,
    "https": true,
    "words": 718,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -16936,17 +16935,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "pythontutor.com"
    ],
    "lang": "en",
-   "load_time": 0.26,
+   "load_time": 0.35,
    "https": true,
    "words": 321,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -16989,17 +16988,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "toptal.com"
    ],
    "lang": "en",
-   "load_time": 0.09,
+   "load_time": 0.15,
    "https": true,
    "words": 2126,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Vue",
     "Tailwind"
@@ -17044,17 +17043,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "woorank.com"
    ],
    "lang": "en",
-   "load_time": 0.3,
+   "load_time": 0.32,
    "https": true,
    "words": 759,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Webflow",
     "jQuery"
@@ -17095,17 +17094,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "cssmatic.com"
    ],
    "lang": "en",
-   "load_time": 0.12,
+   "load_time": 0.19,
    "https": true,
    "words": 333,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -17152,7 +17151,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": false,
@@ -17172,8 +17171,8 @@
     "jsonformatter.curiousconcept.com"
    ],
    "lang": "en",
-   "load_time": 0.2,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.11,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "8c8d6b2dcebf7ca2a37e.jpg",
    "archive_checked": "2026-12-28",
    "words": 1112,
@@ -17203,17 +17202,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "mydentify.com"
    ],
    "lang": "en",
-   "load_time": 0.26,
+   "load_time": 0.56,
    "https": true,
-   "words": 1150,
+   "words": 1180,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "WordPress",
     "Next.js"
@@ -17226,7 +17225,7 @@
     0.3,
     0.1,
     0.65,
-    0.583,
+    0.593,
     0.5,
     0.05,
     0.15,
@@ -17254,17 +17253,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "azimutt.app"
    ],
    "lang": "en",
-   "load_time": 0.35,
+   "load_time": 0.69,
    "https": true,
    "words": 881,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Tailwind",
     "Hand-coded"
@@ -17311,17 +17310,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "dadroit.com"
    ],
    "lang": "en",
-   "load_time": 0.09,
+   "load_time": 0.08,
    "https": true,
    "words": 783,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -17364,17 +17363,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "choosemypc.net"
    ],
    "lang": "en",
-   "load_time": 0.19,
+   "load_time": 0.3,
    "https": true,
    "words": 535,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -17418,17 +17417,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "icons8.com"
    ],
    "lang": "en",
-   "load_time": 0.07,
+   "load_time": 0.1,
    "https": true,
    "words": 437,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Nuxt",
     "Vue"
@@ -17473,17 +17472,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "mathsisfun.com"
    ],
    "lang": "en",
-   "load_time": 0.18,
+   "load_time": 0.22,
    "https": true,
    "words": 123,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -17528,17 +17527,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "oeis.org"
    ],
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.1,
    "https": true,
    "words": 159,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -17585,7 +17584,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": true,
@@ -17603,8 +17602,8 @@
     "randomanimalpicker.com"
    ],
    "lang": "en",
-   "load_time": 0.51,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.6,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "a48069c5a0058b4ae775.jpg",
    "archive_checked": "2026-12-28",
    "words": 493,
@@ -17637,7 +17636,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": false,
@@ -17654,8 +17653,8 @@
     "diffchecker.com"
    ],
    "lang": "en",
-   "load_time": 0.18,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.14,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "7bf411fc7c209826f53e.jpg",
    "archive_checked": "2026-12-28",
    "words": 1547,
@@ -17688,7 +17687,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": false,
@@ -17708,8 +17707,8 @@
     "copypastecharacter.com"
    ],
    "lang": "en",
-   "load_time": 0.17,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.3,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "ea1f23c1c507a40efa4c.jpg",
    "archive_checked": "2026-12-28",
    "words": 144,
@@ -17739,17 +17738,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "diffnow.com"
    ],
    "lang": "en",
-   "load_time": 0.46,
+   "load_time": 0.43,
    "https": true,
    "words": 247,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -17792,17 +17791,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "madelinemiller.dev"
    ],
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.09,
    "https": true,
    "words": 246,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -17845,11 +17844,11 @@
    "description": "This site features a QR Code Generator, which allows you to create a two-dimensional barcode that can be scanned with a camera phone.",
    "category": "Tools",
    "source": "Curated list: awesome-no-login-web-apps",
-   "status": "ok",
+   "status": "warn",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
-   "fails": 0,
+   "checked": "2027-01-01",
+   "fails": 1,
    "https": true,
    "embed": true,
    "locked": false,
@@ -17893,7 +17892,8 @@
     0.0,
     0.85
    ],
-   "fingerprint": "zebracrossingthissitefeaturesaqrcodegeneratorwhichallowsyoutocreateatwodimensi"
+   "fingerprint": "zebracrossingthissitefeaturesaqrcodegeneratorwhichallowsyoutocreateatwodimensi",
+   "robot_note": "too little content (2027-01-01)"
   },
   {
    "url": "https://sharesnip.rosano.ca",
@@ -17901,18 +17901,18 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "rosano.ca",
     "sharesnip.rosano.ca"
    ],
    "lang": "en",
-   "load_time": 0.08,
+   "load_time": 0.15,
    "https": true,
    "words": 155,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -17955,17 +17955,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "whoishostingthis.com"
    ],
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.15,
    "https": true,
    "words": 526,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "WordPress",
     "jQuery"
@@ -18006,17 +18006,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "acronymcreator.net"
    ],
    "lang": "en",
-   "load_time": 0.19,
+   "load_time": 0.2,
    "https": true,
    "words": 825,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "WordPress",
     "jQuery",
@@ -18060,17 +18060,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "folicle.app"
    ],
    "lang": "en",
-   "load_time": 0.25,
+   "load_time": 0.23,
    "https": true,
    "words": 1089,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Next.js"
    ],
@@ -18110,17 +18110,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "barcodegen.net"
    ],
    "lang": "en",
-   "load_time": 1.11,
+   "load_time": 0.56,
    "https": true,
    "words": 750,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Tailwind",
     "Hand-coded"
@@ -18164,17 +18164,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "mirrors.creativecommons.org"
    ],
    "lang": "en",
-   "load_time": 0.09,
+   "load_time": 0.12,
    "https": true,
    "words": 153,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded",
     "No JavaScript"
@@ -18218,17 +18218,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "rainymood.com"
    ],
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.12,
    "https": true,
-   "words": 51,
+   "words": 49,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -18240,7 +18240,7 @@
     0.1,
     0.1,
     0.75,
-    0.517,
+    0.516,
     0.2,
     0.05,
     0.3,
@@ -18276,7 +18276,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": true,
@@ -18295,8 +18295,8 @@
     "cat-bounce.com"
    ],
    "lang": "en",
-   "load_time": 0.07,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.16,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "821816e31d8accc49c5a.jpg",
    "archive_checked": "2026-12-28",
    "first_seen": 2012,
@@ -18327,17 +18327,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "hackertyper.com"
    ],
    "lang": "en",
-   "load_time": 0.16,
+   "load_time": 0.2,
    "https": true,
    "words": 224,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -18380,17 +18380,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "iambored.site"
    ],
    "lang": "en",
-   "load_time": 0.3,
+   "load_time": 0.41,
    "https": true,
    "words": 49,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -18439,7 +18439,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": true,
@@ -18459,8 +18459,8 @@
     "powerfulwebsites.online"
    ],
    "lang": "en",
-   "load_time": 0.38,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.62,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "5e1eec0f11a4530d3045.jpg",
    "archive_checked": "2026-12-28",
    "words": 267,
@@ -18490,17 +18490,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "prankmyface.lol"
    ],
    "lang": "en",
-   "load_time": 0.47,
+   "load_time": 0.17,
    "https": true,
    "words": 478,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Next.js",
     "Tailwind"
@@ -18546,7 +18546,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": true,
@@ -18564,11 +18564,11 @@
     "crzy.site"
    ],
    "lang": "en",
-   "load_time": 0.39,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.42,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "12d857d3ebc0b5760605.jpg",
    "archive_checked": "2026-12-28",
-   "words": 3000,
+   "words": 3002,
    "vector": [
     0.1,
     0.3,
@@ -18595,17 +18595,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "pongvn.com"
    ],
    "lang": "en",
-   "load_time": 0.08,
+   "load_time": 0.16,
    "https": true,
    "words": 900,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -18650,17 +18650,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "dvdscreensavermaker.com"
    ],
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.17,
    "https": true,
    "words": 2385,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Astro"
    ],
@@ -18700,17 +18700,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "boringwebsites.art"
    ],
    "lang": "en",
-   "load_time": 0.23,
+   "load_time": 0.19,
    "https": true,
    "words": 372,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -18753,17 +18753,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "wrongulator.com"
    ],
    "lang": "en",
-   "load_time": 2.23,
+   "load_time": 1.34,
    "https": true,
-   "words": 49,
+   "words": 45,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -18775,7 +18775,7 @@
     0.1,
     0.1,
     0.4,
-    0.216,
+    0.215,
     0.2,
     0.05,
     0.3,
@@ -18810,7 +18810,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": false,
@@ -18829,11 +18829,11 @@
     "myninegames.com"
    ],
    "lang": "en",
-   "load_time": 0.15,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.05,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "0295d3edbb1a0c9633d4.jpg",
    "archive_checked": "2026-12-28",
-   "words": 513,
+   "words": 510,
    "vector": [
     0.34,
     0.89,
@@ -18842,7 +18842,7 @@
     0.1,
     0.1,
     0.4,
-    0.671,
+    0.67,
     0.5,
     0.05,
     0.3,
@@ -18860,17 +18860,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "bestdaily.games"
    ],
    "lang": "en",
-   "load_time": 0.19,
+   "load_time": 0.68,
    "https": true,
    "words": 2752,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -18913,17 +18913,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "jigsawpop.com"
    ],
    "lang": "en",
-   "load_time": 0.12,
+   "load_time": 0.16,
    "https": true,
    "words": 159,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -18969,17 +18969,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "pufferparty.org"
    ],
    "lang": "en",
-   "load_time": 0.15,
+   "load_time": 0.26,
    "https": true,
    "words": 2336,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -19024,17 +19024,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "dailygames.today"
    ],
    "lang": "en",
-   "load_time": 0.41,
+   "load_time": 0.4,
    "https": true,
    "words": 1521,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -19079,17 +19079,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "weirdnsilly.com"
    ],
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.25,
    "https": true,
-   "words": 2286,
+   "words": 2273,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Next.js",
     "Tailwind"
@@ -19102,7 +19102,7 @@
     0.3,
     0.1,
     0.55,
-    0.962,
+    0.958,
     0.2,
     0.05,
     0.75,
@@ -19136,7 +19136,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": true,
@@ -19156,8 +19156,8 @@
     "guesstheanimalgame.com"
    ],
    "lang": "en",
-   "load_time": 0.99,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.67,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "acafac84426f498fa0b8.jpg",
    "archive_checked": "2026-12-28",
    "words": 1229,
@@ -19190,7 +19190,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": false,
@@ -19208,12 +19208,12 @@
     "artigram.cafeboon.com"
    ],
    "lang": "en",
-   "load_time": 0.59,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.74,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "6a5254fa95a7172b256b.jpg",
    "archive_checked": "2026-12-28",
    "first_seen": 2026,
-   "words": 661,
+   "words": 664,
    "vector": [
     0.1,
     0.05,
@@ -19222,7 +19222,7 @@
     0.3,
     0.1,
     0.1,
-    0.42,
+    0.421,
     0.5,
     0.05,
     0.15,
@@ -19240,17 +19240,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "catsudoku.org"
    ],
    "lang": "en",
-   "load_time": 1.17,
+   "load_time": 1.13,
    "https": true,
    "words": 583,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -19293,18 +19293,18 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "sablet.xn--udsye.art",
     "xn--udsye.art"
    ],
    "lang": "en",
-   "load_time": 0.08,
+   "load_time": 0.12,
    "https": true,
    "words": 117,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -19349,17 +19349,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "minigamegpt.com"
    ],
    "lang": "en",
-   "load_time": 0.23,
+   "load_time": 0.46,
    "https": true,
-   "words": 783,
+   "words": 930,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -19371,7 +19371,7 @@
     0.3,
     0.1,
     0.75,
-    0.761,
+    0.81,
     0.5,
     0.05,
     0.3,
@@ -19405,7 +19405,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": true,
@@ -19425,8 +19425,8 @@
     "antgames.ai"
    ],
    "lang": "en",
-   "load_time": 0.19,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.2,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "6d8f17004f5842bdd757.jpg",
    "archive_checked": "2026-12-28",
    "words": 424,
@@ -19459,7 +19459,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": true,
@@ -19478,8 +19478,8 @@
     "catplay.games"
    ],
    "lang": "en",
-   "load_time": 0.99,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.87,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "9803fbaebe1b8a230b3a.jpg",
    "archive_checked": "2026-12-28",
    "words": 1646,
@@ -19509,17 +19509,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "thingspool.net"
    ],
    "lang": "en",
-   "load_time": 0.33,
+   "load_time": 0.31,
    "https": true,
    "words": 65,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -19570,7 +19570,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": false,
@@ -19588,8 +19588,8 @@
     "cv.cm"
    ],
    "lang": "en",
-   "load_time": 0.22,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.34,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "85b37b2d9afa0978aed0.jpg",
    "archive_checked": "2026-12-28",
    "first_seen": 2010,
@@ -19620,17 +19620,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "bonknewton.com"
    ],
    "lang": "en",
-   "load_time": 0.33,
+   "load_time": 0.41,
    "https": true,
    "words": 181,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -19678,7 +19678,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": true,
@@ -19699,8 +19699,8 @@
     "obsessionanimation.app"
    ],
    "lang": "en",
-   "load_time": 0.93,
-   "safety_checked": "2026-12-31",
+   "load_time": 1.61,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "4490bda704e81a093590.jpg",
    "archive_checked": "2026-12-28",
    "first_seen": 2026,
@@ -19731,18 +19731,18 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "about.gitlab.com",
     "gitlab.com"
    ],
    "lang": "en",
-   "load_time": 0.07,
+   "load_time": 0.06,
    "https": true,
    "words": 728,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Nuxt",
     "Vue"
@@ -19787,7 +19787,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": false,
@@ -19807,8 +19807,8 @@
     "liberapay.com"
    ],
    "lang": "en",
-   "load_time": 0.71,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.3,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "f501644513c04ab277bc.jpg",
    "archive_checked": "2026-12-28",
    "first_seen": 2010,
@@ -19839,17 +19839,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "websudoku.com"
    ],
    "lang": "en",
-   "load_time": 0.18,
+   "load_time": 0.14,
    "https": true,
    "words": 43,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -19893,7 +19893,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "playbalancegrid.com"
@@ -19903,7 +19903,7 @@
    "https": true,
    "words": 286,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -19951,7 +19951,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": true,
@@ -19972,8 +19972,8 @@
     "worldle.teuteuf.fr"
    ],
    "lang": "en",
-   "load_time": 0.21,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.16,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "fb5ac80a93cc192186fa.jpg",
    "archive_checked": "2026-12-28",
    "words": 2014,
@@ -20003,17 +20003,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "redactle.net"
    ],
    "lang": "en",
-   "load_time": 0.12,
+   "load_time": 0.23,
    "https": true,
-   "words": 3030,
+   "words": 3020,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Svelte",
     "Tailwind"
@@ -20037,9 +20037,9 @@
     0.85
    ],
    "title": "Redactle",
-   "description": "An entire Wikipedia article, blacked out. Guess words to uncover it and name the title. Today's puzzle: █████████",
+   "description": "An entire Wikipedia article, blacked out. Guess words to uncover it and name the title. Today's puzzle: █████ ████████",
    "category": "Games",
-   "confidence": 1.0,
+   "confidence": 0.76,
    "tags": [],
    "fingerprint": "redactleanentirewikipediaarticleblackedoutguesswordstouncoveritandnamethe",
    "vibes": [
@@ -20057,17 +20057,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "tetr.io"
    ],
    "lang": "en",
-   "load_time": 0.13,
+   "load_time": 0.14,
    "https": true,
    "words": 3003,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Bootstrap",
     "Hand-coded"
@@ -20113,17 +20113,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "garticphone.com"
    ],
    "lang": "en",
-   "load_time": 0.12,
+   "load_time": 0.08,
    "https": true,
    "words": 82,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Next.js"
    ],
@@ -20166,17 +20166,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "codenames.game"
    ],
    "lang": "en",
-   "load_time": 0.69,
+   "load_time": 0.63,
    "https": true,
    "words": 57,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Next.js",
     "Tailwind"
@@ -20221,17 +20221,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "worldofsolitaire.com"
    ],
    "lang": "en",
-   "load_time": 0.33,
+   "load_time": 0.35,
    "https": true,
    "words": 79,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -20275,17 +20275,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "cloudhiker.net"
    ],
    "lang": "en",
-   "load_time": 0.28,
+   "load_time": 0.23,
    "https": true,
    "words": 396,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Tailwind",
     "Hand-coded"
@@ -20329,17 +20329,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "kagi.com"
    ],
    "lang": "en",
-   "load_time": 0.15,
+   "load_time": 0.35,
    "https": true,
    "words": 1116,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Svelte"
    ],
@@ -20382,17 +20382,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "zenphoton.com"
    ],
    "lang": "en",
-   "load_time": 0.27,
+   "load_time": 0.25,
    "https": true,
    "words": 61,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -20439,17 +20439,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "drivefromhome.com"
    ],
    "lang": "en",
-   "load_time": 1.1,
+   "load_time": 3.98,
    "https": true,
    "words": 467,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "WordPress",
     "jQuery"
@@ -20493,17 +20493,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "virtualvacation.us"
    ],
    "lang": "en",
-   "load_time": 0.06,
+   "load_time": 0.14,
    "https": true,
    "words": 198,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -20553,7 +20553,7 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "https": true,
    "embed": false,
@@ -20573,12 +20573,12 @@
     "atlasobscura.com"
    ],
    "lang": "en",
-   "load_time": 0.17,
-   "safety_checked": "2026-12-31",
+   "load_time": 0.27,
+   "safety_checked": "2027-01-01",
    "screenshot_file": "dfae1c4c584a1c6c62b9.jpg",
    "archive_checked": "2026-12-28",
    "first_seen": 2008,
-   "words": 921,
+   "words": 927,
    "vector": [
     0.22,
     0.05,
@@ -20587,7 +20587,7 @@
     0.4,
     0.1,
     0.1,
-    0.507,
+    0.509,
     0.5,
     0.05,
     0.45,
@@ -20605,17 +20605,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "multiplayerpiano.com"
    ],
    "lang": "en",
-   "load_time": 0.11,
+   "load_time": 0.13,
    "https": true,
    "words": 55,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -20661,11 +20661,11 @@
    "description": "Music-Map is the similar music finder that helps you find similar bands and artists to the ones you love.",
    "category": "Art",
    "source": "Curated list: awesome-websites-to-explore",
-   "status": "warn",
+   "status": "dead",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
-   "fails": 2,
+   "checked": "2027-01-01",
+   "fails": 3,
    "https": true,
    "embed": true,
    "locked": false,
@@ -20710,7 +20710,7 @@
     0.85
    ],
    "fingerprint": "musicmapmusicmapisthesimilarmusicfinderthathelpsyoufindsimilarbandsandarti",
-   "robot_note": "unreachable (2026-12-31)"
+   "robot_note": "unreachable (2027-01-01)"
   },
   {
    "url": "https://geoguessr.com",
@@ -20718,17 +20718,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "geoguessr.com"
    ],
    "lang": "en",
-   "load_time": 0.18,
+   "load_time": 0.13,
    "https": true,
    "words": 220,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -20774,17 +20774,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "wikispeedruns.com"
    ],
    "lang": "en",
-   "load_time": 0.1,
+   "load_time": 0.16,
    "https": true,
    "words": 197,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -20829,17 +20829,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "drawastickman.com"
    ],
    "lang": "en",
-   "load_time": 0.17,
+   "load_time": 0.15,
    "https": true,
    "words": 71,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -20882,17 +20882,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "thisworddoesnotexist.com"
    ],
    "lang": "en",
-   "load_time": 0.18,
+   "load_time": 0.25,
    "https": true,
-   "words": 103,
+   "words": 97,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -20904,7 +20904,7 @@
     0.1,
     0.1,
     0.1,
-    0.234,
+    0.232,
     0.2,
     0.05,
     0.15,
@@ -20935,17 +20935,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "inspirobot.me"
    ],
    "lang": "en",
-   "load_time": 0.14,
+   "load_time": 0.19,
    "https": true,
    "words": 107,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "jQuery",
     "Bootstrap",
@@ -20990,17 +20990,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "anyhumanever.com"
    ],
    "lang": "en",
-   "load_time": 0.19,
+   "load_time": 0.25,
    "https": true,
    "words": 105,
    "embed": false,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -21043,17 +21043,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "geektyper.com"
    ],
    "lang": "en",
-   "load_time": 0.14,
+   "load_time": 0.13,
    "https": true,
    "words": 250,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "jQuery",
     "Hand-coded"
@@ -21098,17 +21098,17 @@
    "status": "ok",
    "review": "verified",
    "added": "2026-12-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "aliases": [
     "imslp.org"
    ],
    "lang": "en",
-   "load_time": 0.41,
+   "load_time": 0.2,
    "https": true,
-   "words": 394,
+   "words": 383,
    "embed": true,
-   "safety_checked": "2026-12-31",
+   "safety_checked": "2027-01-01",
    "tech": [
     "Hand-coded"
    ],
@@ -21120,7 +21120,7 @@
     0.1,
     0.1,
     0.1,
-    0.331,
+    0.328,
     0.85,
     0.17,
     0.3,
@@ -41515,59 +41515,6 @@
    "screenshot_file": "9caec322cd20e15530c8.jpg"
   },
   {
-   "url": "https://jvns.ca",
-   "source": "marginalia",
-   "status": "ok",
-   "review": "verified",
-   "added": "2027-01-01",
-   "checked": "2027-01-01",
-   "fails": 0,
-   "aliases": [
-    "jvns.ca"
-   ],
-   "lang": "en",
-   "load_time": 0.38,
-   "https": true,
-   "words": 3002,
-   "embed": true,
-   "safety_checked": "2027-01-01",
-   "tech": [
-    "Hugo"
-   ],
-   "vector": [
-    0.6,
-    0.17,
-    0.0,
-    0.05,
-    0.8,
-    0.2,
-    0.2,
-    1.0,
-    0.2,
-    0.05,
-    0.15,
-    0.85,
-    1.0,
-    0.4,
-    0.0,
-    0.7
-   ],
-   "title": "Julia Evans",
-   "description": "Hey! I'm Julia. Welcome to my blog. Here's every post I've ever written, organized by category. Enjoy! You can subscribe to a weekly digest of these blog posts.",
-   "category": "Developer",
-   "confidence": 0.88,
-   "tags": [],
-   "fingerprint": "juliaevansheyimjuliawelcometomybloghereseverypostiveeverwrittenorganiz",
-   "vibes": [
-    "playful",
-    "nerdy",
-    "deep read"
-   ],
-   "archive_checked": "2027-01-01",
-   "first_seen": 2012,
-   "screenshot_file": "648cf63e0ee6baf2135d.jpg"
-  },
-  {
    "url": "https://glitterskies.org",
    "source": "link from evehibi.nekoweb.org",
    "status": "ok",
@@ -41619,6 +41566,59 @@
    "archive_checked": "2027-01-01",
    "first_seen": 2008,
    "screenshot_file": "e9864407861bab3b3541.jpg"
+  },
+  {
+   "url": "https://mygoto.neocities.org",
+   "source": "neocities productivity",
+   "status": "ok",
+   "review": "verified",
+   "added": "2027-01-01",
+   "checked": "2027-01-01",
+   "fails": 0,
+   "aliases": [
+    "mygoto.neocities.org"
+   ],
+   "lang": "en",
+   "load_time": 0.13,
+   "https": true,
+   "words": 226,
+   "embed": true,
+   "safety_checked": "2027-01-01",
+   "tech": [
+    "Neocities",
+    "Hand-coded"
+   ],
+   "vector": [
+    0.1,
+    0.05,
+    0.0,
+    0.05,
+    0.1,
+    0.3,
+    0.2,
+    0.275,
+    0.55,
+    0.77,
+    0.15,
+    0.85,
+    1.0,
+    0.85,
+    0.0,
+    0.85
+   ],
+   "title": "JouBoulder",
+   "description": "We got you covered, we are working on building up a boulderhall next door so you can come and enjoy the pleasure of climbing without equipment required and at any level or age.",
+   "category": "Retro",
+   "confidence": 0.65,
+   "tags": [],
+   "fingerprint": "jouboulderwegotyoucoveredweareworkingonbuildingupaboulderhallnextdoorsoyou",
+   "vibes": [
+    "handmade",
+    "minimal"
+   ],
+   "archive_checked": "2027-01-01",
+   "first_seen": 2021,
+   "screenshot_file": "9d796c7125f320ceddbd.jpg"
   }
  ]
 }
